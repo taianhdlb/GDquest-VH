@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns="https://www.w3.org/1999/xhtml" lang="vi" xml:lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, user-scalable=no" />
+    <title>Học Lập Trình GDScript Từ Con Số 0</title>
+    <link rel="stylesheet" href="style.css" type="text/css" />
+    <meta property="og:image" content="%url%/learn-gdscript.png" />
+    <meta name="twitter:image" content="%url%/learn-gdscript.png" />
+    <meta property="og:title" content="Học Lập Trình GDScript Từ Con Số 0" />
+    <meta name="twitter:title" content="Học Lập Trình GDScript Từ Con Số 0" />
+    <meta
+      property="og:description"
+      content="Học lập trình từ con số 0 qua các bài tập tương tác trực quan với GDScript của Godot."
+    />
+    <meta
+      name="twitter:description"
+      content="Học lập trình từ con số 0 qua các bài tập tương tác trực quan với GDScript của Godot."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="%url%" />
+    <link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+  </head>
+  <body>
+    <div class="layer desktop-only" id="game">
+      <div id="canvas-container">
+        <div id="canvas-frame">
+          <canvas id="canvas" width="1920" height="1080">
+            Trình duyệt hiện tại không hỗ trợ HTML5 canvas.<br />
+            Vui lòng cập nhật hoặc sử dụng trình duyệt khác.
+          </canvas>
+        </div>
+      </div>
+    </div>
+    <div class="layer desktop-only" id="status">
+      <img
+        class="icon"
+        src="icon.svg"
+        alt="Logo Godot đội mũ tốt nghiệp"
+      />
+      <div id="loader" class="loader loader-no-status"></div>
+      <div id="notices" class="notices">
+        Đã xảy ra lỗi khi tải ứng dụng:<br />
+      </div>
+    </div>
+    <div class="fullscreen mobile-only" id="mobile-warning">
+      <div class="mobile-warning-modal notices">
+        <p>
+          Cửa sổ trình duyệt hiện tại quá hẹp. Ứng dụng này không phù hợp với
+          màn hình nhỏ và hướng dọc. Nếu bạn vẫn muốn tiếp tục, một số phần giao
+          diện có thể hiển thị chưa tối ưu!
+        </p>
+        <button id="mobile-warning-dismiss-button">Tôi đã hiểu</button>
+      </div>
+    </div>
+    <script type="text/javascript" src="index.js"></script>
+    <script type="text/javascript">
+      const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":44676276,"index.wasm":28325110},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+      const GDQUEST_ENVIRONMENT = {};
+    </script>
+    <script type="text/javascript" src="bootstrap.js"></script>
+  </body>
+</html>
+
