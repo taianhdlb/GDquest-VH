@@ -6742,3 +6742,7 @@ msgstr "Một số hàm không trả về giá trị nào"
 #: course/lesson-23-append-to-arrays/lesson.bbcode:31
 msgid "Breaking down the code"
 msgstr "Phân tích đoạn code"
+
+#: course/lesson-4-drawing-a-rectangle/lesson.bbcode:142
+msgid "[code]move_forward[/code]'s numerical argument indicates how many pixels the turtle should move."
+msgstr "Đối số dạng số của [code]move_forward[/code] cho biết rùa cần di chuyển bao nhiêu pixel."
