@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches:
+      - main
       - release
       - staging
 
@@ -78,7 +79,7 @@ jobs:
         run: python3 build.py export ${{ matrix.platform }}
 
       - name: Push to itch.io
-        if: github.ref_name == 'release' || github.ref_name == 'staging'
+        if: (github.ref_name == 'release' || github.ref_name == 'staging') && secrets.BUTLER_API_KEY != ''
         env:
           BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
           ITCHIO_USERNAME: ${{ secrets.ITCHIO_USERNAME }}
@@ -86,7 +87,7 @@ jobs:
         run: python3 build.py push ${{ matrix.platform }}
 
       - name: Upload release artifact
-        if: github.ref_name == 'release'
+        if: github.ref_name == 'release' || github.ref_name == 'main' || github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@v7.0.1
         with:
           name: build-${{ matrix.platform }}
@@ -103,7 +104,7 @@ jobs:
 
   deploy-pages:
     name: Deploy web build to GitHub Pages
-    if: github.ref_name == 'release' || github.ref_name == 'staging'
+    if: github.ref_name == 'release' || github.ref_name == 'main' || github.ref_name == 'staging' || github.event_name == 'workflow_dispatch'
     needs: export
     runs-on: ubuntu-latest
     permissions:
@@ -123,7 +124,7 @@ jobs:
           path: build/web
 
       - name: Deploy release web build
-        if: github.ref_name == 'release'
+        if: github.ref_name == 'release' || github.ref_name == 'main' || github.event_name == 'workflow_dispatch'
         # 4.8.0 pinned commit
         uses: JamesIves/github-pages-deploy-action@d92aa235d04922e8f08b40ce78cc5442fcfbfa2f
         with:

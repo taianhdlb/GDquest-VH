@@ -80,9 +80,9 @@ class BuildInfo:
         self.build_date_iso = datetime.now().strftime("%Y-%m-%d")
 
         self.base_url = os.environ.get(
-            "url", "https://gdquest.github.io/learn-gdscript"
+            "url", "https://taianhdlb.github.io/GDquest-VH"
         )
-        is_release = self.git_branch == "release"
+        is_release = self.git_branch in ("release", "main")
         if not is_release:
             self.base_url = f"{self.base_url}/{self.git_branch}"
 
@@ -111,7 +111,7 @@ class BuildInfo:
             "web": "build/web",
         }
         base = BUILD_DIRECTORIES[platform]
-        if platform == "web" and self.git_branch != "release":
+        if platform == "web" and self.git_branch not in ("release", "main"):
             return f"{base}/{self.git_branch}"
         return base
 

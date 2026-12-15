@@ -426,16 +426,16 @@ msgstr ""
 
 #: course/common/CustomHealthBar.tscn
 msgid "health = 100"
-msgstr "máu = 100"
+msgstr "health = 100"
 
 #: course/common/inventory/DictInventory.tscn
 #: course/lesson-26-looping-over-dictionaries/display-inventory/DisplayInventory.tscn
 msgid "Inventory"
-msgstr "trang bị"
+msgstr "Túi đồ"
 
 #: course/common/inventory/DictItem.tscn
 msgid "healing heart"
-msgstr "hồi máu"
+msgstr "tim hồi máu"
 
 #: course/common/inventory/DictItem.tscn
 #: course/lesson-23-append-to-arrays/visuals/Crate.tscn
@@ -448,45 +448,45 @@ msgstr "0"
 #: course/lesson-11-time-delta/visuals/DemoRotatingTime.tscn
 #: course/lesson-11-time-delta/visuals/ExampleRotatingSpriteFrame.tscn
 msgid "rotation: 0"
-msgstr ""
+msgstr "góc xoay: 0"
 
 #: course/lesson-11-time-delta/visuals/DemoRotatingSpriteFrame.tscn
 #: course/lesson-11-time-delta/visuals/DemoRotatingTime.tscn
 #: course/lesson-11-time-delta/visuals/ExampleRotatingSpriteFrame.tscn
 msgid "frame speed: 0"
-msgstr ""
+msgstr "tốc độ khung hình: 0"
 
 #: course/lesson-11-time-delta/visuals/RobotRace.tscn
 msgid "With delta"
-msgstr ""
+msgstr "Có delta"
 
 #: course/lesson-11-time-delta/visuals/RobotRace.tscn
 msgid "Constant distance"
-msgstr ""
+msgstr "Khoảng cách không đổi"
 
 #: course/lesson-12-using-variables/visuals/VariableDefinition.tscn
 #: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
 msgid "var"
-msgstr ""
+msgstr "var"
 
 #: course/lesson-12-using-variables/visuals/VariableDefinition.tscn
 #: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
 msgid "variable_name"
-msgstr ""
+msgstr "tên_biến"
 
 #: course/lesson-12-using-variables/visuals/VariableDefinition.tscn
 #: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
 msgid "="
-msgstr ""
+msgstr "="
 
 #: course/lesson-12-using-variables/visuals/VariableDefinition.tscn
 #: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
 msgid "value"
-msgstr ""
+msgstr "giá trị"
 
 #: course/lesson-13-conditions/visuals/ExampleHeal.tscn
 msgid "heal(50)"
-msgstr ""
+msgstr "heal(50)"
 
 #: course/lesson-13-conditions/visuals/ExampleHeal.tscn
 #: course/lesson-9-adding-and-subtracting/visuals/ExampleHeal.tscn
@@ -494,34 +494,36 @@ msgid ""
 "func heal(amount):\n"
 "\thealth += amount"
 msgstr ""
+"func heal(amount):\n"
+"\thealth += amount"
 
 #: course/lesson-13-conditions/visuals/ExampleJump.tscn
 msgid "Jump"
-msgstr ""
+msgstr "Nhảy"
 
 #: course/lesson-14-multiplying/visuals/Graph.tscn
 #: course/lesson-16-2d-vectors/visuals/VectorVisual.tscn
 msgid "X"
-msgstr ""
+msgstr "X"
 
 #: course/lesson-14-multiplying/visuals/Graph.tscn
 #: course/lesson-16-2d-vectors/visuals/VectorVisual.tscn
 msgid "Y"
-msgstr ""
+msgstr "Y"
 
 #: course/lesson-14-multiplying/visuals/GraphExp.tscn
 #: course/lesson-14-multiplying/visuals/GraphLinear.tscn
 msgid "Show Me"
-msgstr ""
+msgstr "Xem thử"
 
 #: course/lesson-14-multiplying/visuals/LevelUpVisual.tscn
 msgid "Level Up!"
-msgstr ""
+msgstr "Lên cấp!"
 
 #: course/lesson-16-2d-vectors/visuals/ExampleIncreaseCharacterScale.tscn
 #: course/lesson-16-2d-vectors/visuals/ExampleIncreaseCharacterScaleVector.tscn
 msgid "level_up()"
-msgstr ""
+msgstr "level_up()"
 
 #: course/lesson-16-2d-vectors/visuals/ExampleIncreaseCharacterScale.tscn
 msgid ""
@@ -530,6 +532,10 @@ msgid ""
 "\tscale.y += 0.2\n"
 "\t# ..."
 msgstr ""
+"func level_up():\n"
+"\tscale.x += 0.2\n"
+"\tscale.y += 0.2\n"
+"\t# ..."
 
 #: course/lesson-16-2d-vectors/visuals/ExampleIncreaseCharacterScaleVector.tscn
 msgid ""
@@ -537,24 +543,29 @@ msgid ""
 "\tscale += Vector2(0.2, 0.2)\n"
 "\t# ..."
 msgstr ""
+"func level_up():\n"
+"\tscale += Vector2(0.2, 0.2)\n"
+"\t# ..."
 
 #: course/lesson-16-2d-vectors/visuals/ExampleMoveSpriteVector.tscn
 msgid "move()"
-msgstr ""
+msgstr "move()"
 
 #: course/lesson-16-2d-vectors/visuals/ExampleMoveSpriteVector.tscn
 msgid ""
 "func move():\n"
 "\tposition += Vector2(20, 20)"
 msgstr ""
+"func move():\n"
+"\tposition += Vector2(20, 20)"
 
 #: course/lesson-16-2d-vectors/visuals/VectorVisual.tscn
 msgid "Vector2(100, 100)"
-msgstr ""
+msgstr "Vector2(100, 100)"
 
 #: course/lesson-17-while-loops/visuals/ExampleBoard.tscn
 msgid "grid_size = Vector2(3, 3)"
-msgstr ""
+msgstr "grid_size = Vector2(3, 3)"
 
 #: course/lesson-17-while-loops/visuals/ExampleBoardWhile.tscn
 #: course/lesson-17-while-loops/visuals/ExampleRobotMoveRight.tscn
@@ -563,12 +574,12 @@ msgstr ""
 #: course/lesson-18-for-loops/visuals/BoardVisualFor.tscn
 #: course/lesson-18-for-loops/visuals/ExampleBoardFor.tscn
 msgid "cell = Vector2(0, 1)"
-msgstr ""
+msgstr "cell = Vector2(0, 1)"
 
 #: course/lesson-17-while-loops/visuals/old/ExampleTurtleMeetRobot.tscn
 #: course/lesson-17-while-loops/visuals/old/ExampleTurtleMeetRobotWhile.tscn
 msgid "draw_wall()"
-msgstr ""
+msgstr "draw_wall()"
 
 #: course/lesson-17-while-loops/visuals/old/ExampleTurtleMeetRobot.tscn
 msgid ""
@@ -579,6 +590,12 @@ msgid ""
 "\tjump(110, 0)\n"
 "\tdraw_square()"
 msgstr ""
+"func draw_wall():\n"
+"\tdraw_square()\n"
+"\tjump(110, 0)\n"
+"\tdraw_square()\n"
+"\tjump(110, 0)\n"
+"\tdraw_square()"
 
 #: course/lesson-17-while-loops/visuals/old/ExampleTurtleMeetRobotWhile.tscn
 msgid ""
@@ -589,232 +606,240 @@ msgid ""
 "\t\tjump(110, 0)\n"
 "\t\tnumber += 1"
 msgstr ""
+"func draw_wall():\n"
+"\tvar number = 0\n"
+"\twhile number < 3:\n"
+"\t\tdraw_square()\n"
+"\t\tjump(110, 0)\n"
+"\t\tnumber += 1"
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 #: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
 #: course/lesson-25-creating-dictionaries/visuals/SyntaxAccessValue.tscn
 msgid "["
-msgstr ""
+msgstr "["
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 msgid "value_1"
-msgstr ""
+msgstr "giá_trị_1"
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid ","
-msgstr ""
+msgstr ","
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 msgid "value_2"
-msgstr ""
+msgstr "giá_trị_2"
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid "..."
-msgstr ""
+msgstr "..."
 
 #: course/lesson-19-creating-arrays/visuals/ArrayDefinitionSyntax.tscn
 #: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
 #: course/lesson-25-creating-dictionaries/visuals/SyntaxAccessValue.tscn
 msgid "]"
-msgstr ""
+msgstr "]"
 
 #: course/lesson-2-your-first-error/ErrorExample.tscn
 #: course/lesson-2-your-first-error/ErrorTranslatorExample.tscn
 msgid "The function \"move\" already exists in this class (at line 22)."
-msgstr ""
+msgstr "Hàm \"move\" đã tồn tại trong lớp này (ở dòng 22)."
 
 #: course/lesson-21-strings/string_error/StringError.tscn
 msgid "INVALID NAME"
-msgstr ""
+msgstr "TÊN KHÔNG HỢP LỆ"
 
 #: course/lesson-21-strings/visuals/RobotToolTip.tscn
 msgid "This is a hint."
-msgstr ""
+msgstr "Đây là một gợi ý."
 
 #: course/lesson-21-strings/visuals/RobotToolTip.tscn
 msgid "Hover over the Robot to learn more"
-msgstr ""
+msgstr "Di chuột lên Robot để tìm hiểu thêm"
 
 #: course/lesson-21-strings/visuals/RobotWithNumberName.tscn
 msgid "70801"
-msgstr ""
+msgstr "70801"
 
 #: course/lesson-21-strings/visuals/RobotWithRegularName.tscn
 msgid "Robot"
-msgstr ""
+msgstr "Robot"
 
 #: course/lesson-22-functions-return-values/visuals/ExampleRoundingHealth.tscn
 msgid "Health: "
-msgstr ""
+msgstr "Máu: "
 
 #: course/lesson-23-append-to-arrays/clearing-meals/ClearingMeals.tscn
 #: course/lesson-23-append-to-arrays/visuals/OrderMeals.tscn
 msgid "Pending orders"
-msgstr ""
+msgstr "Đơn đang chờ"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/ClearingMeals.tscn
 #: course/lesson-23-append-to-arrays/visuals/OrderMeals.tscn
 msgid "Completed"
-msgstr ""
+msgstr "Đã hoàn thành"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/Meal.tscn
 msgid "cheese sandwich"
-msgstr ""
+msgstr "bánh mì kẹp phô mai"
 
 #: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
 msgid "array_name"
-msgstr ""
+msgstr "tên_mảng"
 
 #: course/lesson-24-access-array-indices/visuals/SyntaxAccessIndex.tscn
 msgid "index"
-msgstr ""
+msgstr "chỉ mục"
 
 #: course/lesson-25-creating-dictionaries/visuals/ErrorDuplicateKey.tscn
 msgid "Error: Duplicate key found in Dictionary literal"
-msgstr ""
+msgstr "Lỗi: Phát hiện khoá trùng lặp trong biểu thức Dictionary"
 
 #: course/lesson-25-creating-dictionaries/visuals/SyntaxAccessValue.tscn
 msgid "dictionary"
-msgstr ""
+msgstr "từ điển"
 
 #: course/lesson-25-creating-dictionaries/visuals/SyntaxAccessValue.tscn
 msgid "key"
-msgstr ""
+msgstr "khoá"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/DisplayInventory.tscn
 msgid "Healing Heart"
-msgstr ""
+msgstr "Tim hồi máu"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/DisplayInventory.tscn
 msgid "Gems"
-msgstr ""
+msgstr "Đá quý"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/DisplayInventory.tscn
 msgid "Sword"
-msgstr ""
+msgstr "Kiếm"
 
 #: course/lesson-27-value-types/display-energy/DisplayingEnergy.tscn
 msgid "Energy:"
-msgstr ""
+msgstr "Năng lượng:"
 
 #: course/lesson-27-value-types/display-energy/DisplayingEnergy.tscn
 msgid "?? / 100"
-msgstr ""
+msgstr "?? / 100"
 
 #: course/lesson-27-value-types/player-input/PlayerInput.tscn
 msgid "Select count"
-msgstr ""
+msgstr "Chọn số lượng"
 
 #: course/lesson-27-value-types/player-input/PlayerInput.tscn
 #: ui/components/popups/ConfirmPopup.tscn
 #: ui/components/popups/PracticeLeaveUnfinishedPopup.tscn
 #: ui/components/popups/ReportFormPopup.tscn
 msgid "Cancel"
-msgstr ""
+msgstr "Huỷ"
 
 #: course/lesson-27-value-types/player-input/PlayerInput.tscn
 #: ui/components/popups/TranslationInfoPopup.tscn
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: course/lesson-27-value-types/visuals/ErrorInvalidOperands.tscn
 msgid "Invalid operands 'String' and 'int' in operator '+'."
-msgstr ""
+msgstr "Toán hạng 'String' và 'int' không hợp lệ cho toán tử '+'."
 
 #: course/lesson-28-specifying-types/ErrorInvalidOperands2.tscn
 msgid "Invalid operands for operator."
-msgstr ""
+msgstr "Toán hạng không hợp lệ cho toán tử."
 
 #: course/lesson-28-specifying-types/ErrorInvalidType.tscn
 msgid "Parser Error: The assigned value's type (float) doesn't match the variable's type (Vector2)."
-msgstr ""
+msgstr "Lỗi phân tích cú pháp: Kiểu dữ liệu của giá trị được gán (float) không khớp với kiểu của biến (Vector2)."
 
 #: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
 #: course/lesson-5-your-first-function/VisualFunctionDefinition.tscn
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid ":"
-msgstr ""
+msgstr ":"
 
 #: course/lesson-28-specifying-types/SyntaxTypeHints.tscn
 msgid "Type"
-msgstr ""
+msgstr "Kiểu"
 
 #: course/lesson-5-your-first-function/VisualFunctionDefinition.tscn
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid "func"
-msgstr ""
+msgstr "func"
 
 #: course/lesson-5-your-first-function/VisualFunctionDefinition.tscn
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid "name"
-msgstr ""
+msgstr "tên"
 
 #: course/lesson-5-your-first-function/VisualFunctionDefinition.tscn
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid "("
-msgstr ""
+msgstr "("
 
 #: course/lesson-5-your-first-function/VisualFunctionDefinition.tscn
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid ")"
-msgstr ""
+msgstr ")"
 
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid "parameter_1"
-msgstr ""
+msgstr "tham_số_1"
 
 #: course/lesson-6-multiple-function-parameters/visuals/FunctionDefinitionWithParams.tscn
 msgid "parameter_2"
-msgstr ""
+msgstr "tham_số_2"
 
 #: course/lesson-9-adding-and-subtracting/visuals/ExampleDamage.tscn
 msgid "take_damage(25)"
-msgstr ""
+msgstr "take_damage(25)"
 
 #: course/lesson-9-adding-and-subtracting/visuals/ExampleDamage.tscn
 msgid ""
 "func take_damage(amount):\n"
 "\thealth -= amount"
 msgstr ""
+"func take_damage(amount):\n"
+"\thealth -= amount"
 
 #: course/lesson-9-adding-and-subtracting/visuals/ExampleHeal.tscn
 msgid "heal(25)"
-msgstr ""
+msgstr "heal(25)"
 
 #: ui/UILesson.tscn
 msgid "Title"
-msgstr ""
+msgstr "Tiêu đề"
 
 #: ui/UILesson.tscn
 msgid "Practices"
-msgstr ""
+msgstr "Bài thực hành"
 
 #: ui/UINavigator.tscn
 msgid "Go back to the main menu"
-msgstr ""
+msgstr "Quay lại menu chính"
 
 #: ui/UINavigator.tscn ui/screens/end_screen/EndScreen.tscn
 #: ui/screens/end_screen/SponsorlessEndScreen.tscn
 msgid "Open the course index"
-msgstr ""
+msgstr "Mở mục lục khoá học"
 
 #: ui/UINavigator.tscn ui/UINavigator.gd:431
 msgid "Go back in your navigation history"
-msgstr ""
+msgstr "Quay lại lịch sử điều hướng"
 
 #: ui/UINavigator.tscn ui/components/popups/ReportFormPopup.tscn
 msgid "Report an issue"
-msgstr ""
+msgstr "Báo cáo sự cố"
 
 #: ui/UINavigator.tscn
 msgid "Configure the app"
-msgstr ""
+msgstr "Cấu hình ứng dụng"
 
 #: ui/UIPractice.tscn
 msgid "Suggested Solution"
-msgstr ""
+msgstr "Lời giải gợi ý"
 
 #: ui/UIPractice.tscn
 msgid ""
@@ -823,177 +848,185 @@ msgid ""
 "Warning: Using the suggested solution will leave this practice unfinished.\n"
 "You can come back and try to solve it yourself later."
 msgstr ""
+"Dùng lời giải gợi ý.\n"
+"\n"
+"Cảnh báo: Dùng lời giải gợi ý sẽ khiến bài thực hành này ở trạng thái chưa hoàn thành.\n"
+"Bạn có thể quay lại và tự giải sau."
 
 #: ui/UIPractice.tscn
 msgid "Use Solution"
-msgstr ""
+msgstr "Dùng lời giải"
 
 #: ui/UIPractice.tscn
 msgid "Leave unfinished practice?"
-msgstr ""
+msgstr "Rời bài thực hành chưa xong?"
 
 #: ui/components/BetaIndicator.tscn
 msgid "App in"
-msgstr ""
+msgstr "Bản"
 
 #: ui/components/BetaIndicator.tscn
 msgid "BETA!"
-msgstr ""
+msgstr "BETA!"
 
 #: ui/components/BetaIndicator.tscn
 msgid "found a bug?"
-msgstr ""
+msgstr "gặp lỗi?"
 
 #: ui/components/BigGreenButton.tscn
 msgid "Button"
-msgstr ""
+msgstr "Nút bấm"
 
 #: ui/components/CodeEditor.tscn
 msgid "Toggle the code editor expanded."
-msgstr ""
+msgstr "Mở rộng hoặc thu gọn trình soạn code."
 
 #: ui/components/CodeEditor.tscn
 msgid "Run your code."
-msgstr ""
+msgstr "Chạy code của bạn."
 
 #: ui/components/CodeEditor.tscn
 msgid "Run"
-msgstr ""
+msgstr "Chạy"
 
 #: ui/components/CodeEditor.tscn
 msgid "Toggle the game viewport paused."
-msgstr ""
+msgstr "Tạm dừng hoặc tiếp tục khung hiển thị game."
 
 #: ui/components/CodeEditor.tscn
 msgid "Pause"
-msgstr ""
+msgstr "Tạm dừng"
 
 #: ui/components/CodeEditor.tscn
 msgid "Reset your code to the starting point."
-msgstr ""
+msgstr "Đặt lại code về trạng thái ban đầu."
 
 #: ui/components/CodeEditor.tscn ui/components/RunnableCodeExample.tscn
 msgid "Reset"
-msgstr ""
+msgstr "Đặt lại"
 
 #: ui/components/CodeEditor.tscn
 msgid "Show this practice's solution code."
-msgstr ""
+msgstr "Hiển thị code lời giải của bài thực hành này."
 
 #: ui/components/CodeEditor.tscn
 msgid "Solution"
-msgstr ""
+msgstr "Lời giải"
 
 #: ui/components/CodeEditor.tscn
 msgid "Toggle the output console's visibility."
-msgstr ""
+msgstr "Ẩn hoặc hiện bảng đầu ra."
 
 #: ui/components/CodeEditor.tscn ui/components/OutputConsole.tscn
 msgid "Output"
-msgstr ""
+msgstr "Đầu ra"
 
 #: ui/components/CodeEditor.tscn
 msgid "Continue the course."
-msgstr ""
+msgstr "Tiếp tục khoá học."
 
 #: ui/components/CodeEditor.tscn ui/components/popups/LessonDonePopup.tscn
 #: ui/components/popups/PracticeDonePopup.tscn
 msgid "Continue"
-msgstr ""
+msgstr "Tiếp tục"
 
 #: ui/components/DebuggerConsoleMonitoredVariable.tscn
 #: ui/components/OutputConsolePrintMessage.tscn
 msgid "Value"
-msgstr ""
+msgstr "Giá trị"
 
 #: ui/components/FullScreenButton.tscn
 msgid ""
 "Toggle the app full-screen.\n"
 "Shortcut: F11"
 msgstr ""
+"Bật hoặc tắt chế độ toàn màn hình.\n"
+"Phím tắt: F11"
 
 #: ui/components/GDQuestCreditsLabel.tscn
 msgid "Learn GDScript From Zero is an open source project by [color=#FFD500][url=https://www.gdquest.com/]GDQUEST.COM[/url][/color]"
-msgstr ""
+msgstr "Learn GDScript From Zero là dự án mã nguồn mở của [color=#FFD500][url=https://www.gdquest.com/]GDQUEST.COM[/url][/color]"
 
 #: ui/components/GameView.tscn
 msgid "Paused"
-msgstr ""
+msgstr "Đã tạm dừng"
 
 #: ui/components/GlossaryPopup.tscn
 msgid "Term"
-msgstr ""
+msgstr "Thuật ngữ"
 
 #: ui/components/GlossaryPopup.tscn ui/components/popups/ErrorOverlayPopup.tscn
 msgid "Our error explanation."
-msgstr ""
+msgstr "Giải thích lỗi của chúng tôi."
 
 #: ui/components/OutputConsoleErrorMessage.tscn
 msgid "INFO"
-msgstr ""
+msgstr "THÔNG TIN"
 
 #: ui/components/OutputConsoleErrorMessage.tscn
 msgid "Click to highlight the relevant part of your code"
-msgstr ""
+msgstr "Nhấn để tô sáng phần code liên quan"
 
 #: ui/components/OutputConsoleErrorMessage.tscn
 msgid "at"
-msgstr ""
+msgstr "tại"
 
 #: ui/components/OutputConsoleErrorMessage.tscn
 msgid "line 0, column -1"
-msgstr ""
+msgstr "dòng 0, cột -1"
 
 #: ui/components/OutputConsoleErrorMessage.tscn
 msgid "Click to learn about external errors"
-msgstr ""
+msgstr "Nhấn để tìm hiểu về lỗi bên ngoài"
 
 #: ui/components/OutputConsoleErrorMessage.tscn
 msgid "Sometimes errors are reported outside of your code. [url=external]Why does that happen?[/url]"
-msgstr ""
+msgstr "Đôi khi lỗi được báo nằm ngoài code của bạn. [url=external]Tại sao lại như vậy?[/url]"
 
 #: ui/components/OutputConsoleErrorMessage.tscn
 msgid "Explain"
-msgstr ""
+msgstr "Giải thích"
 
 #: ui/components/QuitButton.tscn
 msgid ""
 "Quit the app.\n"
 "Shortcut: Alt+F4"
 msgstr ""
+"Thoát ứng dụng.\n"
+"Phím tắt: Alt+F4"
 
 #: ui/components/Revealer.tscn
 msgid "Expand"
-msgstr ""
+msgstr "Mở rộng"
 
 #: ui/components/RunnableCodeExample.tscn
 msgid "run()"
-msgstr ""
+msgstr "run()"
 
 #: ui/components/RunnableCodeExample.tscn
 msgid "step"
-msgstr ""
+msgstr "từng bước"
 
 #: ui/components/RunnableCodeExampleDebugger.tscn
 msgid "Debugger"
-msgstr ""
+msgstr "Trình gỡ lỗi"
 
 #: ui/components/popups/ConfirmPopup.tscn
 #: ui/components/popups/PracticeLeaveUnfinishedPopup.tscn
 msgid "Confirm"
-msgstr ""
+msgstr "Xác nhận"
 
 #: ui/components/popups/ErrorOverlayPopup.tscn
 msgid "Why this happens"
-msgstr ""
+msgstr "Vì sao lỗi này xảy ra"
 
 #: ui/components/popups/ErrorOverlayPopup.tscn
 msgid "How to fix this"
-msgstr ""
+msgstr "Cách khắc phục"
 
 #: ui/components/popups/ErrorOverlayPopup.tscn
 msgid "Our suggestion on how to fix it."
-msgstr ""
+msgstr "Gợi ý của chúng tôi về cách khắc phục lỗi."
 
 #: ui/components/popups/ErrorOverlayPopup.tscn
 msgid ""
@@ -1003,14 +1036,19 @@ msgid ""
 "\n"
 "Thank you!"
 msgstr ""
+"Rất tiếc, chúng tôi chưa có phần giải thích cho thông báo lỗi này!\n"
+"\n"
+"Vui lòng dùng nút Báo cáo ở góc trên bên phải để cho chúng tôi biết thêm về cách bạn gặp lỗi này, và chúng tôi sẽ cải thiện kho dữ liệu cho phiên bản ứng dụng tiếp theo.\n"
+"\n"
+"Cảm ơn bạn!"
 
 #: ui/components/popups/ErrorOverlayPopup.tscn
 msgid "Hide"
-msgstr ""
+msgstr "Ẩn"
 
 #: ui/components/popups/ExternalErrorPopup.tscn
 msgid "Where do external errors come from?"
-msgstr ""
+msgstr "Lỗi bên ngoài đến từ đâu?"
 
 #: ui/components/popups/ExternalErrorPopup.tscn
 msgid ""
@@ -1020,186 +1058,205 @@ msgid ""
 "\n"
 "[i]This is like how game engines work too.[/i] There is a lot of hidden code that they execute to ensure your project runs smoothly. And yet, an error in your scripts can break them. We'll try to explain how to address each individual error that you face. Quick, click the [b]Explain[/b] button next to the error message!"
 msgstr ""
+"Các bài học trong khoá này được thiết kế để bạn chỉ cần chỉnh sửa [b]những phần quan trọng[/b]. Nhưng bên ngoài phần bạn nhìn thấy còn rất nhiều đoạn code khác giúp dự án vận hành.\n"
+"\n"
+"Điều đó có nghĩa là đôi khi những thay đổi bạn tạo ra có thể ảnh hưởng đến phần code mà bạn không trực tiếp kiểm soát. Nhưng đừng lo, bạn vẫn có thể tự khắc phục mọi sự cố thông qua phần code mà bạn [b]có thể[/b] chỉnh sửa!\n"
+"\n"
+"[i]Cách hoạt động của các game engine cũng tương tự như vậy.[/i] Có rất nhiều đoạn code ẩn được thực thi để đảm bảo dự án của bạn chạy mượt mà. Tuy nhiên, một lỗi trong script của bạn vẫn có thể làm hỏng chúng. Chúng tôi sẽ cố gắng giải thích cách xử lý từng lỗi mà bạn gặp phải. Hãy nhấn nút [b]Giải thích[/b] bên cạnh thông báo lỗi nhé!"
 
 #: ui/components/popups/ExternalErrorPopup.tscn
 msgid "Got it!"
-msgstr ""
+msgstr "Đã hiểu!"
 
 #: ui/components/popups/LessonDonePopup.tscn
 msgid "Lesson complete!"
-msgstr ""
+msgstr "Hoàn thành bài học!"
 
 #: ui/components/popups/LessonDonePopup.tscn
 msgid ""
 "But there are still some practices\n"
 "that you've skipped."
 msgstr ""
+"Nhưng vẫn còn một số bài thực hành\n"
+"mà bạn đã bỏ qua."
 
 #: ui/components/popups/LessonDonePopup.tscn
 msgid ""
 "[b]Stay[/b] and revisit the study material,\n"
 "or [b]continue[/b] the course."
 msgstr ""
+"[b]Ở lại[/b] để xem lại nội dung bài học,\n"
+"hoặc [b]tiếp tục[/b] khoá học."
 
 #: ui/components/popups/LessonDonePopup.tscn
 #: ui/components/popups/PracticeDonePopup.tscn
 msgid "Stay"
-msgstr ""
+msgstr "Ở lại"
 
 #: ui/components/popups/PracticeDonePopup.tscn
 msgid "Well done!"
-msgstr ""
+msgstr "Làm tốt lắm!"
 
 #: ui/components/popups/PracticeDonePopup.tscn
 msgid "You completed the practice."
-msgstr ""
+msgstr "Bạn đã hoàn thành bài thực hành."
 
 #: ui/components/popups/PracticeDonePopup.tscn
 msgid ""
 "[b]Stay[/b] and play around,\n"
 "or [b]continue[/b] the course."
 msgstr ""
+"[b]Ở lại[/b] để thử nghiệm thêm,\n"
+"hoặc [b]tiếp tục[/b] khoá học."
 
 #: ui/components/popups/PracticeListPopup.tscn
 msgid "Practice List"
-msgstr ""
+msgstr "Danh sách bài thực hành"
 
 #: ui/components/popups/PracticeListPopup.tscn
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Close"
-msgstr ""
+msgstr "Đóng"
 
 #: ui/components/popups/ReportFormPopup.tscn
 msgid "Something does not work"
-msgstr ""
+msgstr "Có tính năng không hoạt động"
 
 #: ui/components/popups/ReportFormPopup.tscn
 msgid "Something is unclear or incorrect"
-msgstr ""
+msgstr "Nội dung chưa rõ ràng hoặc chưa chính xác"
 
 #: ui/components/popups/ReportFormPopup.tscn
 msgid "Suggest an improvement"
-msgstr ""
+msgstr "Đề xuất cải tiến"
 
 #: ui/components/popups/ReportFormPopup.tscn
 msgid "Translation issue"
-msgstr ""
+msgstr "Lỗi bản dịch"
 
 #: ui/components/popups/ReportFormPopup.tscn
 msgid "Write a short description."
-msgstr ""
+msgstr "Viết mô tả ngắn."
 
 #: ui/components/popups/ReportFormPopup.tscn
 msgid "Describe what went wrong, what you were doing, and what you expected to happen."
-msgstr ""
+msgstr "Mô tả lỗi đã xảy ra, bạn đang làm gì lúc đó và kết quả bạn mong đợi."
 
 #: ui/components/popups/ReportFormPopup.tscn
 msgid "Open the contact page on our website with this report prefilled."
-msgstr ""
+msgstr "Mở trang liên hệ trên website của chúng tôi với báo cáo này được điền sẵn."
 
 #: ui/components/popups/ReportFormPopup.tscn
 msgid "Send report"
-msgstr ""
+msgstr "Gửi báo cáo"
 
 #: ui/components/popups/ReportFormPopup.tscn
 msgid "Close the report form without sending anything."
-msgstr ""
+msgstr "Đóng biểu mẫu báo cáo mà không gửi gì."
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Configure the App"
-msgstr ""
+msgstr "Cấu hình ứng dụng"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid ""
 "Pick one of the community-contributed translations.\n"
 "Some translations are not complete yet."
 msgstr ""
+"Chọn một bản dịch do cộng đồng đóng góp.\n"
+"Một số bản dịch vẫn chưa hoàn chỉnh."
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Language"
-msgstr ""
+msgstr "Ngôn ngữ"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "About community translations"
-msgstr ""
+msgstr "Giới thiệu về bản dịch cộng đồng"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "0% of text translated. 0/0 lessons fully translated."
-msgstr ""
+msgstr "Đã dịch 0% nội dung. 0/0 bài học được dịch hoàn chỉnh."
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Make all text in the app bigger or smaller."
-msgstr ""
+msgstr "Phóng to hoặc thu nhỏ toàn bộ chữ trong ứng dụng."
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Text Size"
-msgstr ""
+msgstr "Cỡ chữ"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Sample text"
-msgstr ""
+msgstr "Chữ mẫu"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Change how fast the page scrolls when you use the mouse wheel or touchpad."
-msgstr ""
+msgstr "Thay đổi tốc độ cuộn trang khi bạn dùng con lăn chuột hoặc bàn di chuột."
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Scroll speed"
-msgstr ""
+msgstr "Tốc độ cuộn"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid ""
 "Limit how many frames per second the app draws.\n"
 "Lower values use less resources, which helps when running in the browser, but the app may feel less smooth."
 msgstr ""
+"Giới hạn số khung hình mỗi giây mà ứng dụng vẽ.\n"
+"Giá trị thấp hơn sẽ dùng ít tài nguyên hơn, hữu ích khi chạy trên trình duyệt, nhưng ứng dụng có thể kém mượt hơn."
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Max framerate"
-msgstr ""
+msgstr "FPS tối đa"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "60 FPS"
-msgstr ""
+msgstr "60 FPS"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "30 FPS"
-msgstr ""
+msgstr "30 FPS"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "No Limit"
-msgstr ""
+msgstr "Không giới hạn"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid ""
 "Reduce the contrast between the text and the background.\n"
 "This makes the app easier on your eyes."
 msgstr ""
+"Giảm độ tương phản giữa chữ và nền.\n"
+"Điều này giúp ứng dụng dịu mắt hơn."
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Lower contrast"
-msgstr ""
+msgstr "Giảm tương phản"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Enabled"
-msgstr ""
+msgstr "Đã bật"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid ""
 "Switch to a font designed to be easier to read for people with dyslexia.\n"
 "This does not work with languages like Chinese and Japanese."
 msgstr ""
+"Chuyển sang phông chữ được thiết kế giúp người mắc chứng khó đọc dễ đọc hơn.\n"
+"Tuỳ chọn này không hoạt động với các ngôn ngữ như tiếng Trung và tiếng Nhật."
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Dyslexia Font"
-msgstr ""
+msgstr "Phông chữ cho người khó đọc"
 
 #: ui/components/popups/SettingsPopup.tscn
 msgid "Apply"
-msgstr ""
+msgstr "Áp dụng"
 
 #: ui/components/popups/TranslationInfoPopup.tscn
 msgid "Community Translations"
-msgstr ""
+msgstr "Bản dịch cộng đồng"
 
 #: ui/components/popups/TranslationInfoPopup.tscn
 msgid ""
@@ -1211,128 +1268,135 @@ msgid ""
 "\n"
 "Thank you to everyone who has contributed translations so far."
 msgstr ""
+"Các ngôn ngữ có sẵn trong ứng dụng này do tình nguyện viên cộng đồng dịch. Chúng không được hỗ trợ chính thức, và một số bản dịch có thể chưa đầy đủ hoặc còn thiếu hoàn toàn.\n"
+"\n"
+"Nếu bạn thấy một số đoạn vẫn hiển thị bằng tiếng Anh khi đang dùng ngôn ngữ khác, điều đó là bình thường — nghĩa là phần đó của ứng dụng chưa được dịch.\n"
+"\n"
+"Nếu bạn muốn chung tay hoàn thiện các bản dịch, chúng tôi luôn hoan nghênh đóng góp của bạn. Bạn có thể xem hướng dẫn tại đây: [b][url=https://github.com/GDQuest/learn-gdscript-translations/#readme]Cách đóng góp bản dịch[/url][/b]\n"
+"\n"
+"Xin cảm ơn tất cả những người đã đóng góp bản dịch cho đến nay."
 
 #: ui/screens/course_outliner/CourseLessonDetails.tscn
 msgid "Lesson Title Goes Here"
-msgstr ""
+msgstr "Tiêu đề bài học"
 
 #: ui/screens/course_outliner/CourseLessonDetails.tscn
 msgid "Lesson read"
-msgstr ""
+msgstr "Bài học đã đọc"
 
 #: ui/screens/course_outliner/CourseLessonDetails.tscn
 msgid "Quizzes completed"
-msgstr ""
+msgstr "Câu đố đã hoàn thành"
 
 #: ui/screens/course_outliner/CourseLessonDetails.tscn
 msgid "0 / 0"
-msgstr ""
+msgstr "0 / 0"
 
 #: ui/screens/course_outliner/CourseLessonDetails.tscn
 msgid "Practices completed"
-msgstr ""
+msgstr "Bài thực hành đã hoàn thành"
 
 #: ui/screens/course_outliner/CourseLessonDetails.tscn
 msgid "Amount of Translated Text"
-msgstr ""
+msgstr "Tỉ lệ nội dung đã dịch"
 
 #: ui/screens/course_outliner/CourseLessonDetails.tscn
 msgid "0%"
-msgstr ""
+msgstr "0%"
 
 #: ui/screens/course_outliner/CourseLessonDetails.tscn
 msgid "\t[b][url=https://github.com/GDQuest/learn-gdscript-translations/#readme]How to contribute translations[/url][/b]"
-msgstr ""
+msgstr "\t[b][url=https://github.com/GDQuest/learn-gdscript-translations/#readme]Cách đóng góp bản dịch[/url][/b]"
 
 #: ui/screens/course_outliner/CourseLessonDetails.tscn
 #: ui/screens/course_outliner/CourseLessonDetails.gd:86
 #: ui/screens/course_outliner/CourseLessonDetails.gd:118
 msgid "Start Lesson"
-msgstr ""
+msgstr "Bắt đầu bài học"
 
 #: ui/screens/course_outliner/CourseLessonItem.tscn
 msgid "L12."
-msgstr ""
+msgstr "B12."
 
 #: ui/screens/course_outliner/CourseLessonItem.tscn
 msgid "Lesson Title"
-msgstr ""
+msgstr "Tiêu đề bài học"
 
 #: ui/screens/course_outliner/CourseLessonItem.tscn
 msgid "A/文 100%"
-msgstr ""
+msgstr "A/文 100%"
 
 #: ui/screens/course_outliner/CourseLessonList.tscn
 msgid "This course is 80% translated. Incomplete lessons will contain English text."
-msgstr ""
+msgstr "Khoá học này đã được dịch 80%. Các bài học chưa hoàn chỉnh sẽ còn văn bản tiếng Anh."
 
 #: ui/screens/course_outliner/CourseOutliner.tscn
 msgid "Course Index - "
-msgstr ""
+msgstr "Mục lục khoá học - "
 
 #: ui/screens/course_outliner/CourseOutliner.tscn
 msgid "Course Title Goes Here"
-msgstr ""
+msgstr "Tiêu đề khoá học"
 
 #: ui/screens/course_outliner/CourseOutliner.tscn
 msgid "Reset Progress"
-msgstr ""
+msgstr "Đặt lại tiến độ"
 
 #: ui/screens/course_outliner/CourseOutliner.tscn
 msgid "Confirm Resetting Progress"
-msgstr ""
+msgstr "Xác nhận đặt lại tiến độ"
 
 #: ui/screens/end_screen/CourseThumbnail.tscn
 msgid "Early Access release: 2024/01/30"
-msgstr ""
+msgstr "Bản phát hành Early Access: 2024/01/30"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "YOU MADE IT!"
-msgstr ""
+msgstr "BẠN ĐÃ LÀM ĐƯỢC RỒI!"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "Not only did you learn the foundations of coding, you're a big step closer to making your own games."
-msgstr ""
+msgstr "Bạn không chỉ nắm được nền tảng lập trình, mà còn tiến một bước dài đến việc tự tay làm game."
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "Don't stop here..."
-msgstr ""
+msgstr "Đừng dừng lại ở đây..."
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "The fun stuff starts now!"
-msgstr ""
+msgstr "Những điều thú vị mới chỉ bắt đầu thôi!"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "There are 2 pathways learners traditionally take from here:"
-msgstr ""
+msgstr "Từ đây, người học thường đi theo 2 hướng sau:"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "Following video tutorials"
-msgstr ""
+msgstr "Học theo video hướng dẫn"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "They're a great way to pick up specific game mechanics but they're not as effective when you're trying to learn new skills from the ground up."
-msgstr ""
+msgstr "Đây là cách rất tốt để học từng cơ chế game cụ thể, nhưng lại kém hiệu quả khi bạn muốn học kỹ năng mới từ đầu."
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "• There's no clear learning path."
-msgstr ""
+msgstr "• Không có lộ trình học tập rõ ràng."
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "• Retention and skill acquisition is slow and limited."
-msgstr ""
+msgstr "• Khả năng ghi nhớ và tiếp thu kỹ năng diễn ra chậm và bị hạn chế."
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "We make our fair share of [b][color=#ebc3ff][url=https://www.youtube.com/@Gdquest/videos]free tutorials[/url][/color][/b]. They will come in very handy once you start making games on your own. But to get started, we really recommend you learn how to think like a game developer using [b][color=#ebc3ff][url=https://school.gdquest.com/godot-4-early-access]courses[/url][/color][/b]."
-msgstr ""
+msgstr "Chúng tôi cũng làm rất nhiều [b][color=#ebc3ff][url=https://www.youtube.com/@Gdquest/videos]video hướng dẫn miễn phí[/url][/color][/b]. Chúng sẽ rất hữu ích khi bạn bắt đầu tự làm game. Nhưng để khởi đầu vững chắc, chúng tôi thực sự khuyên bạn nên học cách tư duy như một nhà phát triển game thông qua các [b][color=#ebc3ff][url=https://school.gdquest.com/godot-4-early-access]khoá học[/url][/color][/b]."
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "Learning with courses"
-msgstr ""
+msgstr "Học theo khoá học"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "Note that most available courses online are actually premium series of video tutorials. The problem of retaining information and acquiring real skills unfortunately still applies to them."
-msgstr ""
+msgstr "Lưu ý rằng phần lớn các khoá học trực tuyến hiện nay thực chất chỉ là chuỗi video hướng dẫn có trả phí. Tiếc là vấn đề khó ghi nhớ thông tin và tiếp thu kỹ năng thực thụ vẫn xảy ra với chúng."
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid ""
@@ -1340,34 +1404,37 @@ msgid ""
 "\n"
 "That's the reason we made this app. It is in fact part of our beginner course [b][color=#ebc3ff][url=https://school.gdquest.com/products/bundle_learn_gamedev_godot_4]Learn Gamedev From Zero with Godot[/url][/color][/b]."
 msgstr ""
+"Tại GDQuest, chúng tôi luôn đặt tâm huyết của người làm giáo dục lên hàng đầu. Chúng tôi tin vào việc học đi đôi với thực hành, và việc học không hề nhàm chán. Khi được giảng dạy đúng cách, hầu hết mọi người đều rất thích cảm giác mình đang tiến bộ từng ngày!\n"
+"\n"
+"Đó là lý do chúng tôi tạo ra ứng dụng này. Thực tế, đây là một phần trong khoá học nhập môn [b][color=#ebc3ff][url=https://school.gdquest.com/products/bundle_learn_gamedev_godot_4]Learn Gamedev From Zero with Godot[/url][/color][/b] của chúng tôi."
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "LEARN GAMEDEV WITH GODOT"
-msgstr ""
+msgstr "HỌC LÀM GAME CÙNG GODOT"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "Now available"
-msgstr ""
+msgstr "Hiện đã mở"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "for preorders"
-msgstr ""
+msgstr "đặt trước"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "Godot 4 courses!!"
-msgstr ""
+msgstr "Các khoá học Godot 4!!"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "Teaching gamedev in the classroom?"
-msgstr ""
+msgstr "Bạn đang giảng dạy làm game trên lớp?"
 
 #: ui/screens/end_screen/EndScreen.tscn
 msgid "Get in touch"
-msgstr ""
+msgstr "Liên hệ ngay"
 
 #: ui/screens/end_screen/SponsorlessEndScreen.tscn
 msgid "Congratulations!"
-msgstr ""
+msgstr "Chúc mừng bạn!"
 
 #: ui/screens/end_screen/SponsorlessEndScreen.tscn
 msgid ""
@@ -1375,10 +1442,13 @@ msgid ""
 "\n"
 "You can keep learning with the free series Getting Started with Godot."
 msgstr ""
+"Bạn đã hoàn thành Learn GDScript From Zero. Giờ đây bạn đã nắm được những kiến thức nền tảng để làm game với Godot game engine.\n"
+"\n"
+"Bạn có thể tiếp tục học với loạt bài miễn phí Getting Started with Godot."
 
 #: ui/screens/end_screen/SponsorlessEndScreen.tscn
 msgid "This is an Open-Source project!"
-msgstr ""
+msgstr "Đây là dự án Mã nguồn mở!"
 
 #: ui/screens/end_screen/SponsorlessEndScreen.tscn
 msgid ""
@@ -1386,1125 +1456,1136 @@ msgid ""
 "\n"
 "You can find the app's source code and contribute translations here: Learn GDScript From Zero (Github repository)."
 msgstr ""
+"Giống như Godot, ứng dụng và khoá học này hoàn toàn miễn phí và có mã nguồn mở.\n"
+"\n"
+"Bạn có thể xem mã nguồn của ứng dụng và đóng góp bản dịch tại đây: Learn GDScript From Zero (kho lưu trữ GitHub)."
 
 #: ui/screens/lesson/UIBaseQuiz.tscn
 msgid "Question"
-msgstr ""
+msgstr "Câu hỏi"
 
 #: ui/screens/lesson/UIBaseQuiz.tscn
 msgid ""
 "You've already answered this quiz correctly before.\n"
 "Feel free to try it again to refresh your memory!"
 msgstr ""
+"Bạn đã trả lời đúng câu đố này trước đây rồi.\n"
+"Cứ thoải mái làm lại để ôn lại kiến thức nhé!"
 
 #: ui/screens/lesson/UIBaseQuiz.tscn
 msgid "You need to try to answer once before you can skip a quiz."
-msgstr ""
+msgstr "Bạn cần thử trả lời ít nhất một lần trước khi có thể bỏ qua câu đố."
 
 #: ui/screens/lesson/UIBaseQuiz.tscn
 msgid "Skip"
-msgstr ""
+msgstr "Bỏ qua"
 
 #: ui/screens/lesson/UIBaseQuiz.tscn
 msgid "Submit"
-msgstr ""
+msgstr "Gửi đáp án"
 
 #: ui/screens/lesson/UIBaseQuiz.tscn
 msgid "You're right!"
-msgstr ""
+msgstr "Chính xác!"
 
 #: ui/screens/lesson/UIBaseQuiz.tscn
 msgid "Answers here"
-msgstr ""
+msgstr "Các đáp án ở đây"
 
 #: ui/screens/lesson/UIPracticeButton.tscn
 msgid "Practice title"
-msgstr ""
+msgstr "Tiêu đề bài thực hành"
 
 #: ui/screens/lesson/UIPracticeButton.tscn
 msgid ""
 "You've already completed this practice before.\n"
 "You can give it another go if you want to test your skills!"
 msgstr ""
+"Bạn đã hoàn thành bài thực hành này trước đây rồi.\n"
+"Bạn có thể làm lại nếu muốn thử thách kỹ năng của mình!"
 
 #: ui/screens/lesson/UIPracticeButton.tscn
 msgid "next"
-msgstr ""
+msgstr "tiếp theo"
 
 #: ui/screens/lesson/UIPracticeButton.tscn
 msgid "Open this practice."
-msgstr ""
+msgstr "Mở bài thực hành này."
 
 #: ui/screens/lesson/UIPracticeButton.tscn
 msgid "Practice"
-msgstr ""
+msgstr "Thực hành"
 
 #: ui/screens/lesson/UIPracticeButton.tscn
 msgid "You are here"
-msgstr ""
+msgstr "Bạn đang ở đây"
 
 #: ui/screens/lesson/quizzes/QuizAnswerButton.tscn
 msgid "Answer label"
-msgstr ""
+msgstr "Nhãn đáp án"
 
 #: ui/screens/lesson/quizzes/UIQuizChoice.tscn
 msgid "[b]Question[/b]"
-msgstr ""
+msgstr "[b]Câu hỏi[/b]"
 
 #: ui/screens/practice/PracticeHint.tscn
 msgid "Show Hint"
-msgstr ""
+msgstr "Hiện gợi ý"
 
 #: ui/screens/practice/PracticeInfoPanel.tscn
 msgid "Summary - Lesson Name"
-msgstr ""
+msgstr "Tóm tắt - Tên bài học"
 
 #: ui/screens/practice/PracticeInfoPanel.tscn
 msgid "Goals"
-msgstr ""
+msgstr "Mục tiêu"
 
 #: ui/screens/practice/PracticeInfoPanel.tscn
 msgid "Hints"
-msgstr ""
+msgstr "Gợi ý"
 
 #: ui/screens/practice/PracticeInfoPanel.tscn
 msgid "Checks"
-msgstr ""
+msgstr "Kiểm tra"
 
 #: ui/screens/practice/PracticeInfoPanel.tscn
 msgid "Documentation"
-msgstr ""
+msgstr "Tài liệu tham chiếu"
 
 #: ui/screens/practice/PracticeInfoPanel.tscn
 msgid "Open the list of practices for this lesson."
-msgstr ""
+msgstr "Mở danh sách bài thực hành của bài học này."
 
 #: ui/screens/practice/PracticeInfoPanel.tscn
 msgid "Open Practice List"
-msgstr ""
+msgstr "Mở danh sách thực hành"
 
 #: ui/screens/practice/PracticeTestDisplay.tscn
 msgid "Test text"
-msgstr ""
+msgstr "Văn bản kiểm thử"
 
 #: ui/screens/welcome_screen/WelcomeScreen.tscn
 #: ui/screens/welcome_screen/WelcomeScreen.gd:54
 msgid "START"
-msgstr ""
+msgstr "BẮT ĐẦU"
 
 #: ui/screens/welcome_screen/WelcomeScreen.tscn
 msgid "SELECT LESSON"
-msgstr ""
+msgstr "CHỌN BÀI HỌC"
 
 #: ui/screens/welcome_screen/WelcomeScreen.tscn
 msgid "OPTIONS"
-msgstr ""
+msgstr "TUỲ CHỌN"
 
 #: ui/screens/welcome_screen/WelcomeScreen.tscn
 msgid "QUIT"
-msgstr ""
+msgstr "THOÁT"
 
 #: ui/screens/welcome_screen/WelcomeScreen.tscn
 msgid "An open source project by GDQuest.com"
-msgstr ""
+msgstr "Dự án mã nguồn mở bởi GDQuest.com"
 
 #: course/lesson-1-what-code-is-like/first_practice/TestsWhatCodeIsLike.gd:5
 msgid "Run The Code"
-msgstr ""
+msgstr "Chạy đoạn code"
 
 #: course/lesson-1-what-code-is-like/first_practice/TestsWhatCodeIsLike.gd:5
 msgid "Press the Run button to run the code"
-msgstr ""
+msgstr "Nhấn nút Chạy để chạy đoạn code"
 
 #: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:16
 msgid "Character Is Moving In A Circle Clockwise"
-msgstr ""
+msgstr "Nhân vật di chuyển theo vòng tròn cùng chiều kim đồng hồ"
 
 #: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:21
 #: course/lesson-10-the-game-loop/rotating-sprite/TestsRotating.gd:17
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:33
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:46
 msgid "Did you use rotate() to make the sprite rotate?"
-msgstr ""
+msgstr "Bạn đã dùng hàm rotate() để làm sprite xoay chưa?"
 
 #: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:23
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:35
 msgid "Did you use move_local_x() to make the sprite move locally?"
-msgstr ""
+msgstr "Bạn đã dùng hàm move_local_x() để làm sprite di chuyển theo trục cục bộ chưa?"
 
 #: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:26
 #: course/lesson-10-the-game-loop/rotating-sprite/TestsRotating.gd:30
 #: course/lesson-10-the-game-loop/rotating-sprite/TestsRotating.gd:33
 msgid "The robot is turning in the wrong direction!"
-msgstr ""
+msgstr "Robot đang xoay sai hướng!"
 
 #: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:28
 msgid "The character didn't move as expected."
-msgstr ""
+msgstr "Nhân vật không di chuyển như mong đợi."
 
 #: course/lesson-10-the-game-loop/rotating-sprite/TestsRotating.gd:10
 msgid "Character Is Rotating Clockwise"
-msgstr ""
+msgstr "Nhân vật xoay cùng chiều kim đồng hồ"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:20
 msgid "Moving In A Circle"
-msgstr ""
+msgstr "Di chuyển theo vòng tròn"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:21
 msgid "Movement Is Time Dependent"
-msgstr ""
+msgstr "Chuyển động phụ thuộc theo thời gian"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:22
 msgid "Movement Speed Is Correct"
-msgstr ""
+msgstr "Tốc độ di chuyển chính xác"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:47
 msgid "You need to use delta in your code. Multiplying by delta makes the movement time-dependent."
-msgstr ""
+msgstr "Bạn cần dùng delta trong code của mình. Việc nhân với delta giúp chuyển động phụ thuộc vào thời gian."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:48
 msgid "Both rotate() and move_local_x() need to multiply their value by delta, like this: rotate(2 * delta) and move_local_x(100 * delta)."
-msgstr ""
+msgstr "Cả rotate() và move_local_x() đều cần nhân giá trị của chúng với delta, như sau: rotate(2 * delta) và move_local_x(100 * delta)."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:55
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:24
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:41
 msgid "The _process function is missing; did you remove it?"
-msgstr ""
+msgstr "Không tìm thấy hàm _process; có phải bạn đã xoá nó không?"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:69
 msgid "It looks like you stored values in variables before passing them to the functions."
-msgstr ""
+msgstr "Có vẻ bạn đã lưu các giá trị vào biến trước khi truyền vào hàm."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:70
 msgid "That works in GDScript, but we cannot check the values automatically here."
-msgstr ""
+msgstr "Cách đó hợp lệ trong GDScript, nhưng hệ thống không thể tự động kiểm tra giá trị ở đây."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:71
 msgid "Please write the values directly inside the function calls, like this: rotate(2 * delta) and move_local_x(100 * delta)."
-msgstr ""
+msgstr "Bạn hãy viết trực tiếp giá trị vào bên trong lời gọi hàm, như sau: rotate(2 * delta) và move_local_x(100 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:7
 msgid "Rotating Character Is Time Dependent"
-msgstr ""
+msgstr "Nhân vật xoay phụ thuộc theo thời gian"
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:14
 msgid "Rotation Speed Is 2 Radians Per Second"
-msgstr ""
+msgstr "Tốc độ xoay là 2 radian mỗi giây"
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:33
 msgid "You need to use delta in the rotate() call. Delta is what makes the rotation time-dependent. Try rotate(2 * delta)."
-msgstr ""
+msgstr "Bạn cần dùng delta trong lời gọi rotate(). Biến delta giúp phép xoay phụ thuộc vào thời gian. Hãy thử rotate(2 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:44
 msgid "It looks like you stored the value in a variable before using it."
-msgstr ""
+msgstr "Có vẻ bạn đã lưu giá trị vào một biến trước khi sử dụng."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:45
 msgid "That's valid, but we can't check the value automatically."
-msgstr ""
+msgstr "Cách đó vẫn hợp lệ, nhưng hệ thống không thể kiểm tra giá trị một cách tự động."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:46
 msgid "Please write it directly in the function call: rotate(2 * delta)."
-msgstr ""
+msgstr "Bạn hãy viết trực tiếp vào trong lời gọi hàm: rotate(2 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:49
 msgid "It looks like delta is not being multiplied."
-msgstr ""
+msgstr "Có vẻ delta chưa được dùng trong phép nhân."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:50
 msgid "You need to use the * sign to multiply the speed by delta inside the parentheses, like this: rotate(2 * delta)."
-msgstr ""
+msgstr "Bạn cần dùng dấu * để nhân tốc độ với delta bên trong dấu ngoặc đơn, như sau: rotate(2 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:60
 msgid "The rotation speed is not right. The robot should rotate 2 radians per second. Make sure the call looks like this: rotate(2 * delta)."
-msgstr ""
+msgstr "Tốc độ xoay chưa đúng. Robot cần xoay 2 radian mỗi giây. Hãy đảm bảo lời gọi hàm trông như sau: rotate(2 * delta)."
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:17
 msgid "Angular Speed Variable Is Script Wide"
-msgstr ""
+msgstr "Biến angular_speed có phạm vi toàn script"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:18
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:18
 msgid "Angular Speed Has Value Of 4"
-msgstr ""
+msgstr "Giá trị của angular_speed bằng 4"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:19
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:19
 msgid "Angular Speed Is Used In Process Function"
-msgstr ""
+msgstr "Biến angular_speed được dùng trong hàm _process"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:24
 msgid "The angular_speed isn't script-wide. Did you define it outside of the function?"
-msgstr ""
+msgstr "Biến angular_speed chưa có phạm vi toàn script. Bạn đã khai báo nó ở bên ngoài hàm chưa?"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:30
 msgid "The angular speed variable doesn't exist or isn't script-wide. Make it script-wide first."
-msgstr ""
+msgstr "Biến angular_speed không tồn tại hoặc chưa có phạm vi toàn script. Hãy đặt biến này ở phạm vi toàn script trước."
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:34
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:36
 msgid "Angular speed variable's value is %s; It should be 4."
-msgstr ""
+msgstr "Giá trị của biến angular_speed đang là %s; đúng ra phải là 4."
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:40
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:42
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:59
 msgid "The '_process(delta)' function is missing; did you remove it?"
-msgstr ""
+msgstr "Không tìm thấy hàm '_process(delta)'; có phải bạn đã xoá nó không?"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:51
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:51
 msgid "The rotate() call must multiply angular_speed by delta (e.g. rotate(angular_speed * delta))."
-msgstr ""
+msgstr "Lời gọi rotate() phải nhân angular_speed với delta (ví dụ: rotate(angular_speed * delta))."
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:17
 msgid "Has Angular Speed Variable"
-msgstr ""
+msgstr "Có biến angular_speed"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:20
 msgid "Each Function Uses The Same Variable"
-msgstr ""
+msgstr "Các hàm dùng chung một biến"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:21
 msgid "Angular Speed Is Used In Setter Function"
-msgstr ""
+msgstr "Biến angular_speed được dùng trong hàm setter"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:26
 msgid "The angular_speed variable doesn't exist. Did you define it with the var keyword?"
-msgstr ""
+msgstr "Biến angular_speed không tồn tại. Bạn đã khai báo nó bằng từ khoá var chưa?"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:32
 msgid "The angular speed variable doesn't exist, can't test if it has a value of 4."
-msgstr ""
+msgstr "Biến angular_speed không tồn tại nên không thể kiểm tra xem giá trị có bằng 4 hay không."
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:63
 msgid "It looks like you declared angular_speed more than once. It should only be defined once."
-msgstr ""
+msgstr "Có vẻ bạn đã khai báo angular_speed nhiều hơn một lần. Biến này chỉ nên được định nghĩa một lần thôi."
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:70
 msgid "The 'set_angular_speed(new_angular_speed)' function is missing; did you remove it?"
-msgstr ""
+msgstr "Không tìm thấy hàm 'set_angular_speed(new_angular_speed)'; có phải bạn đã xoá nó không?"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:78
 msgid "The set_angular_speed() function doesn't seem to use the angular_speed variable."
-msgstr ""
+msgstr "Hàm set_angular_speed() có vẻ chưa sử dụng biến angular_speed."
 
 #: course/lesson-12-using-variables/visuals/ErrorAccess.gd:10
 msgid "The identifier \"angular_speed\" isn't declared in the current scope (at line 6)."
-msgstr ""
+msgstr "Định danh \"angular_speed\" chưa được khai báo trong phạm vi hiện tại (ở dòng 6)."
 
 #: course/lesson-12-using-variables/visuals/ErrorAccess.gd:11
 msgid "The [code]set_angular_speed()[/code] function can't use the [code]angular_speed[/code] variable because it isn't script-wide. It also isn't in the [code]set_angular_speed()[/code] function."
-msgstr ""
+msgstr "Hàm [code]set_angular_speed()[/code] không thể dùng biến [code]angular_speed[/code] vì nó không có phạm vi toàn script. Nó cũng không nằm trong hàm [code]set_angular_speed()[/code]."
 
 #: course/lesson-12-using-variables/visuals/ErrorAccess.gd:12
 msgid "Make sure you define the [code]angular_speed[/code] variable in the [code]set_angular_speed()[/code] function, or define it outside of functions so it's script-wide."
-msgstr ""
+msgstr "Hãy đảm bảo bạn định nghĩa biến [code]angular_speed[/code] bên trong hàm [code]set_angular_speed()[/code], hoặc định nghĩa nó bên ngoài các hàm để biến có phạm vi toàn script."
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:13
 msgid "Health Does Not Go Above 80"
-msgstr ""
+msgstr "Máu không vượt quá 80"
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:14
 msgid "Health Limit Is Not Too Low"
-msgstr ""
+msgstr "Giới hạn máu không quá thấp"
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:15
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:15
 msgid "Health Takes Different Values"
-msgstr ""
+msgstr "Máu nhận các giá trị khác nhau"
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:20
 msgid "The health goes above 80 when we heal the character a lot. Did you set the health to 80 when that happens?"
-msgstr ""
+msgstr "Máu vượt quá 80 khi hồi lượng lớn máu cho nhân vật. Bạn đã đặt máu về 80 khi điều đó xảy ra chưa?"
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:26
 msgid "The health limit is too low when we heal the character. Did you set the correct limit?"
-msgstr ""
+msgstr "Giới hạn máu quá thấp khi hồi máu cho nhân vật. Bạn đã đặt đúng mức giới hạn chưa?"
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:35
 msgid ""
 "When healing the character twice by 40 points, the health should go up to 60, then 80. Instead, we got %s.\n"
 "Are you using the amount parameter?"
 msgstr ""
+"Khi hồi máu cho nhân vật hai lần, mỗi lần 40 điểm, máu phải tăng lên 60 rồi 80. Thay vào đó, giá trị nhận được là %s.\n"
+"Bạn có đang dùng tham số amount không?"
 
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:13
 msgid "Health Reaches Zero"
-msgstr ""
+msgstr "Máu về 0"
 
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:14
 msgid "Health Does Not Go Below Zero"
-msgstr ""
+msgstr "Máu không giảm xuống dưới 0"
 
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:20
 msgid "The health stays above 0 when we damage the character a lot. Did you set the health to 0 when that happens?"
-msgstr ""
+msgstr "Máu vẫn lớn hơn 0 khi gây sát thương lớn cho nhân vật. Bạn đã đặt máu về 0 khi điều đó xảy ra chưa?"
 
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:26
 msgid "The health becomes negative if we deal 400 damage to the character. Did you set it to 0?"
-msgstr ""
+msgstr "Máu bị âm nếu gây 400 sát thương cho nhân vật. Bạn đã đặt máu về 0 chưa?"
 
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:32
 msgid ""
 "When damaging the character three times by 10 points, the health should go down to 10, then 0. Instead, we got %s.\n"
 "Are you using the amount parameter?"
 msgstr ""
+"Khi gây sát thương cho nhân vật ba lần, mỗi lần 10 điểm, máu phải giảm xuống 10 rồi 0. Thay vào đó, giá trị nhận được là %s.\n"
+"Bạn có đang dùng tham số amount không?"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:5
 msgid "Statement 1 Is True"
-msgstr ""
+msgstr "Câu lệnh 1 đúng"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:6
 msgid "Statement 2 Is True"
-msgstr ""
+msgstr "Câu lệnh 2 đúng"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:7
 msgid "Statement 3 Is True"
-msgstr ""
+msgstr "Câu lệnh 3 đúng"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:8
 msgid "Statement 4 Is True"
-msgstr ""
+msgstr "Câu lệnh 4 đúng"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:23
 msgid "The first comparison is not correct. Did you use the right comparison?"
-msgstr ""
+msgstr "Phép so sánh thứ nhất chưa đúng. Bạn đã dùng đúng phép so sánh chưa?"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:39
 msgid "The second comparison is not correct. Did you use the right comparison?"
-msgstr ""
+msgstr "Phép so sánh thứ hai chưa đúng. Bạn đã dùng đúng phép so sánh chưa?"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:55
 msgid "The third comparison is not correct. Did you use the right comparison?"
-msgstr ""
+msgstr "Phép so sánh thứ ba chưa đúng. Bạn đã dùng đúng phép so sánh chưa?"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:71
 msgid "The fourth comparison is not correct. Did you use the right comparison?"
-msgstr ""
+msgstr "Phép so sánh thứ tư chưa đúng. Bạn đã dùng đúng phép so sánh chưa?"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:11
 msgid "Addition Is Used To Increase Level"
-msgstr ""
+msgstr "Dùng phép cộng để tăng cấp độ"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:12
 msgid "Multiplication Is Used To Increase Max Health"
-msgstr ""
+msgstr "Dùng phép nhân để tăng máu tối đa"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:13
 msgid "Level Is The Correct Value"
-msgstr ""
+msgstr "Giá trị của level chính xác"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:14
 msgid "Max Health Is The Correct Value"
-msgstr ""
+msgstr "Giá trị của max_health chính xác"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:28
 msgid "It looks like level isn't increasing every level. Did you add 1 to it?"
-msgstr ""
+msgstr "Có vẻ như level không tăng sau mỗi lần lên cấp. Bạn đã cộng thêm 1 vào nó chưa?"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:46
 msgid "It looks like max_health isn't increasing exponentially. Did you multiply it by a value greater than 1?"
-msgstr ""
+msgstr "Có vẻ như max_health không tăng theo cấp số nhân. Bạn đã nhân nó với một giá trị lớn hơn 1 chưa?"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:54
 msgid "Level variable's value is %s; It should be 3 after levelling up twice."
-msgstr ""
+msgstr "Giá trị của biến level là %s; lẽ ra phải là 3 sau khi lên cấp hai lần."
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:61
 msgid "Max health variable's value is %s; It should be 121 after levelling up twice."
-msgstr ""
+msgstr "Giá trị của biến max_health là %s; lẽ ra phải là 121 sau khi lên cấp hai lần."
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:28
 msgid "Multiplication Is Used To Reduce Damage Amount"
-msgstr ""
+msgstr "Dùng phép nhân để giảm lượng sát thương"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:29
 msgid "Damage Amount Is Correct Value"
-msgstr ""
+msgstr "Lượng sát thương có giá trị chính xác"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:36
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:29
 msgid "It looks like the take_damage function is missing; did you remove it?"
-msgstr ""
+msgstr "Có vẻ như hàm take_damage bị thiếu; bạn có xoá nhầm nó không?"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:108
 msgid "It looks like amount isn't reduced by a percentage. Did you multiply it by a value less than 1?"
-msgstr ""
+msgstr "Có vẻ như amount chưa được giảm theo phần trăm. Bạn đã nhân nó với một giá trị nhỏ hơn 1 chưa?"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:114
 msgid "The character did not take half damage despite being level 3. Did you multiply the amount by 0.5 to reduce it?"
-msgstr ""
+msgstr "Nhân vật không nhận một nửa sát thương dù đang ở cấp 3. Bạn đã nhân amount với 0.5 để giảm sát thương chưa?"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:118
 msgid "The character appears not to be taking full damage when their level is below 3. Did you use a condition to limit damage reduction to when the level is greater or equal to 3?"
-msgstr ""
+msgstr "Nhân vật có vẻ không nhận toàn bộ sát thương khi cấp độ dưới 3. Bạn đã dùng điều kiện để chỉ giảm sát thương khi cấp độ lớn hơn hoặc bằng 3 chưa?"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:120
 msgid "The character appears to be taking 0 damage when its level is less than 3. Did you subtract the amount to health when the level is less than 3?"
-msgstr ""
+msgstr "Nhân vật có vẻ nhận 0 sát thương khi cấp độ nhỏ hơn 3. Bạn đã trừ amount khỏi health khi cấp độ nhỏ hơn 3 chưa?"
 
 #: course/lesson-16-2d-vectors/increase_scale/TestScaleIncreased.gd:11
 msgid "Use A Vector To Increase Scale"
-msgstr ""
+msgstr "Dùng Vector để tăng tỉ lệ kích thước"
 
 #: course/lesson-16-2d-vectors/increase_scale/TestScaleIncreased.gd:12
 msgid "The Scale Is Correct After Gaining Multiple Levels"
-msgstr ""
+msgstr "Tỉ lệ kích thước chính xác sau khi lên nhiều cấp"
 
 #: course/lesson-16-2d-vectors/increase_scale/TestScaleIncreased.gd:35
 msgid "It looks like the scale isn't increasing by some vector. Did you add a vector to scale?"
-msgstr ""
+msgstr "Có vẻ như scale không tăng thêm theo một vector. Bạn đã cộng thêm một vector vào scale chưa?"
 
 #: course/lesson-16-2d-vectors/increase_scale/TestScaleIncreased.gd:45
 msgid "scale's value is %s; It should be (1.4, 1.4) after levelling up 2 times."
-msgstr ""
+msgstr "Giá trị của scale là %s; lẽ ra phải là (1.4, 1.4) sau khi lên cấp 2 lần."
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:11
 msgid "Use Vector 2 To Reset Robot"
-msgstr ""
+msgstr "Dùng Vector2 để đặt lại robot"
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:12
 msgid "Robot Scale Is Reset"
-msgstr ""
+msgstr "Đã đặt lại tỉ lệ kích thước của robot"
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:13
 msgid "Robot Position Is Reset"
-msgstr ""
+msgstr "Đã đặt lại vị trí của robot"
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:72
 msgid "It looks like scale or position isn't reset using a Vector2 (directly or via a Vector2 variable)."
-msgstr ""
+msgstr "Có vẻ như scale hoặc position chưa được đặt lại bằng Vector2 (trực tiếp hoặc thông qua một biến Vector2)."
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:79
 msgid "scale's value is %s; It should be (1.0, 1.0) after resetting."
-msgstr ""
+msgstr "Giá trị của scale là %s; lẽ ra phải là (1.0, 1.0) sau khi đặt lại."
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:86
 msgid "position's value is %s; It should be (0.0, 0.0) after resetting."
-msgstr ""
+msgstr "Giá trị của position là %s; lẽ ra phải là (0.0, 0.0) sau khi đặt lại."
 
 #: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:13
 #: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:13
 msgid "Robot Moves To Bottom Row"
-msgstr ""
+msgstr "Robot di chuyển tới hàng dưới cùng"
 
 #: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:15
 msgid "Use a While Loop to Move"
-msgstr ""
+msgstr "Dùng vòng lặp while để di chuyển"
 
 #: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:23
 msgid "The robot stopped above the bottom row. The cell.y member variable should be equal to board_size.y - 1 (the last row in the board)."
-msgstr ""
+msgstr "Robot đã dừng ở phía trên hàng dưới cùng. Biến thành viên cell.y phải bằng board_size.y - 1 (hàng cuối cùng trên bàn cờ)."
 
 #: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:26
 msgid "The robot moved below the bottom row. The cell.y member variable should be equal to board_size.y - 1 (the last row in the board)."
-msgstr ""
+msgstr "Robot đã di chuyển xuống quá hàng dưới cùng. Biến thành viên cell.y phải bằng board_size.y - 1 (hàng cuối cùng trên bàn cờ)."
 
 #: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:40
 msgid "Your while loop needs to contain the code that moves the robot."
-msgstr ""
+msgstr "Vòng lặp while của bạn cần chứa đoạn code di chuyển robot."
 
 #: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:15
 msgid "Use a For Loop to Move"
-msgstr ""
+msgstr "Dùng vòng lặp for để di chuyển"
 
 #: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:23
 msgid "The robot stopped above the bottom row. Its cell.y should be equal to board_size.y - 1."
-msgstr ""
+msgstr "Robot đã dừng ở phía trên hàng dưới cùng. Giá trị cell.y của nó phải bằng board_size.y - 1."
 
 #: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:26
 msgid "The robot moved below the bottom row. Its cell.y should be equal to board_size.y - 1."
-msgstr ""
+msgstr "Robot đã di chuyển xuống quá hàng dưới cùng. Giá trị cell.y của nó phải bằng board_size.y - 1."
 
 #: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:40
 msgid "Your for loop needs to contain the code that moves the robot."
-msgstr ""
+msgstr "Vòng lặp for của bạn cần chứa đoạn code di chuyển robot."
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:40
 msgid "Use a For Loop to Draw Rectangles"
-msgstr ""
+msgstr "Dùng vòng lặp for để vẽ hình chữ nhật"
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:41
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:40
 msgid "Draw Three Squares"
-msgstr ""
+msgstr "Vẽ ba hình vuông"
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:43
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:41
 msgid "Squares Are All 100 By 100"
-msgstr ""
+msgstr "Các hình vuông đều có kích thước 100 x 100"
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:46
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:43
 msgid "Shapes Are 100 Pixels Apart"
-msgstr ""
+msgstr "Các hình cách nhau 100 pixel"
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:62
 msgid "Your for loop needs to contain the code to draw the rectangles."
-msgstr ""
+msgstr "Vòng lặp for của bạn cần chứa đoạn code để vẽ các hình chữ nhật."
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:67
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:48
 msgid "You drew %s squares but you need to draw 3."
-msgstr ""
+msgstr "Bạn đã vẽ %s hình vuông nhưng cần vẽ 3 hình."
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:81
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:56
 msgid "Shape3D number %s is not a square of size 100 by 100."
-msgstr ""
+msgstr "Hình số %s không phải là hình vuông kích thước 100 x 100."
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:88
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:74
 msgid "There are fewer than 3 shapes, we can't test if shapes are 100 pixels apart."
-msgstr ""
+msgstr "Có ít hơn 3 hình nên chưa thể kiểm tra xem các hình có cách nhau 100 pixel hay không."
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:96
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:81
 msgid "Shapes are not separated by 100 pixels on the X axis."
-msgstr ""
+msgstr "Các hình không cách nhau 100 pixel theo trục X."
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:18
 msgid "Path contains values that are not Vector2"
-msgstr ""
+msgstr "Đường đi chứa các giá trị không phải Vector2"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:25
 msgid "Path Is Contiguous"
-msgstr ""
+msgstr "Đường đi liền mạch"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:26
 msgid "Turtle Reaches The Robot"
-msgstr ""
+msgstr "Rùa đi tới chỗ robot"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:27
 msgid "Path Does Not Hit Obstacles"
-msgstr ""
+msgstr "Đường đi không chạm chướng ngại vật"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:32
 msgid "No points found in variable turtle_path. Did you write Vector2 coordinates in the variable's array?"
-msgstr ""
+msgstr "Không tìm thấy điểm nào trong biến turtle_path. Bạn đã viết các toạ độ Vector2 vào trong mảng của biến chưa?"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:37
 msgid "We found at least two points that are not next to one another. Did you forget some coordinates, or did you try to move the turtle diagonally?"
-msgstr ""
+msgstr "Có ít nhất hai điểm không nằm cạnh nhau. Bạn có quên toạ độ nào không, hay bạn đang cố cho rùa đi chéo?"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:46
 msgid "The last point should be at the robot's coordinates, %s, but it is %s instead."
-msgstr ""
+msgstr "Điểm cuối cùng phải nằm ở toạ độ của robot là %s, nhưng hiện tại lại là %s."
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:55
 msgid "The turtle hit a rock at coordinates %s. You need to change its path."
-msgstr ""
+msgstr "Rùa đã đụng phải tảng đá tại toạ độ %s. Bạn cần thay đổi đường đi của nó."
 
 #: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:13
 msgid "All Units Are Selected"
-msgstr ""
+msgstr "Tất cả đơn vị đều được chọn"
 
 #: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:14
 msgid "Only Units Are Selected"
-msgstr ""
+msgstr "Chỉ các đơn vị được chọn"
 
 #: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:20
 msgid "Unit in cell %s not selected."
-msgstr ""
+msgstr "Đơn vị ở ô %s chưa được chọn."
 
 #: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:27
 msgid "Trying to select a cell that doesn't contain a unit: %s."
-msgstr ""
+msgstr "Đang cố chọn một ô không chứa đơn vị: %s."
 
 #: course/lesson-2-your-first-error/first-error/TestsFixError.gd:4
 msgid "Remove Errors"
-msgstr ""
+msgstr "Loại bỏ lỗi"
 
 #: course/lesson-2-your-first-error/first-error/TestsFixError.gd:10
 msgid "There's still a comment in your code. You need to remove the comment sign (#)."
-msgstr ""
+msgstr "Vẫn còn một dòng chú thích trong code của bạn. Bạn cần xoá dấu chú thích (#)."
 
 #: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:41
 msgid "Rectangles Have The Correct Size"
-msgstr ""
+msgstr "Các hình chữ nhật có kích thước đúng"
 
 #: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:42
 msgid "Rectangles Do Not Overlap"
-msgstr ""
+msgstr "Các hình chữ nhật không chồng lên nhau"
 
 #: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:47
 msgid "We expected 4 polygons, but you drew %s instead."
-msgstr ""
+msgstr "Cần vẽ 4 đa giác, nhưng bạn đã vẽ %s hình."
 
 #: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:51
 msgid "At least one of the rectangles does not have the expected size."
-msgstr ""
+msgstr "Ít nhất một hình chữ nhật không có kích thước như mong muốn."
 
 #: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:62
 msgid "At least two drawn shape intersect. Did you pass arguments big enough to the jump() function?"
-msgstr ""
+msgstr "Ít nhất hai hình đã vẽ giao nhau. Bạn đã truyền đối số đủ lớn cho hàm jump() chưa?"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:18
 msgid "Robot Moves Along Blue Path"
-msgstr ""
+msgstr "Robot di chuyển theo đường màu xanh dương"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:20
 msgid "Code Uses Move To"
-msgstr ""
+msgstr "Code có sử dụng move_to"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:25
 msgid "The robot's path changed. Did you change the robot_path array?"
-msgstr ""
+msgstr "Đường đi của robot đã bị thay đổi. Bạn có sửa mảng robot_path không?"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:28
 msgid "The robot didn't move at all. Did you call robot.move_to()?"
-msgstr ""
+msgstr "Robot không hề di chuyển. Bạn đã gọi robot.move_to() chưa?"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:33
 msgid "The robot moved fewer times than it should have. Did you use a loop and move once for each point in the robot_path array?"
-msgstr ""
+msgstr "Robot di chuyển ít lần hơn mức cần thiết. Bạn đã dùng vòng lặp để di chuyển một lần cho mỗi điểm trong mảng robot_path chưa?"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:45
 msgid "The robot's movement path doesn't match the robot_path array. They should be the same."
-msgstr ""
+msgstr "Đường di chuyển của robot không khớp với mảng robot_path. Chúng phải giống nhau."
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:58
 msgid "Did you use a for loop to call robot.move_to() with each cell in robot_path?"
-msgstr ""
+msgstr "Bạn đã dùng vòng lặp for để gọi robot.move_to() với từng ô trong robot_path chưa?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:12
 msgid "Use For Loop"
-msgstr ""
+msgstr "Sử dụng vòng lặp for"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:13
 msgid "Robot Combo Is Correct"
-msgstr ""
+msgstr "Chuỗi đòn đánh của robot chính xác"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:20
 msgid "The run function is missing; did you remove it?"
-msgstr ""
+msgstr "Hàm run bị thiếu; bạn có xoá nhầm nó không?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:23
 msgid "Your code has no for loop. You need to use a for loop to complete this practice, even if there are other solutions!"
-msgstr ""
+msgstr "Code của bạn chưa có vòng lặp for. Bạn cần dùng vòng lặp for để hoàn thành bài thực hành này, ngay cả khi có những cách giải khác!"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:34
 msgid "Your code does not play any animations. Did you remember to call play_animation() in your for loop?"
-msgstr ""
+msgstr "Code của bạn không phát hoạt ảnh nào. Bạn đã nhớ gọi play_animation() trong vòng lặp for chưa?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:48
 msgid "It seems you're passing the entire array of combos instead of a single animation name at a time."
-msgstr ""
+msgstr "Có vẻ như bạn đang truyền cả mảng chuỗi đòn đánh thay vì từng tên hoạt ảnh một."
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:63
 msgid "Your code does not use the iterator. Did you remember to call play_animation(%s) in your for loop?"
-msgstr ""
+msgstr "Code của bạn chưa sử dụng biến lặp. Bạn đã nhớ gọi play_animation(%s) trong vòng lặp for chưa?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:85
 msgid "The combo isn't correct. Did you use the right actions in the right order?"
-msgstr ""
+msgstr "Chuỗi đòn đánh chưa đúng. Bạn đã dùng đúng các hành động theo đúng thứ tự chưa?"
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:17
 msgid "Robot Name Is A String"
-msgstr ""
+msgstr "Tên robot là một chuỗi"
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:22
 msgid "The robot_name variable doesn't exist."
-msgstr ""
+msgstr "Biến robot_name không tồn tại."
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:26
 msgid "The robot_name variable is set to 0. Did you change its value?"
-msgstr ""
+msgstr "Biến robot_name đang được gán bằng 0. Bạn đã thay đổi giá trị của nó chưa?"
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:28
 msgid "The robot_name isn't a string. Did you add quotes around the value?"
-msgstr ""
+msgstr "Biến robot_name không phải là một chuỗi. Bạn đã thêm dấu ngoặc kép quanh giá trị chưa?"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:16
 msgid "Function Maps Cell To World Coordinates"
-msgstr ""
+msgstr "Hàm ánh xạ toạ độ ô sang toạ độ thế giới"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:21
 msgid "Function convert_to_world_coordinates() does not exist. Did you make a typo or not define it?"
-msgstr ""
+msgstr "Hàm convert_to_world_coordinates() không tồn tại. Bạn có gõ nhầm tên hay chưa định nghĩa nó không?"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:24
 msgid "We didn't find any \"return\" keyword in your code. Did you forget to return the value from the convert_to_world_coordinates() function?"
-msgstr ""
+msgstr "Không tìm thấy từ khoá \"return\" nào trong code của bạn. Bạn có quên trả về giá trị từ hàm convert_to_world_coordinates() không?"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:30
 msgid "When converting cell %s to world coordinates, we got %s, but we expected %s."
-msgstr ""
+msgstr "Khi chuyển đổi ô %s sang toạ độ thế giới, kết quả nhận được là %s, nhưng kết quả mong muốn là %s."
 
 #: course/lesson-22-functions-return-values/visuals/grid_demo/GridDemo.gd:35
 #: course/lesson-22-functions-return-values/visuals/grid_demo/GridDemo.gd:65
 msgid "Hover over a cell to see its pixel position"
-msgstr ""
+msgstr "Di chuột qua một ô để xem vị trí pixel của ô đó"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:13
 msgid "Used Pop Front"
-msgstr ""
+msgstr "Đã dùng pop_front"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:14
 msgid "Used Append"
-msgstr ""
+msgstr "Đã dùng append"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:15
 msgid "Completed Orders Contain All Elements"
-msgstr ""
+msgstr "Mảng completed_orders chứa đủ tất cả phần tử"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:16
 msgid "Starting Data Unchanged"
-msgstr ""
+msgstr "Dữ liệu ban đầu không bị thay đổi"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:21
 msgid "We found no call to the pop_front() function. Did you forget to call it?"
-msgstr ""
+msgstr "Không tìm thấy lời gọi hàm pop_front(). Bạn có quên gọi nó không?"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:27
 msgid "We found no call to the append() function. Did you forget to call it?"
-msgstr ""
+msgstr "Không tìm thấy lời gọi hàm append(). Bạn có quên gọi nó không?"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:35
 msgid "The completed_orders array is empty. Are you sure you appended the elements?"
-msgstr ""
+msgstr "Mảng completed_orders đang trống. Bạn có chắc là đã thêm các phần tử vào cuối mảng chưa?"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:39
 msgid "We expected %s, but got %s instead"
-msgstr ""
+msgstr "Kết quả mong muốn là %s, nhưng lại nhận được %s"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:48
 msgid "It looks like you removed %s from waiting_orders."
-msgstr ""
+msgstr "Có vẻ như bạn đã xoá %s khỏi waiting_orders."
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:11
 msgid "Used Pop Back"
-msgstr ""
+msgstr "Đã dùng pop_back"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:12
 msgid "Used While Loop"
-msgstr ""
+msgstr "Đã dùng vòng lặp while"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:13
 msgid "Crates Array Is Empty"
-msgstr ""
+msgstr "Mảng crates đã trống"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:30
 msgid "We found no call to the pop_back() function. Did you forget to call it?"
-msgstr ""
+msgstr "Không tìm thấy lời gọi hàm pop_back(). Bạn có quên gọi nó không?"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:36
 msgid "You didn't use the while keyword"
-msgstr ""
+msgstr "Bạn chưa dùng từ khoá while"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:44
 msgid "The crate array is not empty"
-msgstr ""
+msgstr "Mảng crate vẫn chưa trống"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:27
 msgid "First Track Is Well Positioned"
-msgstr ""
+msgstr "Đường ray thứ nhất được đặt đúng vị trí"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:28
 msgid "Third Track Is Well Positioned"
-msgstr ""
+msgstr "Đường ray thứ ba được đặt đúng vị trí"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:29
 msgid "Fourth Track Is Well Positioned"
-msgstr ""
+msgstr "Đường ray thứ tư được đặt đúng vị trí"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:30
 msgid "All Other Tracks Are Aligned To Grid"
-msgstr ""
+msgstr "Tất cả các đường ray khác được căn chỉnh theo lưới"
 
 #: course/lesson-24-access-array-indices/find-crystals/TestFindCrystals.gd:15
 msgid "Correct Items Have Been Picked"
-msgstr ""
+msgstr "Đã nhặt đúng các vật phẩm"
 
 #: course/lesson-24-access-array-indices/find-crystals/TestFindCrystals.gd:16
 msgid "Picked Correct Item Amount"
-msgstr ""
+msgstr "Đã nhặt đúng số lượng vật phẩm"
 
 #: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:16
 msgid "Add Item Function Works As Intended"
-msgstr ""
+msgstr "Hàm thêm vật phẩm hoạt động đúng như dự kiến"
 
 #: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:17
 msgid "Add Item Function Uses Addition"
-msgstr ""
+msgstr "Hàm thêm vật phẩm có sử dụng phép cộng"
 
 #: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:30
 msgid "The amount of items isn't correct. Does each key have the correct value?"
-msgstr ""
+msgstr "Số lượng vật phẩm chưa đúng. Mỗi khoá đã có giá trị chính xác chưa?"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:17
 msgid "Inventory Has Correct Keys"
-msgstr ""
+msgstr "Túi đồ có đúng các khoá"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:18
 msgid "Inventory Has Correct Values"
-msgstr ""
+msgstr "Túi đồ có đúng các giá trị"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:26
 msgid "The amount of items is not as expected. The inventory should have %s items but your inventory has %s."
-msgstr ""
+msgstr "Số lượng vật phẩm không như mong muốn. Túi đồ phải có %s loại vật phẩm nhưng túi đồ của bạn lại có %s."
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:29
 msgid "Are you missing any items?"
-msgstr ""
+msgstr "Bạn có bỏ sót vật phẩm nào không?"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:36
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:54
 msgid "The inventory doesn't contain all the required items. Make sure you have '%s' as keys in your inventory dictionary."
-msgstr ""
+msgstr "Túi đồ chưa chứa đủ tất cả vật phẩm bắt buộc. Hãy đảm bảo bạn có các khoá '%s' trong từ điển inventory của mình."
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:59
 msgid "The values for one or more items aren't correct. You need %s healing hearts, %s gems, and %s sword."
-msgstr ""
+msgstr "Giá trị của một hoặc nhiều vật phẩm chưa đúng. Bạn cần %s trái tim hồi máu, %s viên ngọc và %s thanh kiếm."
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:11
 msgid "All Items Are Displayed"
-msgstr ""
+msgstr "Tất cả vật phẩm đều được hiển thị"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:12
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:12
 msgid "Code Uses A For Loop"
-msgstr ""
+msgstr "Code dùng vòng lặp for"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:19
 msgid "The number of items displayed does not match the number of items in the inventory. Did you display each item exactly once?"
-msgstr ""
+msgstr "Số lượng vật phẩm hiển thị không khớp với số lượng vật phẩm trong kho đồ. Bạn đã hiển thị mỗi vật phẩm đúng một lần chưa?"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:29
 msgid "The displayed items do not match the inventory variable's content. Did you call the display_item() function for each item in the inventory?"
-msgstr ""
+msgstr "Các vật phẩm hiển thị không khớp với nội dung của biến inventory. Bạn đã gọi hàm display_item() cho từng vật phẩm trong inventory chưa?"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:44
 msgid "Your code does not use a for loop to call display_item(). Please make sure you display each item inside the loop."
-msgstr ""
+msgstr "Code của bạn chưa dùng vòng lặp for để gọi display_item(). Hãy đảm bảo bạn hiển thị từng vật phẩm bên trong vòng lặp."
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:11
 msgid "All Units Are Displayed"
-msgstr ""
+msgstr "Tất cả đơn vị đều được hiển thị"
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:19
 msgid "The number of units displayed does not match the number of units in the units dictionary. Did you place each unit exactly once?"
-msgstr ""
+msgstr "Số lượng đơn vị được hiển thị không khớp với số lượng đơn vị trong từ điển units. Bạn đã đặt mỗi đơn vị đúng một lần chưa?"
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:29
 msgid "The displayed units do not match the units variable's content. Did you call the place_unit() function for each unit in the units dictionary?"
-msgstr ""
+msgstr "Các đơn vị hiển thị không khớp với nội dung của biến units. Bạn đã gọi hàm place_unit() cho từng đơn vị trong từ điển units chưa?"
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:43
 msgid "Your code does not use a for loop to call place_unit(). Please make sure you place each unit inside the loop."
-msgstr ""
+msgstr "Code của bạn chưa dùng vòng lặp for để gọi place_unit(). Hãy đảm bảo bạn đặt từng đơn vị bên trong vòng lặp."
 
 #: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:11
 msgid "Displayed Energy Matches Energy Value"
-msgstr ""
+msgstr "Năng lượng hiển thị khớp với giá trị energy"
 
 #: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:17
 msgid "The energy variable is not an int anymore. Did you change the energy value?"
-msgstr ""
+msgstr "Biến energy không còn là kiểu int nữa. Bạn có thay đổi giá trị của energy không?"
 
 #: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:21
 msgid "The value of the energy variable does not match the displayed text. Did you call the str() function?"
-msgstr ""
+msgstr "Giá trị của biến energy không khớp với văn bản hiển thị. Bạn đã gọi hàm str() chưa?"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:13
 msgid "Item Count Is Int"
-msgstr ""
+msgstr "Số lượng vật phẩm có kiểu int"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:14
 msgid "Item Count Matches Player Input"
-msgstr ""
+msgstr "Số lượng vật phẩm khớp với đầu vào của người chơi"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:19
 msgid "Item count is not of type int. Did you use the int() function to convert the player_input value?"
-msgstr ""
+msgstr "Số lượng vật phẩm (item_count) không thuộc kiểu int. Bạn đã dùng hàm int() để chuyển đổi giá trị player_input chưa?"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:27
 msgid "Item count is not of type int. We can't compare it to the player_input value."
-msgstr ""
+msgstr "Số lượng vật phẩm (item_count) không thuộc kiểu int nên không thể so sánh với giá trị player_input."
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:31
 msgid "Player input is not of its original type anymore. Did you change its value?"
-msgstr ""
+msgstr "player_input không còn giữ kiểu dữ liệu ban đầu nữa. Bạn có thay đổi giá trị của nó không?"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:42
 msgid "Vector Has Correct Hint"
-msgstr ""
+msgstr "Biến vector có gợi ý kiểu đúng"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:43
 msgid "Text Has Correct Hint"
-msgstr ""
+msgstr "Biến text có gợi ý kiểu đúng"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:44
 msgid "Whole Number Has Correct Hint"
-msgstr ""
+msgstr "Biến whole_number có gợi ý kiểu đúng"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:45
 msgid "Decimal Number Has Correct Hint"
-msgstr ""
+msgstr "Biến decimal_number có gợi ý kiểu đúng"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:80
 msgid "Whole Number Has Correct Value"
-msgstr ""
+msgstr "Biến whole_number có giá trị đúng"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:81
 msgid "Text Has Correct Value"
-msgstr ""
+msgstr "Biến text có giá trị đúng"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:82
 msgid "Vector Has Correct Value"
-msgstr ""
+msgstr "Biến vector có giá trị đúng"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:83
 msgid "Decimal Number Has Correct Value"
-msgstr ""
+msgstr "Biến decimal_number có giá trị đúng"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:88
 msgid "It looks like you changed the type hint of 'whole_number'. The type should stay 'int'. Only change the value after the '=' sign."
-msgstr ""
+msgstr "Có vẻ bạn đã thay đổi gợi ý kiểu (type hint) của 'whole_number'. Kiểu dữ liệu phải giữ nguyên là 'int'. Bạn chỉ cần đổi giá trị sau dấu '='."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:90
 msgid "The value of 'whole_number' does not match its type hint (int). Change the value after '=' to a whole number with no decimal point, for example: 4"
-msgstr ""
+msgstr "Giá trị của 'whole_number' không khớp với gợi ý kiểu (int). Hãy đổi giá trị sau dấu '=' thành một số nguyên không có dấu thập phân, ví dụ: 4"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:96
 msgid "It looks like you changed the type hint of 'text'. The type should stay 'String'. Only change the value after the '=' sign."
-msgstr ""
+msgstr "Có vẻ bạn đã thay đổi gợi ý kiểu (type hint) của 'text'. Kiểu dữ liệu phải giữ nguyên là 'String'. Bạn chỉ cần đổi giá trị sau dấu '='."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:98
 msgid "The value of 'text' does not match its type hint (String). Change the value after '=' to a text string surrounded by quotes, for example: \"Hello, world!\""
-msgstr ""
+msgstr "Giá trị của 'text' không khớp với gợi ý kiểu (String). Hãy đổi giá trị sau dấu '=' thành một chuỗi văn bản nằm trong dấu ngoặc kép, ví dụ: \"Hello, world!\""
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:104
 msgid "It looks like you changed the type hint of 'vector'. The type should stay 'Vector2'. Only change the value after the '=' sign."
-msgstr ""
+msgstr "Có vẻ bạn đã thay đổi gợi ý kiểu (type hint) của 'vector'. Kiểu dữ liệu phải giữ nguyên là 'Vector2'. Bạn chỉ cần đổi giá trị sau dấu '='."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:106
 msgid "The value of 'vector' does not match its type hint (Vector2). Change the value after '=' to a Vector2, for example: Vector2(1, 1)"
-msgstr ""
+msgstr "Giá trị của 'vector' không khớp với gợi ý kiểu (Vector2). Hãy đổi giá trị sau dấu '=' thành một Vector2, ví dụ: Vector2(1, 1)"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:112
 msgid "It looks like you changed the type hint of 'decimal_number'. The type should stay 'float'. Only change the value after the '=' sign."
-msgstr ""
+msgstr "Có vẻ bạn đã thay đổi gợi ý kiểu (type hint) của 'decimal_number'. Kiểu dữ liệu phải giữ nguyên là 'float'. Bạn chỉ cần đổi giá trị sau dấu '='."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:114
 msgid "The value of 'decimal_number' does not match its type hint (float). Change the value after '=' to a decimal number with a decimal point, for example: 3.14"
-msgstr ""
+msgstr "Giá trị của 'decimal_number' không khớp với gợi ý kiểu (float). Hãy đổi giá trị sau dấu '=' thành một số thập phân có dấu chấm thập phân, ví dụ: 3.14"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/make-upright/TestsMakeRobotUpright.gd:6
 msgid "Character Is Upright"
-msgstr ""
+msgstr "Nhân vật đứng thẳng"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/make-upright/TestsMakeRobotUpright.gd:12
 msgid "The robot is turned counter-clockwise! Did you turn it less than 0.5 radians?"
-msgstr ""
+msgstr "Robot đang bị xoay ngược chiều kim đồng hồ! Bạn có xoay nó ít hơn 0.5 radian không?"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/make-upright/TestsMakeRobotUpright.gd:14
 msgid "The robot is turned too far clockwise! Did you turn it more than 0.5 radians?"
-msgstr ""
+msgstr "Robot bị xoay theo chiều kim đồng hồ quá mức! Bạn có xoay nó nhiều hơn 0.5 radian không?"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/make-visible/TestsMakeCharacterVisible.gd:5
 msgid "Character Is Visible"
-msgstr ""
+msgstr "Nhân vật hiển thị"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/make-visible/TestsMakeCharacterVisible.gd:11
 msgid "The character is still invisible! Did you call the show() function?"
-msgstr ""
+msgstr "Nhân vật vẫn đang bị ẩn! Bạn đã gọi hàm show() chưa?"
 
 #: course/lesson-4-drawing-a-rectangle/drawing_bigger_rectangle/TestsDrawingBiggerRectangle.gd:11
 msgid "Draw Rectangle Of 220 By 260"
-msgstr ""
+msgstr "Vẽ hình chữ nhật kích thước 220 x 260"
 
 #: course/lesson-4-drawing-a-rectangle/drawing_bigger_rectangle/TestsDrawingBiggerRectangle.gd:16
 #: course/lesson-4-drawing-a-rectangle/drawing_rectangle/TestsDrawingRectangle.gd:16
 #: course/lesson-4-drawing-a-rectangle/turning_right/TestsTurningRight.gd:16
 msgid "Nothing drawn. Did you call move_forward()?"
-msgstr ""
+msgstr "Chưa có gì được vẽ. Bạn đã gọi move_forward() chưa?"
 
 #: course/lesson-4-drawing-a-rectangle/drawing_bigger_rectangle/TestsDrawingBiggerRectangle.gd:19
 msgid "The drawn shape is not a rectangle with a width of 220 and a length of 260."
-msgstr ""
+msgstr "Hình đã vẽ không phải là hình chữ nhật có chiều rộng 220 và chiều dài 260."
 
 #: course/lesson-4-drawing-a-rectangle/drawing_rectangle/TestsDrawingRectangle.gd:11
 msgid "Draw Rectangle Of 200 By 120"
-msgstr ""
+msgstr "Vẽ hình chữ nhật kích thước 200 x 120"
 
 #: course/lesson-4-drawing-a-rectangle/drawing_rectangle/TestsDrawingRectangle.gd:19
 msgid "The drawn shape is not a rectangle with a width of 200 and a length of 120."
-msgstr ""
+msgstr "Hình đã vẽ không phải là hình chữ nhật có chiều rộng 200 và chiều dài 120."
 
 #: course/lesson-4-drawing-a-rectangle/turning_right/TestsTurningRight.gd:11
 msgid "Draw Corner Of 200 By 200"
-msgstr ""
+msgstr "Vẽ góc kích thước 200 x 200"
 
 #: course/lesson-4-drawing-a-rectangle/turning_right/TestsTurningRight.gd:19
 msgid "The drawn shape is not a corner connected by two lines of length 200."
-msgstr ""
+msgstr "Hình đã vẽ không phải là một góc nối bởi hai đoạn thẳng dài 200."
 
 #: course/lesson-5-your-first-function/TestsDrawingSquare.gd:11
 msgid "Draw Square Of 200 Pixels"
-msgstr ""
+msgstr "Vẽ hình vuông cạnh 200 pixel"
 
 #: course/lesson-5-your-first-function/TestsDrawingSquare.gd:18
 msgid "Nothing drawn. Did you not call move_forward()?"
-msgstr ""
+msgstr "Chưa có gì được vẽ. Bạn chưa gọi move_forward() phải không?"
 
 #: course/lesson-5-your-first-function/TestsDrawingSquare.gd:28
 msgid "The drawn shape is not a square of length 200 pixels."
-msgstr ""
+msgstr "Hình đã vẽ không phải là hình vuông có cạnh dài 200 pixel."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:19
 msgid "Draw Three Squares Of 200 Pixels"
-msgstr ""
+msgstr "Vẽ ba hình vuông cạnh 200 pixel"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:26
 msgid "Reuse The draw_square() Function"
-msgstr ""
+msgstr "Dùng lại hàm draw_square()"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:34
 msgid "You need to use the predefined draw_square() function inside draw_three_squares() in this exercise. This avoids duplicating the turtle instructions by hand."
-msgstr ""
+msgstr "Trong bài tập này, bạn cần dùng hàm draw_square() có sẵn bên trong draw_three_squares(). Cách này giúp tránh phải lặp lại thủ công các lệnh điều khiển rùa."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:39
 msgid "You need to define a function named draw_three_squares()."
-msgstr ""
+msgstr "Bạn cần định nghĩa một hàm tên là draw_three_squares()."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:57
 msgid "Nothing drawn. Did you not call draw_square()?"
-msgstr ""
+msgstr "Chưa có gì được vẽ. Bạn chưa gọi draw_square() phải không?"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:60
 msgid "You only drew one square. You need to draw three."
-msgstr ""
+msgstr "Bạn mới vẽ được một hình vuông. Bạn cần vẽ ba hình."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:62
 msgid "You need to draw three squares."
-msgstr ""
+msgstr "Bạn cần vẽ ba hình vuông."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:65
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:67
 msgid "You drew more than three squares. You need to draw only three!"
-msgstr ""
+msgstr "Bạn đã vẽ nhiều hơn ba hình vuông. Bạn chỉ cần vẽ đúng ba hình thôi!"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:73
 msgid "Shape3D number %s has too few corners! Did you change the draw_square() function?"
-msgstr ""
+msgstr "Hình số %s có quá ít góc! Bạn có sửa hàm draw_square() không?"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:80
 msgid "Shape3D number %s has too many corners! Did you change the draw_square() function?"
-msgstr ""
+msgstr "Hình số %s có quá nhiều góc! Bạn có sửa hàm draw_square() không?"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:87
 msgid "Shape3D number %s is not a square of length 200 pixels. Did you change the draw_square() function?"
-msgstr ""
+msgstr "Hình số %s không phải là hình vuông có cạnh dài 200 pixel. Bạn có sửa hàm draw_square() không?"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:99
 msgid "The squares should not overlap. Did you move the turtle between drawing each square?"
-msgstr ""
+msgstr "Các hình vuông không được chồng lên nhau. Bạn đã di chuyển rùa giữa các lần vẽ từng hình vuông chưa?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:14
 msgid "Draw Corners Of Varying Lengths"
-msgstr ""
+msgstr "Vẽ các góc với độ dài khác nhau"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:19
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:19
@@ -2513,7 +2594,7 @@ msgstr ""
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:41
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:56
 msgid "The turtle did not draw anything. Make sure your function calls move_forward(length) to move the turtle."
-msgstr ""
+msgstr "Rùa chưa vẽ gì cả. Hãy đảm bảo hàm của bạn gọi move_forward(length) để di chuyển rùa."
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:21
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:21
@@ -2522,7 +2603,7 @@ msgstr ""
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:43
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:58
 msgid "The turtle drew fewer than 2 shapes. Make sure your function is repeatable."
-msgstr ""
+msgstr "Rùa vẽ ít hơn 2 hình. Hãy đảm bảo hàm của bạn có thể gọi lặp lại được."
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:23
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:23
@@ -2531,301 +2612,307 @@ msgstr ""
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:45
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:60
 msgid "The turtle drew more than 2 shapes. Make sure your function only draws one shape."
-msgstr ""
+msgstr "Rùa vẽ nhiều hơn 2 hình. Hãy đảm bảo hàm của bạn chỉ vẽ một hình."
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:28
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:28
 msgid "The drawn shape has too few points. Did you call move_forward() less than 2 times?"
-msgstr ""
+msgstr "Hình đã vẽ có quá ít điểm. Bạn đã gọi move_forward() ít hơn 2 lần phải không?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:30
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:30
 msgid "The drawn shape has too many points. Did you call move_forward() more than 2 times?"
-msgstr ""
+msgstr "Hình đã vẽ có quá nhiều điểm. Bạn đã gọi move_forward() nhiều hơn 2 lần phải không?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:32
 msgid "The drawn shape doesn't have the expected size. Did you use the length parameter?"
-msgstr ""
+msgstr "Hình đã vẽ không có kích thước như mong đợi. Bạn đã dùng tham số length chưa?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:14
 msgid "Draw Corners Of Varying Sizes And Angles"
-msgstr ""
+msgstr "Vẽ các góc với kích thước và góc xoay khác nhau"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:32
 msgid "The drawn corner doesn't match the expected corner. Are you not using the angle parameter in your code?"
-msgstr ""
+msgstr "Góc đã vẽ không khớp với góc mong đợi. Có phải bạn chưa dùng tham số angle trong code của mình không?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:18
 msgid "Draw Rectangles Of Varying Sizes"
-msgstr ""
+msgstr "Vẽ các hình chữ nhật với kích thước khác nhau"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:32
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:68
 msgid "The drawn shape has too few points. Did you call move_forward() less than 4 times?"
-msgstr ""
+msgstr "Hình đã vẽ có quá ít điểm. Bạn đã gọi move_forward() ít hơn 4 lần phải không?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:34
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:64
 msgid "The drawn shape has too many points. Did you call move_forward() more than 4 times?"
-msgstr ""
+msgstr "Hình đã vẽ có quá nhiều điểm. Bạn đã gọi move_forward() nhiều hơn 4 lần phải không?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:37
 msgid "The length and height are inverted. Did you swap the length and height function arguments?"
-msgstr ""
+msgstr "Chiều dài và chiều cao bị đảo ngược. Bạn có truyền nhầm thứ tự đối số length và height cho hàm không?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:39
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:31
 msgid "The drawn shapes don't have the expected length and height. Did you forget to use the length and height parameter?"
-msgstr ""
+msgstr "Các hình đã vẽ không có chiều dài và chiều cao như mong đợi. Bạn có quên dùng tham số length và height không?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:14
 msgid "Turtle Ends Facing Towards The Right"
-msgstr ""
+msgstr "Rùa kết thúc khi hướng mặt sang phải"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:15
 msgid "Turtle Starts Each Square Facing Towards The Right"
-msgstr ""
+msgstr "Rùa bắt đầu mỗi hình vuông khi hướng mặt sang phải"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:16
 msgid "Draw Squares Of Varying Sizes"
-msgstr ""
+msgstr "Vẽ các hình vuông với kích thước khác nhau"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:35
 msgid "The turtle should turn four times to draw a square so that it always starts drawing the squares in the same direction. Did you call turn_right() four times?"
-msgstr ""
+msgstr "Rùa nên rẽ bốn lần khi vẽ hình vuông để luôn bắt đầu vẽ các hình vuông theo cùng một hướng. Bạn đã gọi turn_right() bốn lần chưa?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:48
 msgid "The turtle should be facing towards the right to draw squares in the same direction every time. Did you call turn_right(90) four times in your function?"
-msgstr ""
+msgstr "Rùa cần hướng mặt sang phải để luôn vẽ các hình vuông theo cùng một hướng. Bạn đã gọi turn_right(90) bốn lần trong hàm của mình chưa?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:72
 msgid "The shape is not a square or not turned in the expected direction. Did you use 90 degree angles when calling turn_right()?"
-msgstr ""
+msgstr "Hình này không phải hình vuông hoặc không xoay đúng hướng mong đợi. Bạn đã truyền góc 90 độ khi gọi turn_right() chưa?"
 
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:11
 msgid "Rectangle Starts At 120 By 100"
-msgstr ""
+msgstr "Hình chữ nhật bắt đầu tại toạ độ (120, 100)"
 
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:12
 msgid "Rectangle Size Is 200 By 120"
-msgstr ""
+msgstr "Hình chữ nhật có kích thước 200 x 120"
 
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:17
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:29
 msgid "We didn't find any drawn rectangles. Did you forget to call draw_rectangle()?"
-msgstr ""
+msgstr "Không tìm thấy hình chữ nhật nào được vẽ. Bạn có quên gọi draw_rectangle() không?"
 
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:23
 msgid "The rectangle doesn't start at position (120, 100). Did you not set the position right?"
-msgstr ""
+msgstr "Hình chữ nhật không bắt đầu ở vị trí (120, 100). Bạn chưa đặt vị trí đúng phải không?"
 
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:42
 msgid "First Shape Is At 100 By 100"
-msgstr ""
+msgstr "Hình đầu tiên ở toạ độ (100, 100)"
 
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:64
 msgid "No shape drawn. Did you forget to call draw_rectangle()?"
-msgstr ""
+msgstr "Chưa có hình nào được vẽ. Bạn có quên gọi draw_rectangle() không?"
 
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:67
 msgid "The first square should be drawn at (100, 100). Instead, you drew it at %s."
-msgstr ""
+msgstr "Hình vuông đầu tiên phải được vẽ tại (100, 100). Hiện tại bạn đang vẽ ở %s."
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:15
 msgid "Has Health Variable"
-msgstr ""
+msgstr "Có biến health"
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:16
 msgid "Health Has Value Of 100"
-msgstr ""
+msgstr "Biến health có giá trị 100"
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:21
 msgid "The health variable doesn't exist. Did you define it with the var keyword?"
-msgstr ""
+msgstr "Biến health không tồn tại. Bạn đã định nghĩa nó bằng từ khoá var chưa?"
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:27
 msgid "Health variable doesn't exist, can't test if it has a value of 100."
-msgstr ""
+msgstr "Biến health không tồn tại nên không thể kiểm tra xem giá trị của nó có bằng 100 hay không."
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:31
 msgid "Health's value is a text string. It should be a number. You need to remove quotes around the value."
-msgstr ""
+msgstr "Giá trị của health đang là một chuỗi văn bản, nhưng nó cần phải là một số. Bạn cần xoá dấu ngoặc kép quanh giá trị đó."
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:33
 msgid "Health's value should be a whole number. Instead it's a %s."
-msgstr ""
+msgstr "Giá trị của health phải là một số nguyên, nhưng hiện tại nó là %s."
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:36
 msgid "Health variable's value is %s; It should be 100."
-msgstr ""
+msgstr "Giá trị của biến health đang là %s; giá trị đúng phải là 100."
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:11
 msgid "Robot Heals The Right Amount"
-msgstr ""
+msgstr "Robot hồi đúng lượng máu"
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:12
 msgid "Heal Function Uses Addition"
-msgstr ""
+msgstr "Hàm heal sử dụng phép cộng"
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:17
 msgid "The robot's health decreased instead of increasing. Did you add the amount to health?"
-msgstr ""
+msgstr "Máu của robot bị giảm thay vì tăng lên. Bạn đã cộng amount vào health chưa?"
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:20
 msgid "The robot didn't heal as expected. It has %s, but it should have 100 health."
-msgstr ""
+msgstr "Robot không hồi máu như mong đợi. Hiện tại nó có %s, nhưng lẽ ra phải có 100 máu."
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:29
 msgid "It doesn't look like you're adding anything to health."
-msgstr ""
+msgstr "Có vẻ bạn chưa cộng gì vào health cả."
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:13
 msgid "Robot Takes The Right Amount Of Damage"
-msgstr ""
+msgstr "Robot nhận đúng lượng sát thương"
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:14
 msgid "Subtract Amount From Health"
-msgstr ""
+msgstr "Trừ amount khỏi health"
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:19
 msgid "The health goes above 100 when we damage the robot. Did you subract amount from health?"
-msgstr ""
+msgstr "Máu tăng lên trên 100 khi robot nhận sát thương. Bạn đã trừ amount khỏi health chưa?"
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:22
 msgid "The robot didn't take as much damage as expected. It has %s health, but it should have 50 health after taking damage."
-msgstr ""
+msgstr "Robot không nhận đủ lượng sát thương như mong đợi. Hiện tại nó còn %s máu, nhưng lẽ ra phải còn 50 máu sau khi nhận sát thương."
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:51
 msgid "It doesn't look like you're subtracting amount from health."
-msgstr ""
+msgstr "Có vẻ bạn chưa trừ amount khỏi health."
 
 #: ui/UILesson.gd:306
 msgid "Learn More"
-msgstr ""
+msgstr "Tìm hiểu thêm"
 
 #: ui/UILesson.gd:351
 msgid ""
 "\n"
 "\n"
 msgstr ""
+"\n"
+"\n"
 
 #: ui/UILesson.gd:399
 msgid ""
 "\n"
 "[hr]\n"
 msgstr ""
+"\n"
+"[hr]\n"
 
 #: ui/UINavigator.gd:434
 msgid "(no previous history)"
-msgstr ""
+msgstr "(chưa có lịch sử trước đó)"
 
 #: ui/UIPractice.gd:286
 msgid "Hint %s"
-msgstr ""
+msgstr "Gợi ý %s"
 
 #: ui/UIPractice.gd:321
 msgid "Validating Your Code..."
-msgstr ""
+msgstr "Đang kiểm tra code của bạn..."
 
 #: ui/UIPractice.gd:372
 msgid "The function '%s' calls itself, this creates an infinite loop"
-msgstr ""
+msgstr "Hàm '%s' tự gọi lại chính nó, điều này tạo ra vòng lặp vô hạn"
 
 #: ui/UIPractice.gd:383
 msgid "You have a loop that runs forever without a break statement. This would freeze the app."
-msgstr ""
+msgstr "Bạn đang có một vòng lặp chạy mãi mà không có câu lệnh break. Điều này sẽ làm treo ứng dụng."
 
 #: ui/UIPractice.gd:426
 msgid "You typed \"%s\"; did you mean \"%s\"?"
-msgstr ""
+msgstr "Bạn đã gõ \"%s\"; ý bạn là \"%s\" phải không?"
 
 #: ui/UIPractice.gd:443
 msgid "Running Your Code..."
-msgstr ""
+msgstr "Đang chạy code của bạn..."
 
 #: ui/UIPractice.gd:455
 msgid "There is a division by zero in your code. You cannot divide by zero in code. Please ensure you have no \"/ 0\" or \"% 0\" in your code."
-msgstr ""
+msgstr "Trong code của bạn có phép chia cho 0. Bạn không thể chia cho 0 trong lập trình. Hãy đảm bảo không có \"/ 0\" hay \"% 0\" trong code của bạn."
 
 #: ui/UIPractice.gd:601
 msgid "Running Tests..."
-msgstr ""
+msgstr "Đang chạy kiểm thử..."
 
 #: ui/components/BreadCrumbs.gd:66
 msgid " > "
-msgstr ""
+msgstr " > "
 
 #: ui/components/popups/ReportFormPopup.gd:55
 msgid "Select the kind of issue and describe it in the box below, then click \"Send report\" to open the contact page on our website with the report prefilled."
-msgstr ""
+msgstr "Chọn loại sự cố và mô tả trong ô bên dưới, sau đó nhấn \"Gửi báo cáo\" để mở trang liên hệ trên trang web của chúng tôi với báo cáo đã điền sẵn."
 
 #: ui/components/popups/ReportFormPopup.gd:59
 msgid "For questions and help with learning, [url=%s]join the community on Discord[/url]."
-msgstr ""
+msgstr "Nếu có thắc mắc hoặc cần hỗ trợ học tập, hãy [url=%s]tham gia cộng đồng trên Discord[/url]."
 
 #: ui/components/popups/ReportFormPopup.gd:135
 msgid "Translations are unofficial and maintained by the community. If you'd like to help, [url=https://github.com/GDQuest/learn-gdscript-translations/#readme]learn how to help translate the app[/url]."
-msgstr ""
+msgstr "Các bản dịch là bản không chính thức và do cộng đồng duy trì. Nếu bạn muốn đóng góp, hãy [url=https://github.com/GDQuest/learn-gdscript-translations/#readme]tìm hiểu cách hỗ trợ dịch ứng dụng[/url]."
 
 #: ui/components/popups/SettingsPopup.gd:147
 msgid "{percentage}% of text translated. {completed}/{total} lessons fully translated."
-msgstr ""
+msgstr "Đã dịch {percentage}% nội dung. Đã dịch hoàn chỉnh {completed}/{total} bài học."
 
 #: ui/screens/course_outliner/CourseLessonDetails.gd:73
 msgid "100%"
-msgstr ""
+msgstr "100%"
 
 #: ui/screens/course_outliner/CourseLessonDetails.gd:86
 #: ui/screens/course_outliner/CourseLessonDetails.gd:115
 #: ui/screens/course_outliner/CourseLessonDetails.gd:117
 msgid "Open Anyway"
-msgstr ""
+msgstr "Vẫn mở"
 
 #: ui/screens/course_outliner/CourseLessonDetails.gd:114
 msgid "Open Lesson"
-msgstr ""
+msgstr "Mở bài học"
 
 #: ui/screens/course_outliner/CourseLessonDetails.gd:116
 msgid "Continue Lesson"
-msgstr ""
+msgstr "Tiếp tục bài học"
 
 #: ui/screens/course_outliner/CourseLessonList.gd:33
 msgid "This course is {percentage}% translated. Incomplete lessons will contain English text."
-msgstr ""
+msgstr "Khoá học này đã được dịch {percentage}%. Các bài học chưa hoàn chỉnh sẽ vẫn còn nội dung tiếng Anh."
 
 #: ui/screens/lesson/quizzes/UIQuizChoice.gd:28
 msgid "(select all that apply)"
-msgstr ""
+msgstr "(chọn tất cả đáp án đúng)"
 
 #: ui/screens/lesson/quizzes/UIQuizInputField.gd:31
 msgid "You need to type a whole number for this answer. Example: 42"
-msgstr ""
+msgstr "Bạn cần nhập một số nguyên cho câu trả lời này. Ví dụ: 42"
 
 #: ui/screens/lesson/quizzes/UIQuizInputField.gd:35
 msgid "You need to type a decimal for this answer. Use a \".\" to separate the decimal part. Example: 3.14"
-msgstr ""
+msgstr "Bạn cần nhập một số thập phân cho câu trả lời này. Hãy dùng dấu \".\" để ngăn cách phần thập phân. Ví dụ: 3.14"
 
 #: ui/screens/practice/PracticeInfoPanel.gd:145
 msgid "Method descriptions"
-msgstr ""
+msgstr "Mô tả phương thức"
 
 #: ui/screens/practice/PracticeInfoPanel.gd:161
 msgid "Property descriptions"
-msgstr ""
+msgstr "Mô tả thuộc tính"
 
 #: ui/screens/practice/PracticeInfoPanel.gd:189
 msgid "You've completed this practice before."
-msgstr ""
+msgstr "Bạn đã hoàn thành bài thực hành này trước đây."
 
 #: ui/screens/practice/PracticeInfoPanel.gd:193
 msgid ""
 "You've used the provided solution.\n"
 "This practice will not count towards your course progress."
 msgstr ""
+"Bạn đã sử dụng lời giải có sẵn.\n"
+"Bài thực hành này sẽ không được tính vào tiến độ khoá học của bạn."
 
 #: ui/screens/welcome_screen/WelcomeScreen.gd:52
 msgid "CONTINUE"
-msgstr ""
+msgstr "TIẾP TỤC"
 
 msgid "Learn to Code From Zero with Godot"
-msgstr ""
+msgstr "Học Lập Trình Từ Con Số 0 Cùng Godot"

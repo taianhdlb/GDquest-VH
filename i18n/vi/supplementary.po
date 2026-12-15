@@ -18,947 +18,947 @@ msgstr ""
 
 #: script_checking/error_database.csv
 msgid "error_explanation"
-msgstr ""
+msgstr "error_explanation"
 
 #: script_checking/error_database.csv
 msgid "error_suggestion"
-msgstr ""
+msgstr "error_suggestion"
 
 #: script_checking/error_database.csv
 msgid "You get this error when:"
-msgstr ""
+msgstr "Bạn gặp lỗi này khi:"
 
 #: script_checking/error_database.csv
 msgid "[ul]"
-msgstr ""
+msgstr "[ul]"
 
 #: script_checking/error_database.csv
 msgid "You write a function inside another function."
-msgstr ""
+msgstr "Bạn viết một hàm bên trong một hàm khác."
 
 #: script_checking/error_database.csv
 msgid "You write a piece of code that calculates a value, but that value is not used or assigned to a variable."
-msgstr ""
+msgstr "Bạn viết một đoạn code tính toán ra một giá trị, nhưng giá trị đó không được sử dụng hoặc không được gán cho biến nào."
 
 #: script_checking/error_database.csv
 msgid "[/ul]"
-msgstr ""
+msgstr "[/ul]"
 
 #: script_checking/error_database.csv
 msgid "The error means that you have a piece of code that's not having any effect because it is not used or placed in the correct context."
-msgstr ""
+msgstr "Lỗi này có nghĩa là bạn có một đoạn code không tạo ra tác dụng gì vì nó không được sử dụng hoặc đặt sai ngữ cảnh."
 
 #: script_checking/error_database.csv
 msgid "If you wrote a function inside of another function, extract the inner function, place it later in your code, and remove the indentation."
-msgstr ""
+msgstr "Nếu bạn đã viết một hàm bên trong hàm khác, hãy tách hàm bên trong ra, đặt nó ở phần sau trong code và xoá phần thụt lề đi."
 
 #: script_checking/error_database.csv
 msgid "If you wrote some conditions or a piece of code that is meant to produce a value, make sure to store the result in a variable or use it in an [code]if[/code] statement or something that will use the value."
-msgstr ""
+msgstr "Nếu bạn đã viết một số điều kiện hoặc đoạn code dùng để tạo ra giá trị, hãy đảm bảo lưu kết quả vào một biến hoặc dùng nó trong câu lệnh [code]if[/code] hay nơi nào đó cần đến giá trị đó."
 
 #: script_checking/error_database.csv
 msgid "You get this error when you use the result of a function that doesn't return a value."
-msgstr ""
+msgstr "Bạn gặp lỗi này khi sử dụng kết quả của một hàm không có giá trị trả về."
 
 #: script_checking/error_database.csv
 msgid "Some functions only do an action, like [code]rotate()[/code] or [code]move_local_x()[/code]. These functions return no result, so there is no value to use in a calculation or to store in a variable."
-msgstr ""
+msgstr "Một số hàm chỉ thực hiện một hành động, như [code]rotate()[/code] hay [code]move_local_x()[/code]. Các hàm này không trả về kết quả nào, nên không có giá trị để dùng trong phép tính hay lưu vào biến."
 
 #: script_checking/error_database.csv
 msgid "For example, if you write [code]rotate(2) * delta[/code], you are asking Godot to multiply the result of [code]rotate(2)[/code] by [code]delta[/code]. But [code]rotate()[/code] doesn't return any result; it only rotates a sprite. So there is nothing to multiply by delta and you get this error."
-msgstr ""
+msgstr "Ví dụ, nếu bạn viết [code]rotate(2) * delta[/code], bạn đang yêu cầu Godot nhân kết quả của [code]rotate(2)[/code] với [code]delta[/code]. Nhưng [code]rotate()[/code] không trả về kết quả nào cả; nó chỉ xoay một sprite. Vì vậy không có gì để nhân với delta và bạn sẽ gặp lỗi này."
 
 #: script_checking/error_database.csv
 msgid "To solve this problem, you need to use a function that returns a value in your code or make the calculation somewhere else without using the result of a function call."
-msgstr ""
+msgstr "Để khắc phục vấn đề này, bạn cần dùng một hàm có giá trị trả về trong code của mình, hoặc thực hiện phép tính ở chỗ khác mà không dùng kết quả của lời gọi hàm đó."
 
 #: script_checking/error_database.csv
 msgid "For example, instead of writing [code]rotate(2) * delta[/code], you would write [code]rotate(2 * delta)[/code]."
-msgstr ""
+msgstr "Ví dụ, thay vì viết [code]rotate(2) * delta[/code], bạn hãy viết [code]rotate(2 * delta)[/code]."
 
 #: script_checking/error_database.csv
 msgid "If you're not sure if a function returns a value, check the code reference."
-msgstr ""
+msgstr "Nếu bạn không chắc một hàm có trả về giá trị hay không, hãy kiểm tra tài liệu tham chiếu code."
 
 #: script_checking/error_database.csv
 msgid "You get this error when you put parentheses [code]()[/code] after a variable, as if you were calling a function."
-msgstr ""
+msgstr "Bạn gặp lỗi này khi đặt cặp dấu ngoặc đơn [code]()[/code] ngay sau một biến, như thể bạn đang gọi một hàm."
 
 #: script_checking/error_database.csv
 msgid "The parentheses tell Godot to call that name as a function. The problem is that the variable holds a value like a number, a string, part of a vector, etc., and not a function, so you cannot call it as a function."
-msgstr ""
+msgstr "Cặp dấu ngoặc đơn báo cho Godot gọi tên đó như một hàm. Vấn đề là biến đó đang giữ một giá trị như số, chuỗi, một thành phần của vector, v.v., chứ không phải hàm, nên bạn không thể gọi nó như hàm được."
 
 #: script_checking/error_database.csv
 msgid "For example, [code]position.x[/code] is a [code]float[/code]. Writing [code]position.x()[/code] makes Godot try to call a function named [code]x[/code]."
-msgstr ""
+msgstr "Ví dụ, [code]position.x[/code] là một [code]float[/code]. Viết [code]position.x()[/code] khiến Godot cố gắng gọi một hàm tên là [code]x[/code]."
 
 #: script_checking/error_database.csv
 msgid "Look at the name right before the parentheses in the error message, and remove those parentheses."
-msgstr ""
+msgstr "Hãy xem tên đứng ngay trước cặp dấu ngoặc đơn trong thông báo lỗi và xoá cặp dấu ngoặc đơn đó đi."
 
 #: script_checking/error_database.csv
 msgid "If you want to [b]store or change[/b] a value, use the [b]=[/b] symbol. For example, [code]health = 10[/code] or [code]position.x = 100.0[/code]."
-msgstr ""
+msgstr "Nếu bạn muốn [b]lưu hoặc thay đổi[/b] một giá trị, hãy dùng ký hiệu [b]=[/b]. Ví dụ: [code]health = 10[/code] hoặc [code]position.x = 100.0[/code]."
 
 #: script_checking/error_database.csv
 msgid "If you meant to [b]use[/b] the value, write it without the parentheses. For example, [code]var new_health = health + 20[/code]."
-msgstr ""
+msgstr "Nếu bạn muốn [b]sử dụng[/b] giá trị đó, hãy viết nó mà không có dấu ngoặc đơn. Ví dụ: [code]var new_health = health + 20[/code]."
 
 #: script_checking/error_database.csv
 msgid "This error message tells you that Godot couldn't find the member variable you're trying to access. There are two common reasons for this:"
-msgstr ""
+msgstr "Thông báo lỗi này cho biết Godot không tìm thấy biến thành viên mà bạn đang cố truy cập. Có hai nguyên nhân phổ biến gây ra lỗi này:"
 
 #: script_checking/error_database.csv
 msgid "1. There is a typo in the name of the member variable."
-msgstr ""
+msgstr "1. Tên của biến thành viên bị gõ nhầm chính tả."
 
 #: script_checking/error_database.csv
 msgid "2. The value before the dot (.) is not the type of value you expect, so it does not have that member variable."
-msgstr ""
+msgstr "2. Giá trị đứng trước dấu chấm (.) không phải là kiểu giá trị bạn mong đợi, nên nó không có biến thành viên đó."
 
 #: script_checking/error_database.csv
 msgid "For example, let's say you have a variable representing a number of characters: [code]var character = 5[/code] and you try to access the [code]y[/code] member variable on it: [code]character.y[/code]. Because [code]character[/code] is a whole number, it has no [code]y[/code] member variable. The error message tells you the type it found ([code]int[/code] in this case)."
-msgstr ""
+msgstr "Ví dụ, giả sử bạn có một biến biểu diễn số lượng nhân vật: [code]var character = 5[/code] và bạn cố truy cập biến thành viên [code]y[/code] trên nó: [code]character.y[/code]. Vì [code]character[/code] là một số nguyên, nó không có biến thành viên [code]y[/code]. Thông báo lỗi sẽ cho bạn biết kiểu dữ liệu mà nó tìm thấy (trong trường hợp này là [code]int[/code])."
 
 #: script_checking/error_database.csv
 msgid "You also get this error when you try to access a member variable on a [code]null[/code] value (an empty variable)."
-msgstr ""
+msgstr "Bạn cũng sẽ gặp lỗi này khi cố truy cập một biến thành viên trên giá trị [code]null[/code] (một biến trống)."
 
 #: script_checking/error_database.csv
 msgid "Look at the value before the dot in the line with the error."
-msgstr ""
+msgstr "Hãy kiểm tra giá trị đứng trước dấu chấm ở dòng bị lỗi."
 
 #: script_checking/error_database.csv
 msgid "Make sure that the names before and after the dot have no typos. Any difference like a capital letter, one letter missing or being added, or letters being swapped can cause this error."
-msgstr ""
+msgstr "Đảm bảo rằng tên trước và sau dấu chấm không bị sai chính tả. Bất kỳ khác biệt nào như chữ viết hoa, thiếu hoặc thừa một chữ cái, hay đảo lộn vị trí chữ cái đều có thể gây ra lỗi này."
 
 #: script_checking/error_database.csv
 msgid "If the value is the wrong type, check where it comes from. Is it a [code]Vector2[/code] or [code]int[/code]? A [code]Vector2[/code] has [code]x[/code] and [code]y[/code] member variables, but an [code]int[/code] does not."
-msgstr ""
+msgstr "Nếu giá trị bị sai kiểu dữ liệu, hãy kiểm tra xem nó đến từ đâu. Nó là [code]Vector2[/code] hay [code]int[/code]? Một [code]Vector2[/code] có các biến thành viên [code]x[/code] và [code]y[/code], còn [code]int[/code] thì không."
 
 #: script_checking/error_database.csv
 msgid "This error message tells you that Godot did not find the function you are trying to call. This either means that:"
-msgstr ""
+msgstr "Thông báo lỗi này cho biết Godot không tìm thấy hàm bạn đang cố gọi. Điều này có nghĩa là:"
 
 #: script_checking/error_database.csv
 msgid "1. The function does not exist."
-msgstr ""
+msgstr "1. Hàm đó không tồn tại."
 
 #: script_checking/error_database.csv
 msgid "2. There is a typo in the name of the function you are trying to call."
-msgstr ""
+msgstr "2. Tên hàm bạn đang cố gọi bị gõ nhầm chính tả."
 
 #: script_checking/error_database.csv
 msgid "While we humans can read words even when they are spelled incorrectly, the computer only understands exact matches. For a computer, [i]3[/i] and [i]three[/i] or [i]foward[/i] (missing an [i]r[/i]) and [i]forward[/i] are not the same thing."
-msgstr ""
+msgstr "Trong khi con người vẫn đọc hiểu được từ ngữ ngay cả khi viết sai chính tả, máy tính chỉ hiểu những gì khớp chính xác tuyệt đối. Với máy tính, [i]3[/i] và [i]three[/i] hay [i]foward[/i] (thiếu chữ [i]r[/i]) và [i]forward[/i] là hai thứ hoàn toàn khác nhau."
 
 #: script_checking/error_database.csv
 msgid "Look at the function name in the error message. Carefully compare it with the function names listed in the practice goals or the functions already in your code."
-msgstr ""
+msgstr "Hãy xem tên hàm trong thông báo lỗi. Đối chiếu kỹ với các tên hàm được liệt kê trong mục tiêu bài thực hành hoặc các hàm đã có sẵn trong code của bạn."
 
 #: script_checking/error_database.csv
 msgid "Are there any differences? Whether it's one letter, an underscore ('_'), or a capital letter? If you spot any differences, change the function name in your code."
-msgstr ""
+msgstr "Có điểm khác biệt nào không, dù chỉ là một chữ cái, dấu gạch dưới ('_') hay chữ viết hoa? Nếu phát hiện khác biệt, hãy sửa lại tên hàm trong code của bạn."
 
 #: script_checking/error_database.csv
 msgid "This error message tells you that the values you used with an operator are not compatible with each other. For example, you can add two [code]Vector2[/code] values together, but you cannot add a [code]Vector2[/code] and an [code]int[/code] (a whole number) like [code]Vector2(1, 1) + 3[/code]."
-msgstr ""
+msgstr "Thông báo lỗi này cho biết các giá trị bạn dùng với một toán tử không tương thích với nhau. Ví dụ, bạn có thể cộng hai giá trị [code]Vector2[/code] với nhau, nhưng không thể cộng một [code]Vector2[/code] với một [code]int[/code] (số nguyên) như [code]Vector2(1, 1) + 3[/code]."
 
 #: script_checking/error_database.csv
 msgid "Operators are like recipes: each one only works with specific ingredients (kinds of values). The [code]+[/code] operator knows how to combine two numbers, or two vectors, but it cannot mix a vector and a number. For numeric values, the rules usually follow the ones you've learned in math classes: you can multiply, divide, or add numbers together. You can multiply or divide a [code]Vector2[/code] by a number. And so on."
-msgstr ""
+msgstr "Toán tử giống như công thức nấu ăn vậy: mỗi toán tử chỉ hoạt động với những nguyên liệu (kiểu giá trị) nhất định. Toán tử [code]+[/code] biết cách kết hợp hai số hoặc hai vector, nhưng không thể trộn lẫn một vector với một số. Với các giá trị số, quy tắc thường giống như những gì bạn đã học ở môn toán: bạn có thể nhân, chia hoặc cộng các số với nhau. Bạn có thể nhân hoặc chia một [code]Vector2[/code] cho một số. V.v."
 
 #: script_checking/error_database.csv
 msgid "First, identify the two values the error message points to. Are they compatible? If you're adding or subtracting, they should be the same type: two numbers or two vectors."
-msgstr ""
+msgstr "Trước tiên, hãy xác định hai giá trị mà thông báo lỗi chỉ ra. Chúng có tương thích với nhau không? Nếu bạn đang thực hiện phép cộng hoặc trừ, chúng cần phải cùng kiểu dữ liệu: hai số hoặc hai vector."
 
 #: script_checking/error_database.csv
 msgid "When working with variables, think about the value they hold. [code]position[/code], for example, holds a [code]Vector2[/code], so you can add another [code]Vector2[/code] to it directly: [code]position = position + Vector2(1, 1)[/code]. Or you can change one component, like [code]position.x = position.x + 1[/code]."
-msgstr ""
+msgstr "Khi làm việc với các biến, hãy nghĩ đến giá trị mà chúng đang lưu giữ. Chẳng hạn, [code]position[/code] giữ một [code]Vector2[/code], nên bạn có thể cộng trực tiếp một [code]Vector2[/code] khác vào nó: [code]position = position + Vector2(1, 1)[/code]. Hoặc bạn có thể thay đổi riêng một thành phần, như [code]position.x = position.x + 1[/code]."
 
 #: script_checking/error_database.csv
 msgid "You get this error when the name between the [code]for[/code] and [code]in[/code] is not a valid variable name, or you are missing the [code]in[/code] keyword."
-msgstr ""
+msgstr "Bạn gặp lỗi này khi tên nằm giữa [code]for[/code] và [code]in[/code] không phải là tên biến hợp lệ, hoặc bạn bị thiếu từ khoá [code]in[/code]."
 
 #: script_checking/error_database.csv
 msgid "In a [code]for[/code] loop, the [code]in[/code] keyword only accepts a valid temporary variable name to assign values in each loop iteration. The loop creates a new variable with the desired name and assigns each element of the array to it."
-msgstr ""
+msgstr "Trong vòng lặp [code]for[/code], từ khoá [code]in[/code] chỉ chấp nhận một tên biến tạm hợp lệ để gán giá trị ở mỗi lần lặp. Vòng lặp sẽ tạo một biến mới với tên bạn chọn và lần lượt gán từng phần tử của mảng vào biến đó."
 
 #: script_checking/error_database.csv
 msgid "To fix this error, you need to ensure that the name between the [code]for[/code] and [code]in[/code] keywords is a valid variable name with no punctuation or spaces."
-msgstr ""
+msgstr "Để sửa lỗi này, hãy đảm bảo tên nằm giữa hai từ khoá [code]for[/code] và [code]in[/code] là một tên biến hợp lệ, không chứa dấu câu hay khoảng trắng."
 
 #: script_checking/error_database.csv
 msgid "For example, this code is invalid: [code]for cell_position.x in cell_positions_array:[/code] because [code]cell_position.x[/code] isn't a valid variable name."
-msgstr ""
+msgstr "Ví dụ, đoạn code này không hợp lệ: [code]for cell_position.x in cell_positions_array:[/code] vì [code]cell_position.x[/code] không phải là một tên biến hợp lệ."
 
 #: script_checking/error_database.csv
 msgid "To access the [code]x[/code] sub-component of the variable, you need to do that inside of the loop's body:"
-msgstr ""
+msgstr "Để truy cập thành phần con [code]x[/code] của biến, bạn cần thực hiện điều đó bên trong thân vòng lặp:"
 
 #: script_checking/error_database.csv
 msgid "[code]for cell_position in cell_positions_array:"
-msgstr ""
+msgstr "[code]for cell_position in cell_positions_array:"
 
 #: script_checking/error_database.csv
 msgid "    cell_position.x += 1.0[/code]"
-msgstr ""
+msgstr "    cell_position.x += 1.0[/code]"
 
 #: script_checking/error_database.csv
 msgid "You get this error when you try to assign a value to something that is not a variable."
-msgstr ""
+msgstr "Bạn gặp lỗi này khi cố gán một giá trị cho thứ không phải là biến."
 
 #: script_checking/error_database.csv
 msgid "You can only assign values to variables. You cannot assign values to function calls or calculations."
-msgstr ""
+msgstr "Bạn chỉ có thể gán giá trị cho biến. Bạn không thể gán giá trị cho lời gọi hàm hay phép tính."
 
 #: script_checking/error_database.csv
 msgid "For example, you cannot write [code]randi() = 5[/code] because [code]randi()[/code] is a function call, not a variable."
-msgstr ""
+msgstr "Ví dụ, bạn không thể viết [code]randi() = 5[/code] vì [code]randi()[/code] là một lời gọi hàm, không phải biến."
 
 #: script_checking/error_database.csv
 msgid "Check what you wrote on the left side of the equal sign (=). Make sure it is a variable name."
-msgstr ""
+msgstr "Hãy kiểm tra những gì bạn viết ở vế trái dấu bằng (=) và đảm bảo đó là tên biến."
 
 #: script_checking/error_database.csv
 msgid "If you see parentheses () on the left side, you might be trying to assign to a function call. Remove the parentheses and the function call."
-msgstr ""
+msgstr "Nếu bạn thấy cặp dấu ngoặc đơn () ở vế trái, có thể bạn đang cố gán cho một lời gọi hàm. Hãy xoá dấu ngoặc đơn và lời gọi hàm đó đi."
 
 #: script_checking/error_database.csv
 msgid "If you are trying to check if two values are equal in a condition, use two equal signs (==) instead of one (=)."
-msgstr ""
+msgstr "Nếu bạn muốn kiểm tra xem hai giá trị có bằng nhau trong một điều kiện hay không, hãy dùng hai dấu bằng (==) thay vì một dấu bằng (=)."
 
 #: script_checking/error_database.csv
 msgid "You get this error when you try to change the value of a constant."
-msgstr ""
+msgstr "Bạn gặp lỗi này khi cố thay đổi giá trị của một hằng số."
 
 #: script_checking/error_database.csv
 msgid "A constant is a name that holds a value that cannot change. It's like a variable, but once you set its value, you cannot replace it."
-msgstr ""
+msgstr "Hằng số là một tên dùng để giữ giá trị không thể thay đổi. Nó giống như biến, nhưng một khi đã đặt giá trị, bạn không thể thay thế giá trị đó nữa."
 
 #: script_checking/error_database.csv
 msgid "For example, if you write [code]const MAX_SPEED = 100[/code], you cannot later write [code]MAX_SPEED = 200[/code] or [code]MAX_SPEED += 50[/code]."
-msgstr ""
+msgstr "Ví dụ, nếu bạn viết [code]const MAX_SPEED = 100[/code], sau đó bạn không thể viết [code]MAX_SPEED = 200[/code] hay [code]MAX_SPEED += 50[/code]."
 
 #: script_checking/error_database.csv
 msgid "Many constants are built into Godot and GDScript, and you cannot change them either. For instance, you cannot write [code]Vector2 = 5[/code] or [code]PI = 3[/code]. Constant names usually use capital letters."
-msgstr ""
+msgstr "Nhiều hằng số được tích hợp sẵn trong Godot và GDScript, và bạn cũng không thể thay đổi chúng. Chẳng hạn, bạn không thể viết [code]Vector2 = 5[/code] hay [code]PI = 3[/code]. Tên hằng số thường được viết bằng chữ in hoa."
 
 #: script_checking/error_database.csv
 msgid "Look at what you are trying to change. If it is a constant (defined with the [code]const[/code] keyword or built into Godot), you have two options:"
-msgstr ""
+msgstr "Hãy xem bạn đang cố thay đổi gì. Nếu đó là một hằng số (được định nghĩa bằng từ khoá [code]const[/code] hoặc có sẵn trong Godot), bạn có hai lựa chọn:"
 
 #: script_checking/error_database.csv
 msgid "1. If the value should never change, or it comes from Godot, remove the line that tries to change it."
-msgstr ""
+msgstr "1. Nếu giá trị đó không bao giờ nên thay đổi, hoặc nó có sẵn từ Godot, hãy xoá dòng code đang cố thay đổi nó."
 
 #: script_checking/error_database.csv
 msgid "2. If the value needs to change, use [code]var[/code] instead of [code]const[/code] when you first create it."
-msgstr ""
+msgstr "2. Nếu giá trị đó cần thay đổi, hãy dùng [code]var[/code] thay vì [code]const[/code] ngay khi khởi tạo."
 
 #: script_checking/error_database.csv
 msgid "You get this error when you mix spaces and tabs in your indentation. This happens when you have a space before a tab, or a tab before a space at the start of a line."
-msgstr ""
+msgstr "Bạn gặp lỗi này khi trộn lẫn dấu cách (space) và tab trong phần thụt lề. Điều này xảy ra khi có dấu cách đứng trước tab, hoặc tab đứng trước dấu cách ở đầu dòng."
 
 #: script_checking/error_database.csv
 msgid "In GDScript, you must use only tabs (not spaces) to indent your code. When you press the Tab key on your keyboard, it creates a tab character."
-msgstr ""
+msgstr "Trong GDScript, bạn chỉ được dùng tab (không dùng dấu cách) để thụt lề code. Khi nhấn phím Tab trên bàn phím, bạn sẽ tạo ra một ký tự tab."
 
 #: script_checking/error_database.csv
 msgid "If you accidentally type a space before a tab, or a tab before a space, the computer gets confused about your code's indentation."
-msgstr ""
+msgstr "Nếu bạn vô tình gõ một dấu cách trước tab, hoặc một tab trước dấu cách, máy tính sẽ không xác định được mức thụt lề của code."
 
 #: script_checking/error_database.csv
 msgid "To fix this error, go to the line mentioned in the error message. Delete any space characters at the very beginning of the line, and remove any spaces that appear after your tab characters."
-msgstr ""
+msgstr "Để sửa lỗi này, hãy đi tới dòng được nêu trong thông báo lỗi. Xoá mọi ký tự dấu cách ở ngay đầu dòng và xoá các dấu cách xuất hiện sau các ký tự tab."
 
 #: script_checking/error_database.csv
 msgid "Tab characters look like an arrow pointing at a vertical line in your code: ⇥. Spaces look like centered dots: ·. Look closely to spot the difference."
-msgstr ""
+msgstr "Ký tự tab trông giống mũi tên chỉ vào một vạch thẳng đứng trong code: ⇥. Dấu cách trông giống các dấu chấm nhỏ nằm giữa dòng: ·. Hãy nhìn kỹ để nhận ra sự khác biệt."
 
 #: script_checking/error_database.csv
 msgid "Then, make sure the line starts with only tab characters for indentation, with no spaces mixed in."
-msgstr ""
+msgstr "Sau đó, hãy đảm bảo dòng code chỉ bắt đầu bằng các ký tự tab để thụt lề, không lẫn dấu cách nào."
 
 #: script_checking/error_database.csv
 msgid "A cyclic reference is when a class references itself, directly or indirectly."
-msgstr ""
+msgstr "Tham chiếu vòng (cyclic reference) là hiện tượng một lớp (class) tự tham chiếu đến chính nó, một cách trực tiếp hoặc gián tiếp."
 
 #: script_checking/error_database.csv
 msgid "It has two possible causes:"
-msgstr ""
+msgstr "Có hai nguyên nhân có thể gây ra lỗi này:"
 
 #: script_checking/error_database.csv
 msgid "1. You used the class name in the class itself."
-msgstr ""
+msgstr "1. Bạn đã dùng tên lớp ngay bên trong chính lớp đó."
 
 #: script_checking/error_database.csv
 msgid "2. Your code refers to another class that refers to this class, causing an endless reference cycle."
-msgstr ""
+msgstr "2. Code của bạn tham chiếu đến một lớp khác, mà lớp đó lại tham chiếu ngược về lớp này, tạo thành một vòng tham chiếu vô tận."
 
 #: script_checking/error_database.csv
 msgid "Either way, due to how GDScript works in Godot 3, unfortunately,you cannot do this. Godot 4 should solve this problem, but you need to work around it in the meantime."
-msgstr ""
+msgstr "Dù bằng cách nào, do cách GDScript hoạt động trong Godot 3, rất tiếc là bạn không thể làm vậy. Godot 4 sẽ giải quyết vấn đề này, nhưng hiện tại bạn cần tìm cách xử lý thay thế."
 
 #: script_checking/error_database.csv
 msgid "Erase the type hint in the error line, and the problem should disappear."
-msgstr ""
+msgstr "Hãy xoá gợi ý kiểu (type hint) ở dòng bị lỗi, vấn đề sẽ biến mất."
 
 #: script_checking/error_database.csv
 msgid "At GDQuest, when we face this error, we remove the type hints on lines causing cyclic references. It solves the problem in the vast majority of cases."
-msgstr ""
+msgstr "Tại GDQuest, khi gặp lỗi này, chúng tôi xoá gợi ý kiểu (type hint) trên các dòng gây ra tham chiếu vòng. Cách này giải quyết được vấn đề trong phần lớn trường hợp."
 
 #: script_checking/error_database.csv
 msgid "The indentation of your code (the number of tab characters at the start of the line) is incorrect."
-msgstr ""
+msgstr "Phần thụt lề trong code của bạn (số lượng ký tự tab ở đầu dòng) chưa đúng."
 
 #: script_checking/error_database.csv
 msgid "You are missing one or more tabs, or you inserted too many."
-msgstr ""
+msgstr "Bạn đang thiếu một hoặc nhiều tab, hoặc đã chèn quá nhiều tab."
 
 #: script_checking/error_database.csv
 msgid "The computer uses those leading tab characters on code lines to know which lines of code are part of a code block, like a function."
-msgstr ""
+msgstr "Máy tính dựa vào các ký tự tab ở đầu dòng code để biết những dòng nào thuộc về cùng một khối lệnh, chẳng hạn như một hàm."
 
 #: script_checking/error_database.csv
 msgid "If the line of code with the error is right after a line ending with a colon, like a function definition, you need one extra indent level compared to the previous line."
-msgstr ""
+msgstr "Nếu dòng code bị lỗi nằm ngay sau một dòng kết thúc bằng dấu hai chấm, như dòng định nghĩa hàm, bạn cần thụt lề vào thêm một cấp so với dòng trước đó."
 
 #: script_checking/error_database.csv
 msgid "In other words, your line should have one more leading tab character than the function definition."
-msgstr ""
+msgstr "Nói cách khác, dòng của bạn phải có nhiều hơn một ký tự tab ở đầu dòng so với dòng định nghĩa hàm."
 
 #: script_checking/error_database.csv
 msgid "You get this error when you wrote something that is syntactically invalid, or you are missing something to complete this line or previous lines of code."
-msgstr ""
+msgstr "Bạn gặp lỗi này khi viết một đoạn code sai cú pháp, hoặc thiếu thành phần nào đó để hoàn thiện dòng này hay các dòng trước đó."
 
 #: script_checking/error_database.csv
 msgid "You need to be extremely precise when you write code for the computer. This kind of error is easy to get as all it takes is one wrong character."
-msgstr ""
+msgstr "Bạn cần hết sức chính xác khi viết code cho máy tính. Kiểu lỗi này rất dễ gặp vì chỉ cần sai một ký tự là đủ gây lỗi."
 
 #: script_checking/error_database.csv
 msgid "Note that this error can appear [b]after[/b] the line causing it due to how the computer reads and analyzes your code."
-msgstr ""
+msgstr "Lưu ý rằng lỗi này có thể xuất hiện [b]sau[/b] dòng thực sự gây ra nó, do cách máy tính đọc và phân tích code của bạn."
 
 #: script_checking/error_database.csv
 msgid "The way to solve this kind of error is highly contextual. The error message should tell you which character or element it's missing."
-msgstr ""
+msgstr "Cách khắc phục kiểu lỗi này phụ thuộc nhiều vào ngữ cảnh. Thông báo lỗi thường sẽ cho bạn biết nó đang thiếu ký tự hoặc thành phần nào."
 
 #: script_checking/error_database.csv
 msgid "If the error says \"expected,\" then you're likely missing something in one of the [b]previous[/b] code lines. It could be a punctuation mark, a parenthesis, or something else."
-msgstr ""
+msgstr "Nếu lỗi báo \"expected\" (mong đợi), rất có thể bạn đã thiếu thứ gì đó ở một trong các dòng code [b]trước đó[/b]. Đó có thể là dấu câu, dấu ngoặc đơn hoặc một ký tự khác."
 
 #: script_checking/error_database.csv
 msgid "If it says \"unterminated,\" you are missing some character at the end of an expression, like a closing bracket. In this case, it most likely comes from the line with the error."
-msgstr ""
+msgstr "Nếu lỗi báo \"unterminated\" (chưa kết thúc), bạn đang thiếu ký tự ở cuối biểu thức, chẳng hạn như dấu ngoặc đóng. Trong trường hợp này, nguyên nhân nhiều khả năng nằm ngay tại dòng báo lỗi."
 
 #: script_checking/error_database.csv
 msgid "You get this error when you use a special character that GDScript doesn't recognize."
-msgstr ""
+msgstr "Bạn gặp lỗi này khi sử dụng một ký tự đặc biệt mà GDScript không nhận diện được."
 
 #: script_checking/error_database.csv
 msgid "This includes accented letters (like é, à, ñ), special symbols, or characters from non-Latin alphabets in your code instructions (not in strings)."
-msgstr ""
+msgstr "Điều này bao gồm các chữ cái có dấu (như é, à, ñ), ký hiệu đặc biệt hoặc ký tự không thuộc bảng chữ cái Latin trong các câu lệnh code (không tính bên trong chuỗi)."
 
 #: script_checking/error_database.csv
 msgid "[b]Note:[/b] Godot 4 supports special and non-Latin characters in code (Unicode characters), but this app is built with Godot 3, which does not."
-msgstr ""
+msgstr "[b]Lưu ý:[/b] Godot 4 hỗ trợ các ký tự đặc biệt và ký tự không thuộc bảng chữ cái Latin trong code (ký tự Unicode), nhưng ứng dụng này được xây dựng trên Godot 3 nên chưa hỗ trợ."
 
 #: script_checking/error_database.csv
 msgid "To fix this error, remove any accented letters or special characters from your variable names, function names, and other code elements."
-msgstr ""
+msgstr "Để sửa lỗi này, hãy xoá mọi chữ cái có dấu hoặc ký tự đặc biệt khỏi tên biến, tên hàm và các thành phần code khác."
 
 #: script_checking/error_database.csv
 msgid "You can use accented characters inside text strings (between quotes), but not in the code itself."
-msgstr ""
+msgstr "Bạn có thể dùng ký tự có dấu bên trong chuỗi văn bản (nằm giữa cặp dấu ngoặc kép), nhưng không được dùng trong phần code bên ngoài."
 
 #: script_checking/error_database.csv
 msgid "You can replace accented letters with their non-accented equivalents. For example, change [code]café[/code] to [code]cafe[/code]."
-msgstr ""
+msgstr "Bạn có thể thay thế các chữ cái có dấu bằng chữ không dấu tương ứng. Ví dụ: đổi [code]café[/code] thành [code]cafe[/code]."
 
 #: script_checking/error_database.csv
 msgid "This error tells you that you are missing a parenthesis (or sometimes a comma or a path)."
-msgstr ""
+msgstr "Thông báo lỗi này cho biết bạn đang thiếu một dấu ngoặc đơn (hoặc đôi khi là dấu phẩy hay đường dẫn)."
 
 #: script_checking/error_database.csv
 msgid "Three keywords in GDScript work like function calls and require parentheses: [code]yield()[/code], [code]preload()[/code], and [code]assert()[/code]."
-msgstr ""
+msgstr "Có ba từ khoá trong GDScript hoạt động giống lời gọi hàm và bắt buộc phải có dấu ngoặc đơn: [code]yield()[/code], [code]preload()[/code] và [code]assert()[/code]."
 
 #: script_checking/error_database.csv
 msgid "To address the error, you want to add the missing opening parenthesis, the closing parenthesis, or the comma."
-msgstr ""
+msgstr "Để khắc phục lỗi này, bạn cần thêm dấu ngoặc đơn mở, dấu ngoặc đơn đóng hoặc dấu phẩy còn thiếu."
 
 #: script_checking/error_database.csv
 msgid "This error happens in several cases:"
-msgstr ""
+msgstr "Lỗi này xảy ra trong một số trường hợp sau:"
 
 #: script_checking/error_database.csv
 msgid "1. You wrote an identifier (variable or function name) in the wrong place."
-msgstr ""
+msgstr "1. Bạn đã viết một tên định danh (tên biến hoặc tên hàm) sai vị trí."
 
 #: script_checking/error_database.csv
 msgid "2. You wrote a keyword like [code]var[/code], [code]func[/code], [code]for[/code], or [code]signal[/code], and you did not follow it by a name."
-msgstr ""
+msgstr "2. Bạn đã viết một từ khoá như [code]var[/code], [code]func[/code], [code]for[/code] hoặc [code]signal[/code], nhưng không viết tên theo sau."
 
 #: script_checking/error_database.csv
 msgid "3. You wrote a function definition but forgot the parentheses before the colon."
-msgstr ""
+msgstr "3. Bạn đã viết phần định nghĩa hàm nhưng quên cặp dấu ngoặc đơn trước dấu hai chấm."
 
 #: script_checking/error_database.csv
 msgid "If the error tells you it expected something, you likely forgot to write a name after a keyword like [code]var[/code], [code]func[/code], [code]for[/code], or [code]signal[/code], making your code invalid. Or you forgot parentheses in a function definition. You can address the error by adding the missing name or parentheses."
-msgstr ""
+msgstr "Nếu thông báo lỗi cho biết nó đang mong đợi thành phần gì đó, rất có thể bạn đã quên viết tên sau từ khoá như [code]var[/code], [code]func[/code], [code]for[/code] hoặc [code]signal[/code], khiến code không hợp lệ. Hoặc bạn đã quên cặp dấu ngoặc đơn khi định nghĩa hàm. Bạn có thể khắc phục bằng cách thêm tên hoặc cặp dấu ngoặc đơn còn thiếu."
 
 #: script_checking/error_database.csv
 msgid "If the error says you have something unexpected, you are likely missing a keyword like [code]var[/code], [code]func[/code], [code]for[/code], etc."
-msgstr ""
+msgstr "Nếu lỗi báo có thành phần không mong đợi (unexpected), rất có thể bạn đang thiếu một từ khoá như [code]var[/code], [code]func[/code], [code]for[/code], v.v."
 
 #: script_checking/error_database.csv
 msgid "Another possibility is that you need to write a colon at the end of a function definition, [code]for[/code] loop, or a line starting with [code]if[/code], [code]elif[/code], or [code]else[/code]."
-msgstr ""
+msgstr "Một khả năng khác là bạn cần thêm dấu hai chấm ở cuối dòng định nghĩa hàm, vòng lặp [code]for[/code], hoặc dòng bắt đầu bằng [code]if[/code], [code]elif[/code] hay [code]else[/code]."
 
 #: script_checking/error_database.csv
 msgid "This error tells you that you are missing a type somewhere. A type can be [code]int[/code], [code]float[/code], [code]String[/code], [code]Array[/code], [code]Vector2[/code], and many identifiers representing a data structure."
-msgstr ""
+msgstr "Thông báo lỗi này cho biết bạn đang thiếu một kiểu dữ liệu ở đâu đó. Kiểu dữ liệu có thể là [code]int[/code], [code]float[/code], [code]String[/code], [code]Array[/code], [code]Vector2[/code], cùng nhiều định danh đại diện cho cấu trúc dữ liệu khác."
 
 #: script_checking/error_database.csv
 msgid "Most of the time, this error occurs when you wrote a colon after a variable name but did not follow it with a type name."
-msgstr ""
+msgstr "Phần lớn trường hợp, lỗi này xảy ra khi bạn viết dấu hai chấm sau tên biến nhưng không viết tên kiểu dữ liệu theo sau."
 
 #: script_checking/error_database.csv
 msgid "It also occurs when you write an arrow ([code]->[/code]) after the parentheses of a function definition but do not follow it with a type name."
-msgstr ""
+msgstr "Lỗi cũng xảy ra khi bạn viết dấu mũi tên ([code]->[/code]) sau cặp ngoặc đơn của dòng định nghĩa hàm nhưng không viết tên kiểu dữ liệu theo sau."
 
 #: script_checking/error_database.csv
 msgid "To solve this, you need to write the name of the type after the colon, arrow (in the case of function return types), inside parentheses (for export types), or after the [code]as[/code] keyword."
-msgstr ""
+msgstr "Để khắc phục, bạn cần viết tên kiểu dữ liệu sau dấu hai chấm, sau mũi tên (đối với kiểu trả về của hàm), bên trong cặp dấu ngoặc đơn (đối với kiểu export), hoặc sau từ khoá [code]as[/code]."
 
 #: script_checking/error_database.csv
 msgid "The variable, function name, or class name you are trying to use does not exist."
-msgstr ""
+msgstr "Tên biến, tên hàm hoặc tên lớp bạn đang cố sử dụng không tồn tại."
 
 #: script_checking/error_database.csv
 msgid "You most often get this error when you make typos. Maybe you swapped two letters, forgot a letter... sometimes, it's hard to spot."
-msgstr ""
+msgstr "Bạn thường xuyên gặp lỗi này khi gõ nhầm chính tả. Có thể bạn đã đảo nhầm hai chữ cái, thiếu một chữ cái... đôi khi rất khó nhận ra."
 
 #: script_checking/error_database.csv
 msgid "The other cause for this error is that you didn't define the variable, function, or class you're trying to access."
-msgstr ""
+msgstr "Một nguyên nhân khác của lỗi này là bạn chưa định nghĩa biến, hàm hoặc lớp mà mình đang cố truy cập."
 
 #: script_checking/error_database.csv
 msgid "To solve this error, triple-check that there is no typo in the line."
-msgstr ""
+msgstr "Để sửa lỗi này, hãy kiểm tra thật kỹ dòng code đó để chắc chắn không có lỗi chính tả."
 
 #: script_checking/error_database.csv
 msgid "If you can, try to go to the variable or function definition, double-click the name, copy it, and paste it where you see the error."
-msgstr ""
+msgstr "Nếu được, hãy đi tới chỗ định nghĩa biến hoặc hàm đó, nhấp đúp vào tên, sao chép rồi dán vào vị trí đang báo lỗi."
 
 #: script_checking/error_database.csv
 msgid "If you don't see any typo, then you need to ensure that you defined the variable, function, or class you are referring to."
-msgstr ""
+msgstr "Nếu không thấy lỗi chính tả nào, bạn cần kiểm tra lại để đảm bảo mình đã định nghĩa biến, hàm hoặc lớp đang được tham chiếu."
 
 #: script_checking/error_database.csv
 msgid "You can only use keywords like [code]break[/code] or [code]continue[/code] in a loop. Outside a loop, they are invalid."
-msgstr ""
+msgstr "Bạn chỉ có thể dùng các từ khoá như [code]break[/code] hoặc [code]continue[/code] bên trong vòng lặp. Ngoài vòng lặp, chúng không hợp lệ."
 
 #: script_checking/error_database.csv
 msgid "The [code]continue[/code] keyword means \"jump to the next iteration of the loop.\" And the [code]break[/code] keyword means \"end the loop right now and jump to the first line of code after the loop block."
-msgstr ""
+msgstr "Từ khoá [code]continue[/code] có nghĩa là \"chuyển sang lần lặp tiếp theo của vòng lặp\". Còn từ khoá [code]break[/code] có nghĩa là \"kết thúc vòng lặp ngay lập tức và nhảy đến dòng code đầu tiên sau khối vòng lặp\"."
 
 #: script_checking/error_database.csv
 msgid "If you wrote one of these keywords outside a loop, you need to remove it."
-msgstr ""
+msgstr "Nếu bạn đã viết một trong những từ khoá này ở ngoài vòng lặp, hãy xoá nó đi."
 
 #: script_checking/error_database.csv
 msgid "If you are trying to use it inside a loop, your indentation is most likely at fault. You may need to insert one or more leading tab characters to the keyword."
-msgstr ""
+msgstr "Nếu bạn đang muốn dùng nó bên trong vòng lặp, rất có thể phần thụt lề đang bị sai. Bạn cần thêm một hoặc nhiều ký tự tab vào trước từ khoá đó."
 
 #: script_checking/error_database.csv
 msgid "When the computer talks about a constant expression, it expects a fixed value, a fixed calculation, or the name of an existing constant."
-msgstr ""
+msgstr "Khi máy tính nhắc đến biểu thức hằng (constant expression), nó đang mong đợi một giá trị cố định, một phép tính cố định hoặc tên của một hằng số có sẵn."
 
 #: script_checking/error_database.csv
 msgid "In other words, it wants something that can never change. This is why the computer will reject function calls and variables where it needs a constant expression."
-msgstr ""
+msgstr "Nói cách khác, nó cần thứ không bao giờ thay đổi. Đó là lý do máy tính sẽ từ chối lời gọi hàm và biến tại những chỗ yêu cầu biểu thức hằng."
 
 #: script_checking/error_database.csv
 msgid "You need to replace function calls or variables with a constant value like a whole number, decimal number, string, vector, a predefined array, etc."
-msgstr ""
+msgstr "Bạn cần thay thế lời gọi hàm hoặc biến bằng một giá trị hằng như số nguyên, số thực, chuỗi, vector, mảng định nghĩa sẵn, v.v."
 
 #: script_checking/error_database.csv
 msgid "You can also use arithmetic operators like multiplications (*), additions (+), and so on."
-msgstr ""
+msgstr "Bạn cũng có thể dùng các toán tử số học như phép nhân (*), phép cộng (+), v.v."
 
 #: script_checking/error_database.csv
 msgid "When defining a new class, you need to follow a specific pattern. You must write the name in plain text, starting with a letter."
-msgstr ""
+msgstr "Khi định nghĩa một lớp mới, bạn cần tuân theo một quy tắc nhất định. Bạn phải viết tên bằng văn bản thuần (không dấu, không ký tự đặc biệt) và bắt đầu bằng một chữ cái."
 
 #: script_checking/error_database.csv
 msgid "We typically write class names in PascalCase: with a capital letter at the start of every word that composes the class name."
-msgstr ""
+msgstr "Tên lớp thường được viết theo kiểu PascalCase: viết hoa chữ cái đầu của mỗi từ cấu thành tên lớp."
 
 #: script_checking/error_database.csv
 msgid "To fix this error, replace whatever you put after the 'extends' or 'class_name' keyword by a name without spaces and starting with a capital letter."
-msgstr ""
+msgstr "Để sửa lỗi này, hãy thay phần bạn đặt sau từ khoá 'extends' hoặc 'class_name' bằng một tên không chứa khoảng trắng và bắt đầu bằng chữ cái viết hoa."
 
 #: script_checking/error_database.csv
 msgid "You can optionally use numbers in the name, but not in the first position."
-msgstr ""
+msgstr "Bạn cũng có thể dùng chữ số trong tên, nhưng không được đặt ở vị trí đầu tiên."
 
 #: script_checking/error_database.csv
 msgid "You are trying to define a function or variable that already exists; You can't do that."
-msgstr ""
+msgstr "Bạn đang định nghĩa một hàm hoặc biến đã tồn tại; bạn không thể làm vậy."
 
 #: script_checking/error_database.csv
 msgid "Perhaps the function or variable already exists in the current code file, but it may also be in a parent class that this GDScript code extends."
-msgstr ""
+msgstr "Có thể hàm hoặc biến đó đã tồn tại trong tệp code hiện tại, hoặc nằm trong một lớp cha mà đoạn code GDScript này kế thừa."
 
 #: script_checking/error_database.csv
 msgid "In the app, your code extends some built-in Godot code that's not visible to you."
-msgstr ""
+msgstr "Trong ứng dụng này, code của bạn kế thừa một số code có sẵn của Godot mà bạn không nhìn thấy trực tiếp."
 
 #: script_checking/error_database.csv
 msgid "When that happens, you need to either rename your function or variable to one that will not collide with an existing one or remove this line of code."
-msgstr ""
+msgstr "Khi gặp lỗi này, bạn cần đổi tên hàm hoặc biến của mình để không trùng với tên đã có, hoặc xoá dòng code này đi."
 
 #: script_checking/error_database.csv
 msgid "You are trying to define a signal that already exists; You can't do that."
-msgstr ""
+msgstr "Bạn đang định nghĩa một signal đã tồn tại; bạn không thể làm vậy."
 
 #: script_checking/error_database.csv
 msgid "Perhaps the signal already exists in the current code file, but it may also be in a parent class that this GDScript code extends."
-msgstr ""
+msgstr "Có thể signal đó đã tồn tại trong tệp code hiện tại, hoặc nằm trong một lớp cha mà đoạn code GDScript này kế thừa."
 
 #: script_checking/error_database.csv
 msgid "When that happens, you need to either rename your signal to one that will not collide with an existing one or remove this line of code."
-msgstr ""
+msgstr "Khi gặp lỗi này, bạn cần đổi tên signal của mình để không trùng với tên đã có, hoặc xoá dòng code này đi."
 
 #: script_checking/error_database.csv
 msgid "The function you're trying to define exists in a parent class, so your definition overrides the parent class's function."
-msgstr ""
+msgstr "Hàm bạn đang định nghĩa đã tồn tại trong lớp cha, vì vậy định nghĩa của bạn đang ghi đè lên hàm của lớp cha."
 
 #: script_checking/error_database.csv
 msgid "When you override a parent class's function, the new function must match the parent. The new function should have the same number and type of parameters as the parent class."
-msgstr ""
+msgstr "Khi ghi đè một hàm của lớp cha, hàm mới phải khớp với hàm ở lớp cha. Hàm mới phải có cùng số lượng và kiểu dữ liệu của các tham số như lớp cha."
 
 #: script_checking/error_database.csv
 msgid "For example, if the parent has two arguments, you need your new function also to have two arguments. If you use type hints in your function definitions, the argument types must match the parent class."
-msgstr ""
+msgstr "Ví dụ, nếu hàm ở lớp cha có hai đối số, hàm mới của bạn cũng cần có hai đối số. Nếu bạn dùng gợi ý kiểu (type hint) trong định nghĩa hàm, kiểu dữ liệu của các đối số cũng phải khớp với lớp cha."
 
 #: script_checking/error_database.csv
 msgid "You need to check the parent class's function and its definition in the code reference. Then, you need to edit your function definition to have the same number and type of parameters as the parent class."
-msgstr ""
+msgstr "Bạn cần kiểm tra hàm của lớp cha và định nghĩa của nó trong tài liệu tham chiếu code. Sau đó, sửa lại định nghĩa hàm của bạn để có cùng số lượng và kiểu tham số như lớp cha."
 
 #: script_checking/error_database.csv
 msgid "This whole class of errors has to do with calling functions with either the wrong number of arguments or the wrong kind of argument. You will need to use the error message to see what is going wrong."
-msgstr ""
+msgstr "Nhóm lỗi này liên quan đến việc gọi hàm với sai số lượng đối số hoặc sai kiểu đối số. Bạn cần xem thông báo lỗi để biết chính xác vấn đề nằm ở đâu."
 
 #: script_checking/error_database.csv
 msgid "You need to either remove, add, or change the values you're trying to pass to the function to solve this issue. To know exactly how many arguments you need, you need to check the code reference. It will show you the function definition and the mandatory arguments."
-msgstr ""
+msgstr "Để khắc phục, bạn cần bớt, thêm hoặc thay đổi các giá trị đang truyền vào hàm. Để biết chính xác cần bao nhiêu đối số, hãy kiểm tra tài liệu tham chiếu code; phần này sẽ hiển thị định nghĩa hàm cùng các đối số bắt buộc."
 
 #: script_checking/error_database.csv
 msgid "All the values in your code have a specific type. That type can be a whole number (int), a decimal number (float), text (String), and so on. There are tons of possible types, and you can even define your own!"
-msgstr ""
+msgstr "Mọi giá trị trong code của bạn đều có một kiểu dữ liệu riêng. Kiểu đó có thể là số nguyên (int), số thực (float), chuỗi văn bản (String), v.v. Có rất nhiều kiểu dữ liệu khác nhau, và bạn thậm chí có thể tự định nghĩa kiểu mới!"
 
 #: script_checking/error_database.csv
 msgid "When you make any operation, the computer compares the types you are using."
-msgstr ""
+msgstr "Khi bạn thực hiện bất kỳ phép toán nào, máy tính sẽ so sánh kiểu dữ liệu của các giá trị bạn đang dùng."
 
 #: script_checking/error_database.csv
 msgid "Some types are compatible, and some are not. For example, you cannot directly add a whole number to a text string. You first need to convert the number into text."
-msgstr ""
+msgstr "Một số kiểu dữ liệu tương thích với nhau, còn một số thì không. Ví dụ, bạn không thể cộng trực tiếp một số nguyên với một chuỗi văn bản, mà cần chuyển số đó thành văn bản trước."
 
 #: script_checking/error_database.csv
 msgid "You'll need to read the error message to see what is not matching because there are many possible cases."
-msgstr ""
+msgstr "Bạn cần đọc thông báo lỗi để biết phần nào không khớp, vì có rất nhiều trường hợp khác nhau có thể xảy ra."
 
 #: script_checking/error_database.csv
 msgid "If the error mentions the assigned value type not matching the variable, the problem is on the right side of the equal sign (=)."
-msgstr ""
+msgstr "Nếu lỗi nhắc đến kiểu của giá trị được gán không khớp với biến, vấn đề nằm ở phía bên phải dấu bằng (=)."
 
 #: script_checking/error_database.csv
 msgid "If the error talks about the return type not matching the function, then it is the value after the return keyword that is problematic."
-msgstr ""
+msgstr "Nếu lỗi nói rằng kiểu trả về không khớp với hàm, thì giá trị nằm sau từ khoá return đang có vấn đề."
 
 #: script_checking/error_database.csv
 msgid "If the computer talks about an invalid operand, then the issue is that the operation does not exist for the type you're trying to use. For example, while you can add two 2D vectors, you can't add a whole number or text to a 2D vector."
-msgstr ""
+msgstr "Nếu máy tính báo toán hạng không hợp lệ (invalid operand), nghĩa là phép toán đó không áp dụng được cho kiểu dữ liệu bạn đang dùng. Ví dụ, bạn có thể cộng hai vector 2D với nhau, nhưng không thể cộng một số nguyên hay văn bản vào một vector 2D."
 
 #: script_checking/error_database.csv
 msgid "GDScript supports type inference. The computer will automatically recognize the type of value you are working with. In some cases, though, it can't figure it out."
-msgstr ""
+msgstr "GDScript hỗ trợ suy luận kiểu (type inference): máy tính sẽ tự động nhận diện kiểu giá trị bạn đang làm việc. Tuy nhiên, trong một số trường hợp, nó không thể tự xác định được."
 
 #: script_checking/error_database.csv
 msgid "When that happens, you need to specify the type yourself or remove type inference altogether for this variable."
-msgstr ""
+msgstr "Khi đó, bạn cần tự chỉ định kiểu dữ liệu hoặc bỏ suy luận kiểu đối với biến này."
 
 #: script_checking/error_database.csv
 msgid "The simplest way to solve this error is to remove types for this variable or this function's arguments. Otherwise, you can manually specify the value type after the colon."
-msgstr ""
+msgstr "Cách đơn giản nhất để sửa lỗi này là bỏ phần khai báo kiểu cho biến hoặc các đối số của hàm này. Hoặc bạn có thể tự chỉ định kiểu giá trị sau dấu hai chấm."
 
 #: script_checking/error_database.csv
 msgid "We recommend specifying the type whenever possible to reap the typing system's benefits."
-msgstr ""
+msgstr "Chúng tôi khuyên bạn nên chỉ định kiểu dữ liệu bất cứ khi nào có thể để tận dụng tối đa lợi ích của hệ thống kiểu."
 
 #: script_checking/error_database.csv
 msgid "There is an issue with the return value of your function. There are two main cases here:"
-msgstr ""
+msgstr "Giá trị trả về của hàm đang gặp vấn đề. Có hai trường hợp chính như sau:"
 
 #: script_checking/error_database.csv
 msgid "1. Your function is a void function, thus it should not return a value. This includes functions with the '-> void' syntax and class constructors ('_init()')."
-msgstr ""
+msgstr "1. Hàm của bạn là hàm void nên không được trả về giá trị. Điều này bao gồm các hàm có cú pháp '-> void' và hàm khởi tạo lớp ('_init()')."
 
 #: script_checking/error_database.csv
 msgid "2. You specified a return type for your function, but you are not returning a value in all possible branches (if, elif, and else blocks) or at the end."
-msgstr ""
+msgstr "2. Bạn đã chỉ định kiểu trả về cho hàm, nhưng không trả về giá trị ở tất cả các nhánh có thể xảy ra (các khối if, elif và else) hoặc ở cuối hàm."
 
 #: script_checking/error_database.csv
 msgid "When your function is 'void', you should never return a value. You can use the 'return' keyword to end the function early, but you should never write anything after that."
-msgstr ""
+msgstr "Khi hàm là 'void', bạn tuyệt đối không được trả về giá trị. Bạn vẫn có thể dùng từ khoá 'return' để kết thúc hàm sớm, nhưng không được viết thêm gì phía sau nó."
 
 #: script_checking/error_database.csv
 msgid "When you use a return type, you must always return something at the end of the function or in every branch (if, elif, and else block) of the function."
-msgstr ""
+msgstr "Khi bạn khai báo kiểu trả về, bạn luôn phải trả về một giá trị ở cuối hàm hoặc trong mọi nhánh (khối if, elif và else) của hàm."
 
 #: script_checking/error_database.csv
 msgid "Godot was unable to load your script, yet the language checker found nothing wrong."
-msgstr ""
+msgstr "Godot không thể tải script của bạn, dù trình kiểm tra ngôn ngữ không phát hiện lỗi nào."
 
 #: script_checking/error_database.csv
 msgid "Please click on the \"report\" button at the top and please let us know."
-msgstr ""
+msgstr "Hãy nhấn nút \"báo cáo\" ở phía trên và cho chúng tôi biết nhé."
 
 #: script_checking/error_database.csv
 msgid "You called a function inside itself. This will loop forever."
-msgstr ""
+msgstr "Bạn đã gọi một hàm ngay bên trong chính nó. Điều này sẽ tạo ra vòng lặp vô hạn."
 
 #: script_checking/error_database.csv
 msgid "There are valid reasons for using recursive functions, but none of them are part of this course, so this cannot be a valid solution."
-msgstr ""
+msgstr "Có những trường hợp hợp lý để dùng hàm đệ quy, nhưng không có trường hợp nào thuộc khoá học này, nên đây không thể là lời giải hợp lệ."
 
 #: script_checking/error_database.csv
 msgid "You wrote a while loop with a condition that is always true (like [code]while true:[/code] or [code]while(true):[/code]) without a [code]break[/code] statement inside it. This creates an infinite loop that will freeze your game."
-msgstr ""
+msgstr "Bạn đã viết một vòng lặp while với điều kiện luôn đúng (như [code]while true:[/code] hoặc [code]while(true):[/code]) mà không có câu lệnh [code]break[/code] bên trong. Điều này tạo ra vòng lặp vô hạn làm treo game của bạn."
 
 #: script_checking/error_database.csv
 msgid "To fix this, you need to either add a [code]break[/code] statement inside the loop so it can exit when a certain condition is met, or change the while loop condition to something that will become false. For example: [code]while position.x < 100: position.x -= 10[/code]."
-msgstr ""
+msgstr "Để sửa lỗi này, bạn cần thêm câu lệnh [code]break[/code] vào trong vòng lặp để thoát khi đạt một điều kiện nhất định, hoặc đổi điều kiện của vòng lặp while thành biểu thức có thể trở thành sai. Ví dụ: [code]while position.x < 100: position.x -= 10[/code]."
 
 #: script_checking/error_database.csv
 msgid "The computer reached the end of the line of code, but the line had a syntax error."
-msgstr ""
+msgstr "Máy tính đã đọc đến cuối dòng code, nhưng dòng đó có lỗi cú pháp."
 
 #: script_checking/error_database.csv
 msgid "The most common case is when you forget to close a string: you have opening quotes, but you forget to add a matching closing quote."
-msgstr ""
+msgstr "Trường hợp phổ biến nhất là khi bạn quên đóng chuỗi: bạn đã mở dấu ngoặc kép nhưng quên thêm dấu ngoặc kép đóng tương ứng."
 
 #: script_checking/error_database.csv
 msgid "Double-check that you are not missing a quote character or that the quote character you used to start the string is the same as the one you used to close the string."
-msgstr ""
+msgstr "Hãy kiểm tra kỹ xem bạn có bị thiếu dấu ngoặc nào không, hoặc dấu ngoặc dùng để mở chuỗi có khớp với dấu ngoặc dùng để đóng chuỗi không."
 
 #: script_checking/error_database.csv
 msgid "The sub-variable you are trying to access does not exist."
-msgstr ""
+msgstr "Biến con bạn đang truy cập không tồn tại."
 
 #: script_checking/error_database.csv
 msgid "You probably have a typo in the name of the sub-variable that you are trying to access."
-msgstr ""
+msgstr "Có thể bạn đã gõ nhầm tên của biến con mà bạn đang truy cập."
 
 #: script_checking/error_database.csv
 msgid "Ensure that you don't have a capital letter where you should have a lowercase letter and vice versa."
-msgstr ""
+msgstr "Hãy đảm bảo bạn không viết hoa ở chỗ cần viết thường và ngược lại."
 
 #: course/glossary.csv course/documentation.csv
 msgid "explanation"
-msgstr ""
+msgstr "explanation"
 
 #: course/glossary.csv
 msgid "Member functions are functions attached to a specific value type, like arrays, strings, or dictionaries. We also call them methods."
-msgstr ""
+msgstr "Hàm thành viên là những hàm gắn liền với một kiểu giá trị cụ thể, như mảng, chuỗi hoặc từ điển. Chúng ta cũng gọi chúng là phương thức."
 
 #: course/glossary.csv
 msgid "For example, arrays have member functions like [code]array.append()[/code]."
-msgstr ""
+msgstr "Ví dụ, mảng có các hàm thành viên như [code]array.append()[/code]."
 
 #: course/glossary.csv
 msgid "You can only call the function on an array, using the access operator ([code].[/code]) to access it, as shown above."
-msgstr ""
+msgstr "Bạn chỉ có thể gọi hàm này trên một mảng, bằng cách dùng toán tử truy cập ([code].[/code]) như minh hoạ ở trên."
 
 #: course/glossary.csv
 msgid "Member variables are variables attached to a specific value type, like a vector's [code]x[/code] and [code]y[/code] sub-variables. We also call them [i]properties[/i] or [i]fields[/i] of the vector."
-msgstr ""
+msgstr "Biến thành viên là những biến gắn liền với một kiểu giá trị cụ thể, như các biến con [code]x[/code] và [code]y[/code] của một vector. Chúng ta cũng gọi chúng là [i]thuộc tính[/i] hoặc [i]trường[/i] của vector."
 
 #: course/glossary.csv
 msgid "To access a member variable, you must first write the value's name followed by the access operator ([code].[/code]). For example, [code]position.x[/code]."
-msgstr ""
+msgstr "Để truy cập một biến thành viên, trước tiên bạn viết tên của giá trị đó rồi theo sau bởi toán tử truy cập ([code].[/code]). Ví dụ: [code]position.x[/code]."
 
 #: course/glossary.csv
 msgid "A parameter is a variable you create as part of a function definition."
-msgstr ""
+msgstr "Tham số là một biến bạn tạo ra như một phần trong định nghĩa hàm."
 
 #: course/glossary.csv
 msgid "It allows you to reuse the function more by having values that vary in the function's body."
-msgstr ""
+msgstr "Nó giúp bạn tái sử dụng hàm linh hoạt hơn bằng cách thay đổi các giá trị bên trong thân hàm."
 
 #: course/glossary.csv
 msgid "A radian is a unit of measurement of angles based on the circle's circumference."
-msgstr ""
+msgstr "Radian là một đơn vị đo góc dựa trên chu vi của đường tròn."
 
 #: course/glossary.csv
 msgid "We tend to use degrees more in our daily lives, but in computer programming, and especially in games, radians are common."
-msgstr ""
+msgstr "Trong đời sống hằng ngày chúng ta thường dùng độ hơn, nhưng trong lập trình máy tính, đặc biệt là lập trình game, radian lại rất phổ biến."
 
 #: course/glossary.csv
 msgid "An angle of [code]2 * PI[/code] radians corresponds to 360 degrees. And an angle of [code]PI[/code] radians corresponds to 180 degrees."
-msgstr ""
+msgstr "Góc [code]2 * PI[/code] radian tương ứng với 360 độ, và góc [code]PI[/code] radian tương ứng với 180 độ."
 
 #: course/glossary.csv
 msgid "In computer programming, a type is the class of a value. For example, whole numbers like [code]3[/code], [code]11[/code], and [code]255462[/code] are all of type [code]int[/code] (short for integer)."
-msgstr ""
+msgstr "Trong lập trình máy tính, kiểu dữ liệu là phân loại của một giá trị. Ví dụ, các số nguyên như [code]3[/code], [code]11[/code] và [code]255462[/code] đều thuộc kiểu [code]int[/code] (viết tắt của integer - số nguyên)."
 
 #: course/glossary.csv
 msgid "The computer uses types to determine which operations are valid between two values and when they're undefined."
-msgstr ""
+msgstr "Máy tính dùng kiểu dữ liệu để xác định phép toán nào hợp lệ giữa hai giá trị và khi nào thì không xác định."
 
 #: course/glossary.csv
 msgid "In computer code, an iteration is one repetition of some process or code. We typically use the term with loops, where one iteration is one run of the loop's code."
-msgstr ""
+msgstr "Trong lập trình, một lần lặp (iteration) là một lượt thực thi lặp lại của một quy trình hoặc đoạn code. Thuật ngữ này thường dùng với vòng lặp, trong đó một lần lặp tương ứng với một lượt chạy phần code bên trong vòng lặp."
 
 #: course/glossary.csv
 msgid "When talking of algorithms, an iteration can mean a full pass of the algorithm on a data set."
-msgstr ""
+msgstr "Khi nói về thuật toán, một lần lặp có thể chỉ một lượt duyệt hoàn chỉnh của thuật toán trên một tập dữ liệu."
 
 #: course/glossary.csv
 msgid "In math, a vector is a list of numbers. In games, we often use 2D and 3D vectors: respectively, lists of two and three numbers."
-msgstr ""
+msgstr "Trong toán học, vector là một danh sách các con số. Trong game, chúng ta thường dùng vector 2D và 3D: lần lượt là danh sách gồm hai và ba con số."
 
 #: course/glossary.csv
 msgid "We use that to represent a direction and magnitude or intensity in space. For example, you can use a vector to represent the direction and speed at which a character or a vehicle moves."
-msgstr ""
+msgstr "Chúng ta dùng vector để biểu diễn hướng và độ lớn (hoặc cường độ) trong không gian. Ví dụ, bạn có thể dùng vector để biểu diễn hướng và tốc độ di chuyển của một nhân vật hay phương tiện."
 
 #: course/glossary.csv
 msgid "Vectors can seem daunting at first because they are pretty abstract, but as you will see, they'll simplify code tremendously."
-msgstr ""
+msgstr "Ban đầu vector có thể hơi khó nắm bắt vì chúng khá trừu tượng, nhưng rồi bạn sẽ thấy chúng giúp đơn giản hoá code đi rất nhiều."
 
 #: course/glossary.csv
 msgid "An argument is a value you pass to a function when you call it. For example, in the function call [code]rotate(0.5)[/code], the value [code]0.5[/code] inside the parentheses is an argument."
-msgstr ""
+msgstr "Đối số là giá trị bạn truyền vào hàm khi gọi hàm đó. Ví dụ, trong lời gọi hàm [code]rotate(0.5)[/code], giá trị [code]0.5[/code] bên trong cặp ngoặc đơn là một đối số."
 
 #: course/glossary.csv
 msgid "A function can take no arguments, one argument, or multiple arguments. Arguments can be required or optional."
-msgstr ""
+msgstr "Một hàm có thể không nhận đối số nào, nhận một đối số hoặc nhiều đối số. Các đối số có thể là bắt buộc hoặc tuỳ chọn."
 
 #: course/glossary.csv
 msgid "When a function requires multiple arguments, you separate them with commas. Here's an example: [code]jump(50, 100)[/code]"
-msgstr ""
+msgstr "Khi một hàm yêu cầu nhiều đối số, bạn ngăn cách chúng bằng dấu phẩy. Ví dụ: [code]jump(50, 100)[/code]"
 
 #: course/glossary.csv
 msgid "When you [i]call[/i] a function, we call the values in parentheses [i]arguments[/i]."
-msgstr ""
+msgstr "Khi bạn [i]gọi[/i] một hàm, các giá trị trong ngoặc đơn được gọi là [i]đối số[/i]."
 
 #: course/glossary.csv
 msgid "But when you [i]write[/i] a function definition, we call them [i]parameters[/i] instead. Here's an example:"
-msgstr ""
+msgstr "Còn khi bạn [i]viết[/i] định nghĩa hàm, chúng lại được gọi là [i]tham số[/i]. Đây là một ví dụ:"
 
 #: course/glossary.csv
 msgid "[code]func move_to_position(x, y):[/code]"
-msgstr ""
+msgstr "[code]func move_to_position(x, y):[/code]"
 
 #: course/glossary.csv
 msgid "In this function definition, [code]x[/code] and [code]y[/code] are [i]parameters[/i]."
-msgstr ""
+msgstr "Trong định nghĩa hàm này, [code]x[/code] và [code]y[/code] là các [i]tham số[/i]."
 
 #: course/glossary.csv
 msgid "An array is a list of values. In GDScript, arrays can contain [i]any[/i] types of value."
-msgstr ""
+msgstr "Mảng là một danh sách các giá trị. Trong GDScript, mảng có thể chứa [i]bất kỳ[/i] kiểu giá trị nào."
 
 #: course/glossary.csv
 msgid "To create an array, you write comma-separated values in square brackets: [code]var three_numbers = [1, 2, 3][/code]"
-msgstr ""
+msgstr "Để tạo một mảng, bạn viết các giá trị cách nhau bởi dấu phẩy trong cặp ngoặc vuông: [code]var three_numbers = [1, 2, 3][/code]"
 
 #: course/glossary.csv
 msgid "In games, we use arrays all the time to store lists of characters in a party, lists of items in inventory, lists of spells the player unlocked, and so on. They're everywhere."
-msgstr ""
+msgstr "Trong game, chúng ta dùng mảng liên tục để lưu danh sách nhân vật trong tổ đội, danh sách vật phẩm trong túi đồ, danh sách phép thuật người chơi đã mở khoá, v.v. Chúng xuất hiện ở khắp mọi nơi."
 
 #: course/glossary.csv
 msgid "Arrays are a fundamental value type in computer programming. You'll find arrays in pretty much any programming language."
-msgstr ""
+msgstr "Mảng là một kiểu giá trị nền tảng trong lập trình máy tính. Bạn sẽ bắt gặp mảng ở hầu hết mọi ngôn ngữ lập trình."
 
 #: course/glossary.csv
 msgid "Assigning a value to a variable means that you store a value inside the variable. You do this with the equal sign ([code]=[/code])."
-msgstr ""
+msgstr "Gán giá trị cho một biến nghĩa là bạn lưu một giá trị vào bên trong biến đó. Bạn thực hiện việc này bằng dấu bằng ([code]=[/code])."
 
 #: course/glossary.csv
 msgid "A dictionary is a data structure that maps values with key-value pairs. When you give the dictionary a key, it finds and gives you back the corresponding value."
-msgstr ""
+msgstr "Từ điển là một cấu trúc dữ liệu ánh xạ các giá trị theo cặp khoá - giá trị. Khi bạn đưa cho từ điển một khoá, nó sẽ tìm và trả về giá trị tương ứng."
 
 #: course/glossary.csv
 msgid "In GDScript, keys can be many things. We often use text strings or numbers, but you're not limited to that. A [code]Vector2[/code] can also be a valid key, which is handy to map a grid cell to a unit or an item in a grid-based game."
-msgstr ""
+msgstr "Trong GDScript, khoá có thể thuộc nhiều kiểu khác nhau. Chúng ta thường dùng chuỗi văn bản hoặc số, nhưng không chỉ giới hạn ở đó. Một [code]Vector2[/code] cũng có thể là khoá hợp lệ, rất tiện để ánh xạ một ô lưới với một đơn vị hoặc vật phẩm trong game dạng lưới."
 
 #: course/glossary.csv
 msgid "You will often use dictionaries to associate bits of data in your games. For example, we could use them to associate an equipment's name with its weapon stats in a database."
-msgstr ""
+msgstr "Bạn sẽ thường xuyên dùng từ điển để liên kết các mẩu dữ liệu trong game. Ví dụ, chúng ta có thể dùng từ điển để gắn tên một trang bị với chỉ số vũ khí của nó trong cơ sở dữ liệu."
 
 #: course/glossary.csv
 msgid "Like arrays, they are a fundamental data type that you will see in many programming languages and use a lot."
-msgstr ""
+msgstr "Giống như mảng, từ điển là kiểu dữ liệu nền tảng mà bạn sẽ thấy ở nhiều ngôn ngữ lập trình và sử dụng rất thường xuyên."
 
 #: course/glossary.csv
 msgid "A for loop instructs the computer to repeat a set of instructions once for each value in an array."
-msgstr ""
+msgstr "Vòng lặp for chỉ thị cho máy tính lặp lại một tập các câu lệnh một lần cho mỗi giá trị có trong mảng."
 
 #: course/glossary.csv
 msgid "In each loop iteration, the compiler extracts one value from the array and gives you access to it in the loop's body."
-msgstr ""
+msgstr "Ở mỗi lần lặp, trình biên dịch sẽ lấy ra một giá trị từ mảng và cho phép bạn truy cập nó trong thân vòng lặp."
 
 #: course/glossary.csv
 msgid "For loops run code a limited amount of times: one per value in the array. It is different from while loops that keep repeating code until a condition is met."
-msgstr ""
+msgstr "Vòng lặp for chạy code với số lần hữu hạn: mỗi giá trị trong mảng tương ứng một lần. Điều này khác với vòng lặp while vốn lặp lại code cho đến khi thoả mãn một điều kiện."
 
 #: course/glossary.csv
 msgid "We recommend favoring for loops when you can. They're safer and easier to use than while loops."
-msgstr ""
+msgstr "Chúng tôi khuyên bạn nên ưu tiên dùng vòng lặp for bất cứ khi nào có thể. Chúng an toàn và dễ dùng hơn vòng lặp while."
 
 #: course/glossary.csv
 msgid "A function is a group of code instructions you give a name. When you define a function, you can call it any time to run all the instructions it contains."
-msgstr ""
+msgstr "Hàm là một nhóm các câu lệnh code được đặt tên. Khi định nghĩa một hàm, bạn có thể gọi nó bất cứ lúc nào để chạy toàn bộ các câu lệnh bên trong."
 
 #: course/glossary.csv
 msgid "You can modify a function's behavior with parameters. Parameters are variable names that you write in the function definition. You can then use them in the function's body to make your code adapt to different cases."
-msgstr ""
+msgstr "Bạn có thể điều chỉnh cách hoạt động của hàm bằng tham số. Tham số là tên các biến bạn viết trong định nghĩa hàm, rồi dùng chúng trong thân hàm để code thích ứng với nhiều trường hợp khác nhau."
 
 #: course/glossary.csv
 msgid "Also, functions can optionally return a value to the code calling it."
-msgstr ""
+msgstr "Ngoài ra, hàm cũng có thể tuỳ chọn trả về một giá trị cho đoạn code đã gọi nó."
 
 #: course/glossary.csv
 msgid "An increment is the amount by which a value changes in your code."
-msgstr ""
+msgstr "Bước tăng (increment) là lượng thay đổi của một giá trị trong code của bạn."
 
 #: course/glossary.csv
 msgid "In computer programming, instructions are a single operation the computer recognizes and can execute."
-msgstr ""
+msgstr "Trong lập trình máy tính, câu lệnh (instruction) là một thao tác đơn lẻ mà máy tính nhận diện và có thể thực thi."
 
 #: course/glossary.csv
 msgid "For example, a function call, an addition, or assigning a value to a variable."
-msgstr ""
+msgstr "Ví dụ: một lời gọi hàm, một phép cộng, hoặc phép gán giá trị cho một biến."
 
 #: course/glossary.csv
 msgid "Variables are a tool to give a name to values you want to store in your code and change over time."
-msgstr ""
+msgstr "Biến là công cụ giúp bạn đặt tên cho những giá trị muốn lưu trong code và thay đổi theo thời gian."
 
 #: course/glossary.csv
 msgid "For example, a character's health: when the character takes a hit, you want it to go down. When healing, you want the health to go back up."
-msgstr ""
+msgstr "Ví dụ như máu (health) của nhân vật: khi nhân vật trúng đòn, bạn muốn máu giảm xuống; khi hồi máu, bạn muốn máu tăng trở lại."
 
 #: course/glossary.csv
 msgid "You can create a variable named [code]health[/code] to represent the health."
-msgstr ""
+msgstr "Bạn có thể tạo một biến tên là [code]health[/code] để biểu diễn lượng máu đó."
 
 #: course/glossary.csv
 msgid "Then, every time you write the keyword [code]health[/code] in your code, the computer will fetch the corresponding value in its memory for you."
-msgstr ""
+msgstr "Sau đó, mỗi khi bạn viết từ [code]health[/code] trong code, máy tính sẽ lấy giá trị tương ứng từ bộ nhớ ra cho bạn."
 
 #: course/glossary.csv
 msgid "Variables work a bit like product labels in a supermarket. They are names that you attach to some value. Any time, you can take the label and stick it onto a new product or, in that case, a new value."
-msgstr ""
+msgstr "Biến hoạt động khá giống nhãn giá sản phẩm trong siêu thị. Chúng là tên gọi bạn gắn vào một giá trị nào đó. Bất cứ lúc nào, bạn cũng có thể gỡ nhãn ra và dán lên một sản phẩm mới — hay trong trường hợp này là một giá trị mới."
 
 #: course/glossary.csv
 msgid "A while loop instructs the computer to keep running code based on a condition. While the condition is true, the loop keeps running."
-msgstr ""
+msgstr "Vòng lặp while chỉ thị cho máy tính tiếp tục chạy code dựa trên một điều kiện. Chừng nào điều kiện còn đúng, vòng lặp vẫn tiếp tục chạy."
 
 #: course/glossary.csv
 msgid "When coding while loops, you must be careful: they will keep running infinitely and freeze your game if you get the condition wrong."
-msgstr ""
+msgstr "Khi viết vòng lặp while, bạn cần cẩn thận: chúng sẽ chạy vô tận và làm treo game nếu bạn đặt điều kiện sai."
 
 #: course/glossary.csv
 msgid "That's why we recommend using the safer for loop whenever you can."
-msgstr ""
+msgstr "Đó là lý do chúng tôi khuyên bạn nên dùng vòng lặp for an toàn hơn bất cứ khi nào có thể."
 
 #: course/glossary.csv
 msgid "However, there are still essential cases in which we use while loops, like processing files, processing computer code, or for powerful algorithms."
-msgstr ""
+msgstr "Tuy nhiên, vẫn có những trường hợp quan trọng cần dùng vòng lặp while, chẳng hạn như xử lý tệp, xử lý mã máy tính, hoặc trong các thuật toán mạnh mẽ."
 
 #: course/glossary.csv
 msgid "We talk about a loop or a function's body to refer to the lines of code that are part of the loop or function."
-msgstr ""
+msgstr "Chúng ta nói đến thân vòng lặp hoặc thân hàm để chỉ các dòng code nằm bên trong vòng lặp hoặc hàm đó."
 
 #: course/glossary.csv
 msgid "Returning a value is the process of sending a value to the place where you call a function."
-msgstr ""
+msgstr "Trả về giá trị là quá trình gửi một giá trị về nơi bạn đã gọi hàm."
 
 #: course/glossary.csv
 msgid "It happens when a function uses the [code]return[/code] keyword followed by a value, for example: [code]return -1[/code]."
-msgstr ""
+msgstr "Việc này xảy ra khi một hàm dùng từ khoá [code]return[/code] theo sau bởi một giá trị, ví dụ: [code]return -1[/code]."
 
 #: course/glossary.csv
 msgid "A collection of valuable and reusable code bundled together by other programmers to save you time. All programmers use code libraries."
-msgstr ""
+msgstr "Một tập hợp các đoạn code hữu ích và có thể tái sử dụng được các lập trình viên khác đóng gói sẵn để giúp bạn tiết kiệm thời gian. Mọi lập trình viên đều sử dụng thư viện code."
 
 #: course/glossary.csv
 msgid "In computer graphics, a sprite is an image you display on the screen. We generally use this word to talk about moving images, like a character, a monster, or an item falling on the ground."
-msgstr ""
+msgstr "Trong đồ hoạ máy tính, sprite là một hình ảnh hiển thị trên màn hình. Chúng ta thường dùng từ này để chỉ những hình ảnh chuyển động, như nhân vật, quái vật hay một vật phẩm rơi trên mặt đất."
 
 #: course/documentation.csv
 msgid "shows the current scene"
-msgstr ""
+msgstr "hiển thị scene hiện tại"
 
 #: course/documentation.csv
 msgid "hides the current scene"
-msgstr ""
+msgstr "ẩn scene hiện tại"
 
 #: course/documentation.csv
 msgid "Applies a rotation to the node, in radians, starting from its current rotation."
-msgstr ""
+msgstr "Xoay node thêm một góc tính bằng radian, bắt đầu từ góc xoay hiện tại của nó."
 
 #: course/documentation.csv
 msgid "Moves the turtle in the direction it's facing by some pixels."
-msgstr ""
+msgstr "Di chuyển rùa theo hướng nó đang nhìn một khoảng tính bằng pixel."
 
 #: course/documentation.csv
 msgid "Rotates the turtle to the right by some degrees."
-msgstr ""
+msgstr "Xoay rùa sang phải một góc tính bằng độ."
 
 #: course/documentation.csv
 msgid "Rotates the turtle to the left by some degrees."
-msgstr ""
+msgstr "Xoay rùa sang trái một góc tính bằng độ."
 
 #: course/documentation.csv
 msgid "Offsets the turtle's position by the given x and y amounts of pixels."
-msgstr ""
+msgstr "Dịch chuyển vị trí của rùa thêm lượng pixel x và y đã cho."
 
 #: course/documentation.csv
 msgid "Makes the turtle draw a rectangle starting at its current position."
-msgstr ""
+msgstr "Làm cho rùa vẽ một hình chữ nhật bắt đầu từ vị trí hiện tại của nó."
 
 #: course/documentation.csv
 msgid "The position of the entity on the horizontal axis."
-msgstr ""
+msgstr "Vị trí của thực thể trên trục ngang."
 
 #: course/documentation.csv
 msgid "The position of the entity on the vertical axis."
-msgstr ""
+msgstr "Vị trí của thực thể trên trục dọc."
 
 #: course/documentation.csv
 msgid " Applies a local translation on the node's X axis based on the [code]Node._process[/code]'s [code]delta[/code]. If [code]scaled[/code] is false, normalizes the movement."
-msgstr ""
+msgstr "Thực hiện phép tịnh tiến cục bộ trên trục X của node dựa theo [code]delta[/code] của [code]Node._process[/code]. Nếu [code]scaled[/code] là false, chuyển động sẽ được chuẩn hoá."
 
 #: course/documentation.csv
 msgid "Stores how many cells make up the width ([code]board_size.x[/code]) and height ([code]board_size.y[/code]) of the board."
-msgstr ""
+msgstr "Lưu số ô tạo nên chiều rộng ([code]board_size.x[/code]) và chiều cao ([code]board_size.y[/code]) của bàn cờ."
 
 #: course/documentation.csv
 msgid "any"
-msgstr ""
+msgstr "any"
 
 #: course/documentation.csv
 msgid "String"
-msgstr ""
+msgstr "String"
 
 #: course/documentation.csv
 msgid "int"
-msgstr ""
+msgstr "int"
 
 msgid "Learn to Code From Zero with Godot"
-msgstr ""
+msgstr "Học Lập Trình Từ Con Số 0 Cùng Godot"

@@ -9,6 +9,7 @@ const SHARED := preload("res://addons/learn_pot_extractor/Shared.gd")
 const DEFAULT_LOCALE := "en"
 
 const LOCALE_TO_LABEL := {
+	"vi": "Tiếng Việt",
 	"fr": "Français",
 	"es": "Español",
 	"ja": "日本語",

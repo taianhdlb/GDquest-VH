@@ -1,3 +1,14 @@
+# Learn GDScript From Zero (Bản Việt Hoá)
+
+> **Ghi chú bản quyền & nguồn gốc (Attribution & License):**
+> Đây là bản Việt hoá cộng đồng (unofficial) từ dự án mã nguồn mở gốc **[GDQuest/learn-gdscript](https://github.com/GDQuest/learn-gdscript)** của **GDQuest and contributors**.
+> Toàn bộ mã nguồn tuân theo giấy phép **MIT License**, và các tài nguyên hình ảnh/âm thanh tuân theo **CC-By 4.0** (`GDQuest and contributors`, https://www.gdquest.com/) như trong file [LICENSE](LICENSE).
+
+- **Chạy trực tuyến (GitHub Pages):** https://taianhdlb.github.io/GDquest-VH/
+- **Ngôn ngữ mặc định:** Tiếng Việt (`vi`), có thể chuyển qua lại với Tiếng Anh (`en`) trong mục **Cài đặt (Settings)**.
+
+---
+
 # Learn GDScript From Zero
 
 Learn GDScript From Zero is a free and open-source app for absolute beginners to learn to program with Godot's GDScript language.
