@@ -6718,3 +6718,27 @@ msgstr "Kiểu [code]String[/code] nghĩa là bạn cần viết một chuỗi v
 
 msgid "Learn to Code From Zero with Godot"
 msgstr "Học Lập Trình Từ Con Số 0 Cùng Godot"
+
+#: course/lesson-4-drawing-a-rectangle/lesson.bbcode:141
+msgid "Start by moving forward to create the width of the rectangle."
+msgstr "Hãy bắt đầu bằng việc di chuyển về phía trước để tạo chiều rộng của hình chữ nhật."
+
+#: course/lesson-9-adding-and-subtracting/lesson.bbcode:28
+msgid "Healing the robot"
+msgstr "Hồi máu cho robot"
+
+#: course/lesson-18-for-loops/lesson.bbcode:90
+msgid "Use a [code]for[/code] loop and the [code]board_size[/code] variable to make the function work for any board size."
+msgstr "Hãy dùng vòng lặp [code]for[/code] và biến [code]board_size[/code] để hàm hoạt động với mọi kích thước bàn cờ."
+
+#: course/lesson-20-looping-over-arrays/lesson.bbcode:82
+msgid "Loops work regardless of size"
+msgstr "Vòng lặp hoạt động bất kể kích thước"
+
+#: course/lesson-22-functions-return-values/lesson.bbcode:88
+msgid "Some functions return nothing"
+msgstr "Một số hàm không trả về giá trị nào"
+
+#: course/lesson-23-append-to-arrays/lesson.bbcode:31
+msgid "Breaking down the code"
+msgstr "Phân tích đoạn code"
