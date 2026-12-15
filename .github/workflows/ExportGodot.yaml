@@ -79,12 +79,17 @@ jobs:
         run: python3 build.py export ${{ matrix.platform }}
 
       - name: Push to itch.io
-        if: (github.ref_name == 'release' || github.ref_name == 'staging') && secrets.BUTLER_API_KEY != ''
+        if: github.ref_name == 'release' || github.ref_name == 'staging'
         env:
           BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
           ITCHIO_USERNAME: ${{ secrets.ITCHIO_USERNAME }}
           ITCHIO_GAME: ${{ secrets.ITCHIO_GAME }}
-        run: python3 build.py push ${{ matrix.platform }}
+        run: |
+          if [ -n "$BUTLER_API_KEY" ]; then
+            python3 build.py push ${{ matrix.platform }}
+          else
+            echo "Skipping itch.io push (BUTLER_API_KEY not configured)"
+          fi
 
       - name: Upload release artifact
         if: github.ref_name == 'release' || github.ref_name == 'main' || github.event_name == 'workflow_dispatch'
